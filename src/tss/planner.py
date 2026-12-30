@@ -1,7 +1,7 @@
 """Which companies to visit with a fixed amount of inspector time.
 
 Each company is visited or not. The plan reaches the most expected crashes it can while keeping inside the total
-hours, inside what each state can do, and giving every fleet-size group a minimum share of the visits. It's a
+hours, inside what each state can do, and giving every fleet-size group a minimum share of the hours. It's a
 mixed-integer program solved with HiGHS.
 """
 import csv
@@ -35,7 +35,8 @@ def visits_by_state():
 
 
 class Problem:
-    """expected: crashes expected at each company. room: how far over last year's visits a state can go."""
+    """expected: crashes expected at each company. room: how far over last year's visits a state can go. floor: the share
+    of the hours every fleet-size group gets, or half of its companies if that takes less."""
 
     def __init__(self, expected, trucks, state, hours="grows with fleet size", total=1.0, room=0.25, floor=0.1):
         self.expected = np.asarray(expected, float)
@@ -51,41 +52,66 @@ class Problem:
         self.floor = floor
         self.n = len(self.expected)
 
+    def least(self):
+        """Hours each fleet-size group has to get."""
+        here = self.state >= 0
+        return np.minimum(self.floor * self.total_hours, np.bincount(self.group[here], self.hours[here], 5) / 2)
+
+    def lists(self):
+        """Companies that compete with each other one for one: the same visit time and, if states have limits, the same state."""
+        return self.group if self.state_hours is None else self.state * 10 + self.group
+
     def candidates(self):
-        """Companies that could be in the best plan. In one state and size group every visit takes the same time, so
-        only the top of each list matters, down to the most visits there could ever be room for."""
-        keep = np.zeros(self.n, bool)
-        order = np.lexsort((-self.expected, self.group, self.state))
+        """Companies that could be in the best plan, list by list from most expected crashes to fewest. Every visit on a
+        list takes the same time, so only the top matters, down to the most visits there could ever be room for."""
+        key = self.lists()
+        order = np.lexsort((-self.expected, key))
         order = order[self.state[order] >= 0]
-        key = self.state[order] * 10 + self.group[order]
-        starts = np.flatnonzero(np.r_[True, key[1:] != key[:-1]])
-        for a, b in zip(starts, np.r_[starts[1:], len(order)]):
-            i = order[a]
-            room = self.total_hours if self.state_hours is None else min(self.total_hours, self.state_hours[self.state[i]])
-            keep[order[a:min(b, a + int(room // self.hours[i]) + 1)]] = True
-        return np.flatnonzero(keep)
+        first = np.searchsorted(key[order], key[order])
+        room = np.full(self.n, self.total_hours)
+        if self.state_hours is not None:
+            room = np.minimum(room, self.state_hours[self.state])
+        return order[np.arange(len(order)) - first <= room[order] // self.hours[order]]
 
     def constraints(self, c):
-        m = len(c)
-        rows = [LinearConstraint(self.hours[c][None, :], -np.inf, self.total_hours)]
+        at = np.arange(len(c))
+        rows = [LinearConstraint(sparse.csr_array(self.hours[c][None, :]), -np.inf, self.total_hours)]
         if self.state_hours is not None:
-            a = sparse.csr_array((self.hours[c], (self.state[c], np.arange(m))), shape=(len(self.states), m))
+            a = sparse.csr_array((self.hours[c], (self.state[c], at)), shape=(len(self.states), len(c)))
             rows.append(LinearConstraint(a, -np.inf, self.state_hours))
         if self.floor:
-            # visits in the group minus floor x all visits is at least zero
-            a = sparse.csr_array((np.ones(m), (self.group[c], np.arange(m))), shape=(5, m)).toarray() - self.floor
-            rows.append(LinearConstraint(a, 0, np.inf))
+            a = sparse.csr_array((self.hours[c], (self.group[c], at)), shape=(5, len(c)))
+            rows.append(LinearConstraint(a, self.least(), np.inf))
         return rows
 
-    def solve(self, gap=1e-4, seconds=60):
+    def highs(self, c, low, high, whole, **options):
+        return milp(-self.expected[c], constraints=self.constraints(c), integrality=np.full(len(c), int(whole)),
+                    bounds=Bounds(low, high), options=options)
+
+    def solve(self, gap=1e-4, seconds=60, near=6):
+        """Two solves with HiGHS. With companies allowed to count in part it's quick, and nothing can do better than that
+        answer. It also shows where each list stops, so the whole-company version only has to decide the companies near
+        those stops. self.bound is the first answer, which holds for every company, near a stop or not."""
         c = self.candidates()
-        r = milp(-self.expected[c], constraints=self.constraints(c), integrality=np.ones(len(c)), bounds=Bounds(0, 1),
-                 options={"mip_rel_gap": gap, "time_limit": seconds})
-        if r.x is None:
-            raise RuntimeError(f"no plan found: {r.message}")
+        relaxed = self.highs(c, 0, 1, False)
+        if relaxed.x is None:
+            raise RuntimeError(f"no plan found: {relaxed.message}")
+        self.bound = -relaxed.fun
+        key = self.lists()[c]
+        first = np.searchsorted(key, key)
+        rank = np.arange(len(c)) - first
+        which = np.unique(key, return_inverse=True)[1]
+        stop = np.bincount(which, relaxed.x)[which]
+        while True:
+            low, high = (rank < stop - near).astype(float), (rank < stop + near).astype(float)
+            r = self.highs(c, low, high, True, mip_rel_gap=gap, time_limit=seconds)
+            if r.x is not None:
+                break
+            if high.all() and not low.any():
+                raise RuntimeError(f"no plan found: {r.message}")
+            near *= 4
         picked = np.zeros(self.n, bool)
         picked[c[r.x > 0.5]] = True
-        self.bound = -r.mip_dual_bound
         return picked
 
     def down_the_list(self, score):
@@ -93,51 +119,32 @@ class Problem:
         picked = np.zeros(self.n, bool)
         left = self.total_hours
         state_left = None if self.state_hours is None else self.state_hours.copy()
+        need = self.least()
         order = np.argsort(-np.asarray(score, float), kind="stable")
         order = order[self.state[order] >= 0]
-
-        def take(i):
-            nonlocal left
-            h = self.hours[i]
-            if picked[i] or h > left or (state_left is not None and h > state_left[self.state[i]]):
-                return False
-            picked[i] = True
-            left -= h
-            if state_left is not None:
-                state_left[self.state[i]] -= h
-            return True
-
-        if self.floor:
-            # Give each group its share of a target number of visits first. The target is found by trying smaller
-            # ones until the finished list meets every floor.
-            target = int(self.total_hours / self.hours.mean())
-            while target > 0:
-                picked[:] = False
-                left = self.total_hours
-                state_left = None if self.state_hours is None else self.state_hours.copy()
-                need = np.full(5, int(np.ceil(self.floor * target)))
-                for i in order:
-                    if need[self.group[i]] > 0 and take(i):
-                        need[self.group[i]] -= 1
-                for i in order:
-                    if left < self.hours.min() or picked.sum() >= target:
-                        break
-                    take(i)
-                if self.meets_limits(picked):
-                    return picked
-                target = int(target * 0.97)
-        for i in order:
-            if left < self.hours.min():
-                break
-            take(i)
+        # The groups with the longest visits get their floor first, while states still have room for them.
+        for g in (4, 3, 2, 1, 0, None):
+            for i in order if g is None else order[self.group[order] == g]:
+                h = self.hours[i]
+                if left < self.hours.min() or (g is not None and need[g] <= 0):
+                    break
+                if picked[i] or h > left or (state_left is not None and h > state_left[self.state[i]]):
+                    continue
+                picked[i] = True
+                left -= h
+                if g is not None:
+                    need[g] -= h
+                if state_left is not None:
+                    state_left[self.state[i]] -= h
         return picked
 
     def meets_limits(self, picked):
-        ok = self.hours[picked].sum() <= self.total_hours + 1e-6
+        hours = self.hours[picked]
+        ok = hours.sum() <= self.total_hours + 1e-6
         if self.state_hours is not None:
-            ok &= bool((np.bincount(self.state[picked], self.hours[picked], len(self.states)) <= self.state_hours + 1e-6).all())
-        if self.floor and picked.any():
-            ok &= bool((np.bincount(self.group[picked], minlength=5) >= self.floor * picked.sum() - 1e-9).all())
+            ok &= bool((np.bincount(self.state[picked], hours, len(self.states)) <= self.state_hours + 1e-6).all())
+        if self.floor:
+            ok &= bool((np.bincount(self.group[picked], hours, 5) >= self.least() - 1e-6).all())
         return bool(ok)
 
     def reached(self, picked):

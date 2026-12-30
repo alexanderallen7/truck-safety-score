@@ -1,0 +1,200 @@
+{
+ "simple": [
+  {
+   "tenth": 1,
+   "trucks": 468362.0,
+   "expected": 0.000726803811,
+   "happened": 0.000760095823
+  },
+  {
+   "tenth": 2,
+   "trucks": 475659.0,
+   "expected": 0.003479314,
+   "happened": 0.00372746022
+  },
+  {
+   "tenth": 3,
+   "trucks": 471461.0,
+   "expected": 0.00573642874,
+   "happened": 0.0054935615
+  },
+  {
+   "tenth": 4,
+   "trucks": 472503.0,
+   "expected": 0.00860766821,
+   "happened": 0.00821370446
+  },
+  {
+   "tenth": 5,
+   "trucks": 471995.0,
+   "expected": 0.011643447,
+   "happened": 0.0125382684
+  },
+  {
+   "tenth": 6,
+   "trucks": 472000.0,
+   "expected": 0.0147128372,
+   "happened": 0.0180868644
+  },
+  {
+   "tenth": 7,
+   "trucks": 471989.0,
+   "expected": 0.0177834634,
+   "happened": 0.0231361324
+  },
+  {
+   "tenth": 8,
+   "trucks": 471999.0,
+   "expected": 0.0239100704,
+   "happened": 0.0240763222
+  },
+  {
+   "tenth": 9,
+   "trucks": 472976.0,
+   "expected": 0.0315362388,
+   "happened": 0.0289718717
+  },
+  {
+   "tenth": 10,
+   "trucks": 471017.0,
+   "expected": 0.0486645996,
+   "happened": 0.0417861776
+  }
+ ],
+ "simple_total": {
+  "expected": 78724.0,
+  "happened": 78724.0
+ },
+ "glm": [
+  {
+   "tenth": 1,
+   "trucks": 472044.0,
+   "expected": 0.00273627364,
+   "happened": 0.00274762522
+  },
+  {
+   "tenth": 2,
+   "trucks": 471969.0,
+   "expected": 0.0034628859,
+   "happened": 0.00258703432
+  },
+  {
+   "tenth": 3,
+   "trucks": 472049.0,
+   "expected": 0.00440212096,
+   "happened": 0.00391061097
+  },
+  {
+   "tenth": 4,
+   "trucks": 458994.0,
+   "expected": 0.00622270151,
+   "happened": 0.00711991878
+  },
+  {
+   "tenth": 5,
+   "trucks": 484907.0,
+   "expected": 0.00881468748,
+   "happened": 0.0103854966
+  },
+  {
+   "tenth": 6,
+   "trucks": 472033.0,
+   "expected": 0.0129270352,
+   "happened": 0.0148294717
+  },
+  {
+   "tenth": 7,
+   "trucks": 472189.0,
+   "expected": 0.017807922,
+   "happened": 0.0201465938
+  },
+  {
+   "tenth": 8,
+   "trucks": 471783.0,
+   "expected": 0.0230549794,
+   "happened": 0.025522327
+  },
+  {
+   "tenth": 9,
+   "trucks": 471975.0,
+   "expected": 0.02895653,
+   "happened": 0.032001695
+  },
+  {
+   "tenth": 10,
+   "trucks": 472018.0,
+   "expected": 0.0474247477,
+   "happened": 0.0474515802
+  }
+ ],
+ "glm_total": {
+  "expected": 73574.2517,
+  "happened": 78724.0
+ },
+ "trees": [
+  {
+   "tenth": 1,
+   "trucks": 472477.0,
+   "expected": 0.000944696738,
+   "happened": 0.000789456418
+  },
+  {
+   "tenth": 2,
+   "trucks": 471519.0,
+   "expected": 0.00274862988,
+   "happened": 0.00320241602
+  },
+  {
+   "tenth": 3,
+   "trucks": 479274.0,
+   "expected": 0.00418815348,
+   "happened": 0.00436910828
+  },
+  {
+   "tenth": 4,
+   "trucks": 455782.0,
+   "expected": 0.00632226908,
+   "happened": 0.00702967647
+  },
+  {
+   "tenth": 5,
+   "trucks": 480928.0,
+   "expected": 0.0090692331,
+   "happened": 0.00957731719
+  },
+  {
+   "tenth": 6,
+   "trucks": 471956.0,
+   "expected": 0.0128699455,
+   "happened": 0.0139525718
+  },
+  {
+   "tenth": 7,
+   "trucks": 472115.0,
+   "expected": 0.0178019347,
+   "happened": 0.0194888957
+  },
+  {
+   "tenth": 8,
+   "trucks": 471917.0,
+   "expected": 0.0229721796,
+   "happened": 0.0258795509
+  },
+  {
+   "tenth": 9,
+   "trucks": 472003.0,
+   "expected": 0.0291982845,
+   "happened": 0.0324362345
+  },
+  {
+   "tenth": 10,
+   "trucks": 471990.0,
+   "expected": 0.0478786278,
+   "happened": 0.0500603826
+  }
+ ],
+ "trees_total": {
+  "expected": 72692.3583,
+  "happened": 78724.0
+ }
+}

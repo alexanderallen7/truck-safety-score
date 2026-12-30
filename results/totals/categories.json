@@ -1,0 +1,272 @@
+{
+ "everyone": 0.0166789514,
+ "rows": [
+  {
+   "category": "unsafe_driving",
+   "companies": 12213,
+   "trucks": 211236.0,
+   "crashes": 8726.0,
+   "rate": 0.0413092465,
+   "share_with_a_crash": 0.265454843,
+   "against_same_size": 2.35535619,
+   "range": [
+    2.21017648,
+    2.50600112
+   ]
+  },
+  {
+   "category": "crash",
+   "companies": 6141,
+   "trucks": 325372.0,
+   "crashes": 10157.0,
+   "rate": 0.0312165767,
+   "share_with_a_crash": 0.379905553,
+   "against_same_size": 2.20791844,
+   "range": [
+    1.96666916,
+    2.43155317
+   ]
+  },
+  {
+   "category": "hours_of_service",
+   "companies": 18294,
+   "trucks": 478389.0,
+   "crashes": 13975.0,
+   "rate": 0.0292126282,
+   "share_with_a_crash": 0.283043621,
+   "against_same_size": 1.78428195,
+   "range": [
+    1.64280814,
+    1.90133838
+   ]
+  },
+  {
+   "category": "vehicle_maintenance",
+   "companies": 15687,
+   "trucks": 421112.0,
+   "crashes": 10435.0,
+   "rate": 0.0247796311,
+   "share_with_a_crash": 0.263530312,
+   "against_same_size": 1.47281731,
+   "range": [
+    1.39350901,
+    1.55218629
+   ]
+  },
+  {
+   "category": "controlled_substances",
+   "companies": 1026,
+   "trucks": 4618.0,
+   "crashes": 79.0,
+   "rate": 0.0171069727,
+   "share_with_a_crash": 0.0682261209,
+   "against_same_size": 0.671024171,
+   "range": [
+    0.519394175,
+    0.825844221
+   ]
+  },
+  {
+   "category": "driver_fitness",
+   "companies": 3807,
+   "trucks": 420147.0,
+   "crashes": 4219.0,
+   "rate": 0.0100417235,
+   "share_with_a_crash": 0.290780142,
+   "against_same_size": 0.804527288,
+   "range": [
+    0.689212413,
+    0.925539744
+   ]
+  },
+  {
+   "category": "hazardous_materials",
+   "companies": 480,
+   "trucks": 149723.0,
+   "crashes": 3112.0,
+   "rate": 0.0207850497,
+   "share_with_a_crash": 0.464583333,
+   "against_same_size": 1.85061783,
+   "range": [
+    1.4362748,
+    2.21863901
+   ]
+  },
+  {
+   "category": "any",
+   "companies": 42522,
+   "trucks": 1398906.0,
+   "crashes": 31805.0,
+   "rate": 0.0227356234,
+   "share_with_a_crash": 0.262123136,
+   "against_same_size": 1.49741415,
+   "range": [
+    1.42439304,
+    1.56366908
+   ]
+  }
+ ],
+ "approved_own_list": {
+  "companies": 43406,
+  "trucks": 1310543.0,
+  "crashes": 30959.0,
+  "rate": 0.0236230326,
+  "both": 38289,
+  "share": 0.393259997
+ },
+ "fitness_by_size": [
+  {
+   "fleet": "1 truck",
+   "companies": 328,
+   "rate": 0.0914634146,
+   "everyone": 0.0423203917
+  },
+  {
+   "fleet": "2 to 4",
+   "companies": 803,
+   "rate": 0.0300816502,
+   "everyone": 0.0304493398
+  },
+  {
+   "fleet": "5 to 19",
+   "companies": 1293,
+   "rate": 0.0227364674,
+   "everyone": 0.0243599837
+  },
+  {
+   "fleet": "20 to 99",
+   "companies": 922,
+   "rate": 0.0240762872,
+   "everyone": 0.0197468315
+  },
+  {
+   "fleet": "100 to 999",
+   "companies": 392,
+   "rate": 0.0145436755,
+   "everyone": 0.014161707
+  },
+  {
+   "fleet": "1,000 or more",
+   "companies": 69,
+   "rate": 0.00489409976,
+   "everyone": 0.00994256158
+  }
+ ],
+ "filed": {
+  "everyone": 0.0151919803,
+  "rows": [
+   {
+    "category": "unsafe_driving",
+    "companies": 5195,
+    "trucks": 63959.0,
+    "crashes": 2101.0,
+    "rate": 0.032849169,
+    "share_with_a_crash": 0.198845043,
+    "against_same_size": 2.02368542,
+    "range": [
+     1.79074723,
+     2.20812302
+    ]
+   },
+   {
+    "category": "crash",
+    "companies": 2613,
+    "trucks": 90236.0,
+    "crashes": 2790.0,
+    "rate": 0.0309189237,
+    "share_with_a_crash": 0.311136625,
+    "against_same_size": 2.33271942,
+    "range": [
+     2.05505566,
+     2.59719377
+    ]
+   },
+   {
+    "category": "hours_of_service",
+    "companies": 7468,
+    "trucks": 137642.0,
+    "crashes": 3578.0,
+    "rate": 0.0259949725,
+    "share_with_a_crash": 0.199250134,
+    "against_same_size": 1.7817022,
+    "range": [
+     1.59219034,
+     1.94142341
+    ]
+   },
+   {
+    "category": "vehicle_maintenance",
+    "companies": 7273,
+    "trucks": 133690.0,
+    "crashes": 2723.0,
+    "rate": 0.0203680156,
+    "share_with_a_crash": 0.184930565,
+    "against_same_size": 1.33541241,
+    "range": [
+     1.23205638,
+     1.42155522
+    ]
+   },
+   {
+    "category": "controlled_substances",
+    "companies": 609,
+    "trucks": 2030.0,
+    "crashes": 38.0,
+    "rate": 0.0187192118,
+    "share_with_a_crash": 0.0558292282,
+    "against_same_size": 0.779226297,
+    "range": [
+     0.514095929,
+     1.05684519
+    ]
+   },
+   {
+    "category": "driver_fitness",
+    "companies": 2031,
+    "trucks": 94953.0,
+    "crashes": 1103.0,
+    "rate": 0.0116162733,
+    "share_with_a_crash": 0.206302314,
+    "against_same_size": 0.940052412,
+    "range": [
+     0.793903482,
+     1.09199393
+    ]
+   },
+   {
+    "category": "hazardous_materials",
+    "companies": 193,
+    "trucks": 36943.0,
+    "crashes": 871.0,
+    "rate": 0.0235768617,
+    "share_with_a_crash": 0.347150259,
+    "against_same_size": 2.23876126,
+    "range": [
+     1.48079997,
+     3.01166825
+    ]
+   },
+   {
+    "category": "any",
+    "companies": 18829,
+    "trucks": 398437.0,
+    "crashes": 8958.0,
+    "rate": 0.0224828517,
+    "share_with_a_crash": 0.194593446,
+    "against_same_size": 1.58504367,
+    "range": [
+     1.45692886,
+     1.69044349
+    ]
+   }
+  ],
+  "approved_own_list": {
+   "companies": 19101,
+   "trucks": 377030.0,
+   "crashes": 8571.0,
+   "rate": 0.022732939,
+   "both": 17008,
+   "share": 0.3584093
+  }
+ }
+}

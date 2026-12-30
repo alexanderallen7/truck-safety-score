@@ -1,0 +1,649 @@
+{
+ "base_rate": 0.0252885185,
+ "average_rate": 0.0186565716,
+ "spread": 1.17178184,
+ "companies": 242210,
+ "trucks": 4510207.0,
+ "crashes": 84145.0,
+ "average_past": 0.0265496173,
+ "k": 20,
+ "factors": [
+  {
+   "factor": "Past crashes, against the average",
+   "levels": [
+    {
+     "level": "under 0.6",
+     "relativity": 0.541789944,
+     "low": 0.522253792,
+     "high": 0.562056892,
+     "trucks": 0.436585727,
+     "companies": 16206,
+     "base": false
+    },
+    {
+     "level": "0.6 to 0.8",
+     "relativity": 0.901893352,
+     "low": 0.870368067,
+     "high": 0.934560503,
+     "trucks": 0.114645736,
+     "companies": 25852,
+     "base": false
+    },
+    {
+     "level": "0.8 to 0.95",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.0912796242,
+     "companies": 68787,
+     "base": true
+    },
+    {
+     "level": "0.95 to 1.1",
+     "relativity": 1.02579184,
+     "low": 0.986816627,
+     "high": 1.06630641,
+     "trucks": 0.0641584743,
+     "companies": 74733,
+     "base": false
+    },
+    {
+     "level": "1.1 to 1.4",
+     "relativity": 1.22151286,
+     "low": 1.18029861,
+     "high": 1.26416625,
+     "trucks": 0.0748619742,
+     "companies": 16890,
+     "base": false
+    },
+    {
+     "level": "1.4 to 1.8",
+     "relativity": 1.38233515,
+     "low": 1.33798464,
+     "high": 1.42815576,
+     "trucks": 0.0956062549,
+     "companies": 15344,
+     "base": false
+    },
+    {
+     "level": "1.8 to 2.5",
+     "relativity": 1.55451353,
+     "low": 1.50486982,
+     "high": 1.60579493,
+     "trucks": 0.08472028,
+     "companies": 16102,
+     "base": false
+    },
+    {
+     "level": "2.5 to 4",
+     "relativity": 1.81325338,
+     "low": 1.74712736,
+     "high": 1.88188217,
+     "trucks": 0.0328262095,
+     "companies": 7107,
+     "base": false
+    },
+    {
+     "level": "4 or more",
+     "relativity": 3.37546085,
+     "low": 3.20450084,
+     "high": 3.55554157,
+     "trucks": 0.00531572054,
+     "companies": 1189,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Inspections per truck",
+   "levels": [
+    {
+     "level": "under 0.1",
+     "relativity": 0.598910039,
+     "low": 0.575091829,
+     "high": 0.623714713,
+     "trucks": 0.340192368,
+     "companies": 11495,
+     "base": false
+    },
+    {
+     "level": "0.1 to 0.25",
+     "relativity": 0.856673492,
+     "low": 0.832720591,
+     "high": 0.881315389,
+     "trucks": 0.206720889,
+     "companies": 22679,
+     "base": false
+    },
+    {
+     "level": "0.25 to 0.5",
+     "relativity": 0.92567027,
+     "low": 0.905023003,
+     "high": 0.946788586,
+     "trucks": 0.181287466,
+     "companies": 32875,
+     "base": false
+    },
+    {
+     "level": "0.5 to 1",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.162985424,
+     "companies": 45787,
+     "base": true
+    },
+    {
+     "level": "1 to 2",
+     "relativity": 1.02273428,
+     "low": 0.997265975,
+     "high": 1.048853,
+     "trucks": 0.0776008729,
+     "companies": 73666,
+     "base": false
+    },
+    {
+     "level": "2 to 4",
+     "relativity": 1.02039267,
+     "low": 0.981465436,
+     "high": 1.06086386,
+     "trucks": 0.0231940574,
+     "companies": 40554,
+     "base": false
+    },
+    {
+     "level": "4 or more",
+     "relativity": 1.50866389,
+     "low": 1.43103323,
+     "high": 1.59050585,
+     "trucks": 0.00801892241,
+     "companies": 15154,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Trucks",
+   "levels": [
+    {
+     "level": "1",
+     "relativity": 1.54823946,
+     "low": 1.46830716,
+     "high": 1.63252315,
+     "trucks": 0.0170462243,
+     "companies": 76882,
+     "base": false
+    },
+    {
+     "level": "2 to 4",
+     "relativity": 1.19134765,
+     "low": 1.14819003,
+     "high": 1.23612746,
+     "trucks": 0.0441236954,
+     "companies": 73464,
+     "base": false
+    },
+    {
+     "level": "5 to 19",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.12670904,
+     "companies": 62105,
+     "base": true
+    },
+    {
+     "level": "20 to 99",
+     "relativity": 0.833636864,
+     "low": 0.811434287,
+     "high": 0.856446951,
+     "trucks": 0.218149633,
+     "companies": 23977,
+     "base": false
+    },
+    {
+     "level": "100 to 999",
+     "relativity": 0.722149593,
+     "low": 0.697850399,
+     "high": 0.747294886,
+     "trucks": 0.29825283,
+     "companies": 5388,
+     "base": false
+    },
+    {
+     "level": "1,000 or more",
+     "relativity": 0.651800086,
+     "low": 0.62432671,
+     "high": 0.680482424,
+     "trucks": 0.295718578,
+     "companies": 394,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Share that are tractors",
+   "levels": [
+    {
+     "level": "none",
+     "relativity": 0.687973147,
+     "low": 0.667648048,
+     "high": 0.708917,
+     "trucks": 0.220933097,
+     "companies": 64390,
+     "base": false
+    },
+    {
+     "level": "up to half",
+     "relativity": 0.825213305,
+     "low": 0.802689317,
+     "high": 0.848369331,
+     "trucks": 0.280407972,
+     "companies": 18766,
+     "base": false
+    },
+    {
+     "level": "half to 90%",
+     "relativity": 0.857754568,
+     "low": 0.834394144,
+     "high": 0.881769011,
+     "trucks": 0.104763041,
+     "companies": 15542,
+     "base": false
+    },
+    {
+     "level": "90% or more",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.39389589,
+     "companies": 143512,
+     "base": true
+    }
+   ]
+  },
+  {
+   "factor": "Drivers per truck",
+   "levels": [
+    {
+     "level": "under 0.8",
+     "relativity": 0.821727414,
+     "low": 0.804493722,
+     "high": 0.839330283,
+     "trucks": 0.361107594,
+     "companies": 46097,
+     "base": false
+    },
+    {
+     "level": "0.8 to 1.05",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.383424308,
+     "companies": 148586,
+     "base": true
+    },
+    {
+     "level": "1.05 to 1.5",
+     "relativity": 1.04859388,
+     "low": 1.02795288,
+     "high": 1.06964934,
+     "trucks": 0.180009476,
+     "companies": 18209,
+     "base": false
+    },
+    {
+     "level": "1.5 or more",
+     "relativity": 1.06506749,
+     "low": 1.03643135,
+     "high": 1.09449484,
+     "trucks": 0.0754586209,
+     "companies": 29318,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Years since registering",
+   "levels": [
+    {
+     "level": "under 2",
+     "relativity": 1.16910161,
+     "low": 1.11949976,
+     "high": 1.22090117,
+     "trucks": 0.0269557473,
+     "companies": 25207,
+     "base": false
+    },
+    {
+     "level": "2 to 5",
+     "relativity": 1.06934643,
+     "low": 1.03866418,
+     "high": 1.10093503,
+     "trucks": 0.0848040899,
+     "companies": 56591,
+     "base": false
+    },
+    {
+     "level": "5 to 10",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.108188382,
+     "companies": 49632,
+     "base": true
+    },
+    {
+     "level": "10 to 20",
+     "relativity": 0.907462845,
+     "low": 0.884696697,
+     "high": 0.930814841,
+     "trucks": 0.184772451,
+     "companies": 53878,
+     "base": false
+    },
+    {
+     "level": "20 or more",
+     "relativity": 0.893132924,
+     "low": 0.871836559,
+     "high": 0.914949495,
+     "trucks": 0.59527933,
+     "companies": 56902,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Unsafe driving violations per truck",
+   "levels": [
+    {
+     "level": "none",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.277901436,
+     "companies": 158144,
+     "base": true
+    },
+    {
+     "level": "up to 0.1",
+     "relativity": 1.07769991,
+     "low": 1.04341594,
+     "high": 1.11311037,
+     "trucks": 0.599626137,
+     "companies": 19200,
+     "base": false
+    },
+    {
+     "level": "0.1 to 0.3",
+     "relativity": 1.15094888,
+     "low": 1.11264439,
+     "high": 1.19057207,
+     "trucks": 0.0961776256,
+     "companies": 25050,
+     "base": false
+    },
+    {
+     "level": "0.3 to 0.8",
+     "relativity": 1.33768432,
+     "low": 1.28096494,
+     "high": 1.39691516,
+     "trucks": 0.020375118,
+     "companies": 19660,
+     "base": false
+    },
+    {
+     "level": "0.8 or more",
+     "relativity": 1.78664126,
+     "low": 1.68902101,
+     "high": 1.88990365,
+     "trucks": 0.00591968395,
+     "companies": 20156,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Driver put out of service",
+   "levels": [
+    {
+     "level": "never",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.478238139,
+     "companies": 191588,
+     "base": true
+    },
+    {
+     "level": "up to 5%",
+     "relativity": 1.07294376,
+     "low": 1.04718513,
+     "high": 1.09933599,
+     "trucks": 0.362509082,
+     "companies": 5913,
+     "base": false
+    },
+    {
+     "level": "5 to 12%",
+     "relativity": 1.07506611,
+     "low": 1.04309614,
+     "high": 1.10801593,
+     "trucks": 0.0721319443,
+     "companies": 7499,
+     "base": false
+    },
+    {
+     "level": "12 to 30%",
+     "relativity": 1.04888584,
+     "low": 1.01258952,
+     "high": 1.08648319,
+     "trucks": 0.0494775517,
+     "companies": 13061,
+     "base": false
+    },
+    {
+     "level": "30% or more",
+     "relativity": 0.999295709,
+     "low": 0.957679999,
+     "high": 1.04271982,
+     "trucks": 0.0376432833,
+     "companies": 24149,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Vehicle put out of service",
+   "levels": [
+    {
+     "level": "never",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.257039865,
+     "companies": 146867,
+     "base": true
+    },
+    {
+     "level": "up to 15%",
+     "relativity": 1.05545846,
+     "low": 1.0237833,
+     "high": 1.08811363,
+     "trucks": 0.289115555,
+     "companies": 8656,
+     "base": false
+    },
+    {
+     "level": "15 to 30%",
+     "relativity": 1.10697636,
+     "low": 1.07553647,
+     "high": 1.1393353,
+     "trucks": 0.257430535,
+     "companies": 17587,
+     "base": false
+    },
+    {
+     "level": "30 to 50%",
+     "relativity": 1.14028644,
+     "low": 1.10615481,
+     "high": 1.17547123,
+     "trucks": 0.102096866,
+     "companies": 16211,
+     "base": false
+    },
+    {
+     "level": "50% or more",
+     "relativity": 1.11476753,
+     "low": 1.08399321,
+     "high": 1.14641552,
+     "trucks": 0.0943171788,
+     "companies": 52889,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Inspections from a traffic stop",
+   "levels": [
+    {
+     "level": "none",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.2214803,
+     "companies": 138169,
+     "base": true
+    },
+    {
+     "level": "up to 15%",
+     "relativity": 1.15519219,
+     "low": 1.11511812,
+     "high": 1.1967064,
+     "trucks": 0.373870645,
+     "companies": 16353,
+     "base": false
+    },
+    {
+     "level": "15 to 40%",
+     "relativity": 1.23242961,
+     "low": 1.19148088,
+     "high": 1.27478566,
+     "trucks": 0.298316463,
+     "companies": 37760,
+     "base": false
+    },
+    {
+     "level": "40% or more",
+     "relativity": 1.11980483,
+     "low": 1.07940923,
+     "high": 1.16171218,
+     "trucks": 0.106332592,
+     "companies": 49928,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Type of work",
+   "levels": [
+    {
+     "level": "freight for hire",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.609203524,
+     "companies": 186101,
+     "base": true
+    },
+    {
+     "level": "own freight and other",
+     "relativity": 0.791400259,
+     "low": 0.770783562,
+     "high": 0.812568406,
+     "trucks": 0.353982644,
+     "companies": 53402,
+     "base": false
+    },
+    {
+     "level": "buses",
+     "relativity": 1.27811068,
+     "low": 1.20570296,
+     "high": 1.35486678,
+     "trucks": 0.0368138314,
+     "companies": 2707,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Refrigerated freight",
+   "levels": [
+    {
+     "level": "no",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.804262864,
+     "companies": 194850,
+     "base": true
+    },
+    {
+     "level": "yes",
+     "relativity": 1.01467482,
+     "low": 0.997028635,
+     "high": 1.03263332,
+     "trucks": 0.195737136,
+     "companies": 47360,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Containers",
+   "levels": [
+    {
+     "level": "no",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.860443212,
+     "companies": 219811,
+     "base": true
+    },
+    {
+     "level": "yes",
+     "relativity": 0.949927073,
+     "low": 0.929990519,
+     "high": 0.970291014,
+     "trucks": 0.139556788,
+     "companies": 22399,
+     "base": false
+    }
+   ]
+  },
+  {
+   "factor": "Cars and trucks towed or hauled",
+   "levels": [
+    {
+     "level": "no",
+     "relativity": 1.0,
+     "low": 1.0,
+     "high": 1.0,
+     "trucks": 0.786299609,
+     "companies": 204876,
+     "base": true
+    },
+    {
+     "level": "yes",
+     "relativity": 0.995018711,
+     "low": 0.975988201,
+     "high": 1.01442029,
+     "trucks": 0.213700391,
+     "companies": 37334,
+     "base": false
+    }
+   ]
+  }
+ ]
+}

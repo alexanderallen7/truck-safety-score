@@ -110,7 +110,7 @@ def calibration(f, months):
 
 # ------------------------------------------------------------------ the planner
 
-GRID = {"hours": list(planner.HOURS), "total": [0.75, 1.0, 1.25], "room": [0.0, 0.25, 0.5, None], "floor": [0.0, 0.05, 0.1, 0.15]}
+GRID = {"hours": list(planner.HOURS), "total": [0.75, 1.0, 1.25], "room": [0.0, 0.25, None], "floor": [0.0, 0.1, 0.15]}
 START = {"hours": "grows with fleet size", "total": 1.0, "room": 0.25, "floor": 0.1}
 
 
@@ -120,15 +120,15 @@ def describe(p, picked, f):
     groups = []
     for g, name in enumerate(planner.GROUPS):
         at = picked & (p.group == g)
-        groups.append({"fleet": name, "visits": int(at.sum()), "crashes": float(later[at].sum())} if enough(at.sum(), later[at].sum())
-                      else {"fleet": name, "visits": None if at.any() else 0, "crashes": None if at.any() else 0})
+        groups.append({"fleet": name, "visits": int(at.sum()), "hours": float(p.hours[at].sum()), "crashes": float(later[at].sum())} if enough(at.sum(), later[at].sum())
+                      else {"fleet": name, "visits": None if at.any() else 0, "hours": None if at.any() else 0, "crashes": None if at.any() else 0})
     hours_by_state = np.bincount(p.state[picked], p.hours[picked], len(p.states))
     full = int((hours_by_state > p.state_hours - p.hours.min()).sum()) if p.state_hours is not None else None
     return {"visits": int(picked.sum()), "hours": float(p.hours[picked].sum()), "expected": p.reached(picked), "crashes": float(later[picked].sum()),
             "share": float(later[picked].sum() / later.sum()), "groups": groups, "states_full": full}
 
 
-def plans(f, months, seconds=20, gap=5e-4):
+def plans(f, months, seconds=10, gap=1e-4):
     f = f.reset_index(drop=True)
     expected = (f.trees * f.trucks * months / 12).to_numpy()
 

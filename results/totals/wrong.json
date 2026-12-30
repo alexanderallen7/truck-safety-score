@@ -1,0 +1,200 @@
+{
+ "fleets": {
+  "1 truck": {
+   "companies": 87830,
+   "no_crash": 0.960480474
+  },
+  "2 to 4": {
+   "companies": 82002,
+   "no_crash": 0.9245994
+  },
+  "5 to 19": {
+   "companies": 65845,
+   "no_crash": 0.820123016
+  },
+  "20 to 99": {
+   "companies": 24764,
+   "no_crash": 0.574099499
+  },
+  "100 to 999": {
+   "companies": 5513,
+   "no_crash": 0.272628333
+  },
+  "1,000 or more": {
+   "companies": 394,
+   "no_crash": 0.0710659898
+  }
+ },
+ "methods": {
+  "current": {
+   "all": {
+    "picked": 42522.0,
+    "no_crash": 0.737876864,
+    "one_truck_share_of_picks": 0.175861907,
+    "one_truck_share_of_wrong": 0.222112443
+   },
+   "by_fleet": {
+    "1 truck": {
+     "picked": 7478.0,
+     "no_crash": 0.931933672
+    },
+    "2 to 4": {
+     "picked": 12257.0,
+     "no_crash": 0.882026597
+    },
+    "5 to 19": {
+     "picked": 14408.0,
+     "no_crash": 0.730566352
+    },
+    "20 to 99": {
+     "picked": 6567.0,
+     "no_crash": 0.427287955
+    },
+    "100 to 999": {
+     "picked": 1658.0,
+     "no_crash": 0.155609168
+    },
+    "1,000 or more": {
+     "picked": 154.0,
+     "no_crash": 0.038961039
+    }
+   }
+  },
+  "approved": {
+   "all": {
+    "picked": 42558.5033,
+    "no_crash": 0.738656431,
+    "one_truck_share_of_picks": 0.175711067,
+    "one_truck_share_of_wrong": 0.221560477
+   },
+   "by_fleet": {
+    "1 truck": {
+     "picked": 7478.0,
+     "no_crash": 0.93139877
+    },
+    "2 to 4": {
+     "picked": 12309.0,
+     "no_crash": 0.882037534
+    },
+    "5 to 19": {
+     "picked": 14373.8455,
+     "no_crash": 0.73022297
+    },
+    "20 to 99": {
+     "picked": 6557.82857,
+     "no_crash": 0.432002754
+    },
+    "100 to 999": {
+     "picked": 1679.08045,
+     "no_crash": 0.166162378
+    },
+    "1,000 or more": {
+     "picked": 160.748797,
+     "no_crash": 0.0373253182
+    }
+   }
+  },
+  "simple": {
+   "all": {
+    "picked": 42584.0676,
+    "no_crash": 0.710079168,
+    "one_truck_share_of_picks": 0.175605583,
+    "one_truck_share_of_wrong": 0.231364054
+   },
+   "by_fleet": {
+    "1 truck": {
+     "picked": 7478.0,
+     "no_crash": 0.935544263
+    },
+    "2 to 4": {
+     "picked": 12340.0,
+     "no_crash": 0.878119935
+    },
+    "5 to 19": {
+     "picked": 14386.4846,
+     "no_crash": 0.708936218
+    },
+    "20 to 99": {
+     "picked": 6524.9471,
+     "no_crash": 0.326842785
+    },
+    "100 to 999": {
+     "picked": 1691.01671,
+     "no_crash": 0.0439542868
+    },
+    "1,000 or more": {
+     "picked": 163.619187,
+     "no_crash": 0.0
+    }
+   }
+  },
+  "glm": {
+   "all": {
+    "picked": 42734.0559,
+    "no_crash": 0.68685839,
+    "one_truck_share_of_picks": 0.174989241,
+    "one_truck_share_of_wrong": 0.233610752
+   },
+   "by_fleet": {
+    "1 truck": {
+     "picked": 7478.0,
+     "no_crash": 0.916956405
+    },
+    "2 to 4": {
+     "picked": 12961.0,
+     "no_crash": 0.859578736
+    },
+    "5 to 19": {
+     "picked": 13999.3619,
+     "no_crash": 0.667141972
+    },
+    "20 to 99": {
+     "picked": 6463.43099,
+     "no_crash": 0.30087471
+    },
+    "100 to 999": {
+     "picked": 1671.61721,
+     "no_crash": 0.0418756158
+    },
+    "1,000 or more": {
+     "picked": 160.645816,
+     "no_crash": 0.0
+    }
+   }
+  },
+  "trees": {
+   "all": {
+    "picked": 42725.0775,
+    "no_crash": 0.674502519,
+    "one_truck_share_of_picks": 0.175026014,
+    "one_truck_share_of_wrong": 0.236031623
+   },
+   "by_fleet": {
+    "1 truck": {
+     "picked": 7478.0,
+     "no_crash": 0.909601498
+    },
+    "2 to 4": {
+     "picked": 12402.0,
+     "no_crash": 0.850104822
+    },
+    "5 to 19": {
+     "picked": 14440.375,
+     "no_crash": 0.65988591
+    },
+    "20 to 99": {
+     "picked": 6550.88896,
+     "no_crash": 0.287164357
+    },
+    "100 to 999": {
+     "picked": 1688.56108,
+     "no_crash": 0.0373042802
+    },
+    "1,000 or more": {
+     "picked": 165.252427,
+     "no_crash": 0.0
+    }
+   }
+  }
+ }
+}
