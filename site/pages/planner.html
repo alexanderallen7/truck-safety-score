@@ -2,7 +2,7 @@
 {% block description %}Which companies to visit with a fixed number of inspector hours, state limits and a minimum for every fleet size, and what each limit costs.{% endblock %}
 {% block main %}
 <h1>With the same inspector hours, planned visits reach companies with {{ n("planner.best.share") }} of later crashes. Taking the government's flagged companies biggest first reaches {{ n("planner.list_current_biggest.share") }}.</h1>
-<p>Ranking companies is only half the job. Someone has {{ n("planner.hours") }} hours, bigger fleets take longer, each state can only do so many visits, and no size of company can be ignored. The planner picks the visits that reach the most expected crashes inside those limits.</p>
+<p>A ranked list doesn't say which visits fit in the time there is. Here the whole country has {{ n("planner.hours") }} inspector hours, bigger fleets take longer, each state can only do so many visits, and every size of company has to get some. The planner picks the visits that reach the most expected crashes inside those limits.</p>
 <p><b>These are crashes at the companies visited.</b> A visit won't prevent all of them, and nothing here measures how many it would. A crash record doesn't say who was at fault either.</p>
 
 <section class="form" id="try" hidden aria-labelledby="try-h">
