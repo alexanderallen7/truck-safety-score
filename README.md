@@ -8,7 +8,6 @@ The U.S. government scores trucking companies from roadside inspections and cras
 
 The pages: **https://alexanderallen7.github.io/truck-safety-score/**
 
-
 ## Results
 
 Forecasts made December 1, 2025, and crashes counted from then to September 30, 2026. Every method picks the same number of trucks in each fleet-size band, 30% of the 4.7 million trucks in the test.
@@ -28,7 +27,7 @@ Forecasts made December 1, 2025, and crashes counted from then to September 30, 
 
 ## Does the rebuilt score match?
 
-From the government's own input files, 698,987 of 698,987 published measures match within 0.01 in four categories. From the public inspection files, which past dates need, 90% to 97% match, and every difference is explained and counted.
+From the government's own input files, 698,987 of 698,987 published measures match within 0.01 in four categories. From the public inspection files, which past dates need, 90% to 97% match, and the method page counts the differences by cause.
 
 ## The main limits
 
@@ -56,6 +55,6 @@ python -m pytest
 python -m tss site
 ```
 
-The tests use made-up companies and the pages build from saved totals, so neither needs a download. To rebuild everything, `python -m tss.download 2026-12-29` saves the files and `python -m tss build` does the rest. That took 14 minutes and up to 5.8 GB of memory on my laptop.
+The tests use made-up companies and the pages build from saved totals, so neither needs a download. To rebuild everything, `python -m tss.download 2026-12-29` saves the files and `python -m tss build` does the rest. The government drops its oldest inspections as new ones arrive, so a later download won't give exactly these numbers. The rebuild took 14 minutes and up to 5.8 GB of memory on my laptop.
 
 No company is named anywhere here. The files with company numbers aren't in the repository, and a test looks for any that slip in.

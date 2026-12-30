@@ -7,7 +7,7 @@
 
 <section class="form" id="try" hidden aria-labelledby="try-h">
 <h2 id="try-h">Change the limits</h2>
-<div class="picks">
+<div class="picks four">
 <div class="pick"><label for="hours">How visit time grows</label><select id="hours">{% for h in grid.hours %}<option value="{{ loop.index0 }}"{% if h == start.hours %} selected{% endif %}>{{ h|capitalize }}</option>{% endfor %}</select></div>
 <div class="pick"><label for="total">Hours, against last year</label><select id="total">{% for x in grid.total %}<option value="{{ loop.index0 }}"{% if x == start.total %} selected{% endif %}>{{ "%.0f%%" % (x * 100) }}</option>{% endfor %}</select></div>
 <div class="pick"><label for="room">How far a state can go over last year</label><select id="room">{% for x in grid.room %}<option value="{{ loop.index0 }}"{% if x == start.room %} selected{% endif %}>{{ "No limit" if x is none else ("%.0f%%" % (x * 100)) }}</option>{% endfor %}</select></div>

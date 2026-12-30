@@ -8,7 +8,6 @@ The U.S. government scores trucking companies from roadside inspections and cras
 
 The pages: **{{ url }}**
 
-
 ## Results
 
 Forecasts made December 1, 2025, and crashes counted from then to September 30, 2026. Every method picks the same number of trucks in each fleet-size band, {{ n("main.picked_part") }} of the {{ n("main.trucks_million") }} trucks in the test.
@@ -26,7 +25,7 @@ Forecasts made December 1, 2025, and crashes counted from then to September 30, 
 
 ## Does the rebuilt score match?
 
-From the government's own input files, {{ n("key.input.matched") }} of {{ n("key.input.compared") }} published measures match within 0.01 in four categories. From the public inspection files, which past dates need, {{ n("key.raw.lowest") }} to {{ n("key.raw.highest") }} match, and every difference is explained and counted.
+From the government's own input files, {{ n("key.input.matched") }} of {{ n("key.input.compared") }} published measures match within 0.01 in four categories. From the public inspection files, which past dates need, {{ n("key.raw.lowest") }} to {{ n("key.raw.highest") }} match, and the method page counts the differences by cause.
 
 ## The main limits
 
@@ -54,6 +53,6 @@ python -m pytest
 python -m tss site
 ```
 
-The tests use made-up companies and the pages build from saved totals, so neither needs a download. To rebuild everything, `python -m tss.download 2026-12-29` saves the files and `python -m tss build` does the rest. That took {{ n("run.minutes") }} minutes and up to {{ n("run.peak_gb") }} GB of memory on my laptop.
+The tests use made-up companies and the pages build from saved totals, so neither needs a download. To rebuild everything, `python -m tss.download 2026-12-29` saves the files and `python -m tss build` does the rest. The government drops its oldest inspections as new ones arrive, so a later download won't give exactly these numbers. The rebuild took {{ n("run.minutes") }} minutes and up to {{ n("run.peak_gb") }} GB of memory on my laptop.
 
 No company is named anywhere here. The files with company numbers aren't in the repository, and a test looks for any that slip in.

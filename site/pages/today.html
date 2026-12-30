@@ -7,10 +7,10 @@
 <p>The score comes from roadside inspections and crash reports over two years. Violations count more when they're recent or when a truck or driver is put out of service, which means they can't keep driving yet. Each company is ranked against similar ones, and it's flagged when it passes a cutoff in any category.</p>
 
 <h2>Each category on its own</h2>
-<p>1.00 would mean flagged companies crash as often per truck as others their size.</p>
-<ul class="bars dots">
+<p>The dashed line is at 1.00, where flagged companies would have as many crashes per truck as others their size.</p>
+<ul class="bars same">
 {% for c, name in [("unsafe_driving", "Unsafe Driving"), ("crash", "Crash history"), ("hazardous_materials", "Hazardous Materials"), ("hours_of_service", "Hours of Service"), ("vehicle_maintenance", "Vehicle Maintenance"), ("driver_fitness", "Driver Fitness"), ("controlled_substances", "Controlled Substances")] %}
-<li><span>{{ name }}</span><span class="track"><span class="bar current" style="width:{{ '%.1f' % (n.value('category.' ~ c ~ '.times') * 28) }}%"></span><b>{{ n("category." ~ c ~ ".times") }}</b><small>{{ n("category." ~ c ~ ".times_range") }}</small></span></li>
+<li><span>{{ name }}</span><span class="track"><span class="bar current" style="--w:{{ '%.1f' % (n.value('category.' ~ c ~ '.times') * 28) }}%"></span><b>{{ n("category." ~ c ~ ".times") }}</b><small>{{ n("category." ~ c ~ ".times_range") }}</small></span></li>
 {% endfor %}
 </ul>
 <div class="scroll" tabindex="0" role="region" aria-label="By category"><table>
