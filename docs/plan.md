@@ -1,0 +1,170 @@
+# Analysis plan
+
+Written on December 29, 2026, before any model was fit in this repository. The question, the main measure, the
+test dates, the checks and the rules for deciding are fixed here. Anything changed later goes in the log at the
+end with its date and reason, and a change made after seeing a result says so.
+
+## 1. The question
+
+The Federal Motor Carrier Safety Administration scores trucking companies from roadside inspections and crash
+reports, and uses the score to decide which ones to look at. **Can the same public records point inspectors to
+the right companies better than that score does?**
+
+"Better" means this: send inspectors to the same number of trucks, in the same mix of fleet sizes, and count how
+many of the crashes that came afterward were at the companies on each list.
+
+A crash record doesn't say who was at fault. Nothing here measures fault, and nothing here shows that a visit
+prevents a crash.
+
+## 2. What had already been seen
+
+I ran a rough version of this test twice on December 29, 2026, before writing the plan. It used a forecast date of
+December 1, 2025 and crashes from then to September 30, 2026, so **those months aren't a clean test for me.** What
+I saw:
+
+| Rough test, same trucks in each fleet-size band | Share of later crashes (95% range) | Per 100 trucks | Per million miles |
+|---|---|---|---|
+| Current score, rebuilt | 36.8% (34.9 to 38.5) | 2.48 | 0.502 |
+| Simple rule | 48.2% (46.7 to 50.2) | 3.27 | 0.597 |
+| LightGBM, first settings tried | 51.8% (50.0 to 53.8) | 3.50 | 0.664 |
+
+- 267,324 companies, 4,717,970 trucks and 78,698 crash records. The model's lead was 12.7 to 17.5 points.
+- By fleet size (current score, simple rule, model): 1 to 4 trucks 22.8, 22.2 and 27.2%. 5 to 19 trucks 36.5, 38.0
+  and 45.4%. 20 to 99 trucks 42.4, 49.9 and 53.9%. 100 to 999 trucks 44.4, 59.6 and 61.8%. 1,000 or more 29.1, 60.1
+  and 60.3%.
+- In a second run with a looser hazmat rule the lead was about 15 points for everyone, 12.2 where the fleet size was
+  filed before the forecast date, 13.1 where it fit the trucks seen at inspections, 12.3 with both, and 14.1 to 16.3
+  in each of three stretches of the crash period.
+- By category, crashes per 100 trucks at the companies flagged, against 1.62 for all interstate companies: Unsafe
+  Driving 4.12, Crash 3.44, Hours of Service 2.93, Vehicle Maintenance 2.18, Controlled Substances 1.72, Driver
+  Fitness 0.94.
+
+**Crashes from October 1, 2026 on had not been looked at.** They are locked away in the code (section 6).
+
+## 3. The data
+
+All of it is on data.transportation.gov, where the agency publishes it as public access data. It was saved on
+December 29, 2026. `docs/data_manifest.json` has the row counts, date ranges and SHA-256 of every file.
+
+| File | What it gives |
+|---|---|
+| Vehicle Inspection File | One row per roadside inspection. Three years, and the oldest days drop off as new ones arrive |
+| Vehicle Inspections and Violations | Every violation written up at those inspections |
+| Inspections Per Unit | The trucks and trailers seen, by VIN |
+| Crash File | One row per truck per crash, with the date each record arrived |
+| Company Census File | Fleet size, vehicle types, drivers, cargo and mileage, as of today only |
+| SMS input files | The government's own scoring input for the last 24 months |
+| SMS AB PassProperty | The government's published measures. The answer key |
+| SMS AB Pass | The same for bus companies, with percentiles and alerts, which are still public for them |
+
+Names, addresses, phone numbers and plates were never downloaded. Company numbers and VINs were, and they stay on my
+laptop. No result is shown for a group with fewer than 20 companies or 5 crashes.
+
+I looked for past copies of the monthly files, which would show fleet sizes as they stood at the time. The government
+site only keeps the current month, and the Internet Archive refuses automated requests, so I didn't get any.
+
+## 4. Who is in the test
+
+On each forecast date: companies registered for interstate work, with at least one truck on file, and at least one
+inspection in the year before the date that had been recorded by the date. Entries reporting more than 60,000 trucks
+are left out of the main result and put back in a check, because one of them can move it alone.
+
+A company that has since closed is missing from the inspection file. That is a flaw in the main group, and check 5
+deals with it.
+
+## 5. Main measure
+
+**The share of later crashes at the companies a method picks, when every method picks the same number of trucks in
+each fleet-size band as the current score flags.**
+
+- *Later crashes:* crash records dated on or after the forecast date, counted once per truck in the crash.
+- *Bands* end at 1, 2, 3, 5, 8, 12, 20, 35, 60, 100, 200, 500, 1,000 and 2,500 trucks, with one more above that.
+- *Flagged* means at or over the government's cutoff in any of the seven categories.
+- *Picking:* inside a band, each method ranks companies by expected crashes per truck and goes down its list until
+  it has the trucks the current score flagged. The last company on a list counts in part, so the totals are equal.
+- *The approved new version* ranks companies by how far their worst category is over its cutoff, which gives back its
+  own flagged companies first. Its own flagged list, at its own size, is reported too.
+- *Second measure:* the same contest with miles in place of trucks, for companies with a usable mileage report.
+  Crashes per 100 trucks and per million miles are shown for every method.
+- *Ranges* are 95%, from 1,000 resamples of whole companies with the picks made again each time. They don't include
+  the luck in fitting a model.
+
+## 6. Dates
+
+| | Forecast date | Crashes counted | Use |
+|---|---|---|---|
+| Earlier period | December 1, 2024 | December 2024 to November 2025 | All choices about methods |
+| Main test | December 1, 2025 | December 2025 to September 2026 | Scored once, after the choices |
+| Second date | March 1, 2026 | March to September 2026 | Spread |
+| Third date | June 1, 2026 | June to September 2026 | Spread |
+| **Held back** | October 1, 2026 | October 2026 | Scored once, after everything is frozen |
+
+A model for a forecast date learns from a snapshot one year earlier and the crashes in the year between, using only
+crash records that had arrived by the forecast date.
+
+The code refuses to load crashes dated October 1, 2026 or later until `docs/freeze.json` exists. That file records
+the commit and the fingerprint of the method settings.
+
+## 7. Methods
+
+1. **Current score.** Version 3.21, rebuilt in SQL from the government's document. Violation codes count only from
+   the monthly run they were added in. Results of investigations aren't public for past dates, so they're left out.
+2. **Approved new version.** From the November 2024 Federal Register notice and its supporting document.
+3. **Simple rule.** Past crashes per truck, pulled toward the average: (past crashes + k x average rate) / (trucks +
+   k).
+4. **GLM.** Poisson or negative binomial with log trucks as the offset. This is the form insurers file.
+5. **Boosted trees.** LightGBM with a Poisson objective and the same offset.
+
+Models never see the company's home state, its country, or anything that hints at who owns it.
+
+**Choosing.** All choices use the earlier period, with companies kept whole across five folds. A change to a model is
+kept only if it raises the main measure there and the 95% range of the gain stays above zero. `docs/tried.md` lists
+everything tried, kept or not.
+
+**Which method leads.** The simplest one within 1 point of the best on the main measure, in the order simple rule,
+GLM, boosted trees.
+
+## 8. Checks
+
+Each one repeats the main comparison.
+
+1. Only companies whose fleet size on file was filed before the forecast date. The census shows today's fleet, so for
+   the rest the fleet size comes from the future. **Reported beside the main result everywhere.**
+2. Only companies whose fleet size fits the number of different trucks seen at inspections: no more than 25% more
+   trucks seen than reported, and not 200 or more trucks with fewer than one in 50 seen.
+3. Both.
+4. Crashes in each part of the period on their own.
+5. Closed companies put back, from the government's scoring input, which still has them.
+6. The entries over 60,000 trucks put back.
+7. Crashes later ruled not preventable taken out.
+8. Crashes with an injury or a death only.
+9. The same trucks in each state as well as each band, since states inspect and report at different rates.
+10. Models with nothing about how often a company is inspected, because that partly measures miles.
+11. **Look-ahead.** Everything dated on or after the forecast date is scrambled and the forecasts are made again. None
+    may move. For the companies in check 1, census rows filed since then are scrambled too.
+
+**Stopping rule.** If the lead over the current score is under 5 points in checks 1 to 3, or its range reaches zero, I
+stop before building pages and change the title and the framing.
+
+## 9. The answer key
+
+Rebuilding is checked before any past date is run.
+
+1. From the government's input files, measures within 0.01 of the published ones for at least 99.9% of companies in
+   Hours of Service, Vehicle Maintenance, Driver Fitness and Controlled Substances.
+2. The same from the raw inspection and violation files, with each kind of mismatch explained and counted.
+3. Unsafe Driving both ways. It divides by the average of three past fleet sizes, and only today's is published.
+4. Percentiles and alerts against the published ones for bus companies, which are ranked together with everyone else.
+
+## 10. The planner and the pricing example
+
+The planner picks which companies to visit with a fixed amount of inspector time, a limit in each state, and a floor
+for every fleet-size group. It maximizes expected crashes at the companies visited. Visit times and state limits come
+from published figures where there are any and are labeled as assumptions where there aren't. The pricing example shows
+the GLM as a table of relativities on invented fleets, with no premiums, because there is no claims data here.
+
+## 11. Changes to this plan
+
+| # | Date | Before or after a result | What changed and why |
+|---|---|---|---|
+| 1 | December 29, 2026 | Before | The rules file for this project listed no public percentiles. Bus companies' percentiles are public, so check 4 of section 9 was added |

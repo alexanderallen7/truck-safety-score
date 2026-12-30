@@ -1,0 +1,23 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# secrets and machine settings
+.env
+
+# raw files and anything about a single company never go in the repository
+/data/
+/private/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# build output
+_site/
+*.log
+screenshots/
+node_modules/

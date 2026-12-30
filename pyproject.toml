@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tss"
+version = "0.1.0"
+description = "Does the government's trucking safety score point inspectors to the right companies?"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb",
+    "fonttools",
+    "jinja2",
+    "lightgbm",
+    "markdown",
+    "numpy",
+    "openpyxl",
+    "pandas>=2.2,<3",
+    "pillow",
+    "psutil",
+    "pyarrow",
+    "pypdf",
+    "requests",
+    "scikit-learn",
+    "scipy",
+    "statsmodels",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "PyYAML"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+markers = ["data: needs the downloaded files, skipped on GitHub"]
