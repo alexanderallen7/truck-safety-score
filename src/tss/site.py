@@ -17,6 +17,7 @@ from tss.stage import ROOT
 SITE = ROOT / "site"
 OUT = ROOT / "_site"
 URL = "https://alexanderallen7.github.io/truck-safety-score/"
+REPO = "https://github.com/alexanderallen7/truck-safety-score"
 PAPERS = {"README.md": ROOT / "README.md", "model_card.md": ROOT / "docs" / "model_card.md"}
 PAGES = {"index": "The finding", "today": "How the score does today", "planner": "Inspection planner", "pricing": "Pricing example", "method": "Method and limits"}
 METHODS = {"current": "Government's score", "approved": "Approved new version", "simple": "Simple rule", "glm": "GLM", "trees": "Boosted trees"}
@@ -84,7 +85,7 @@ def build(rows, out=OUT, stand_in=False, write_papers=True):
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(SITE / "pages"), undefined=jinja2.StrictUndefined, autoescape=True,
                              trim_blocks=True, lstrip_blocks=True)
     n = Numbers(rows, stand_in)
-    env.globals.update(n=n, methods=METHODS, pages=PAGES, stand_in=stand_in, url=URL, factors=factors(rows), examples=register.EXAMPLES, plans=plans(rows), grid=parts.GRID, start=parts.START, css=jinja2.utils.markupsafe.Markup((SITE / "style.css").read_text("utf-8")))
+    env.globals.update(n=n, methods=METHODS, pages=PAGES, stand_in=stand_in, url=URL, repo=REPO, factors=factors(rows), examples=register.EXAMPLES, plans=plans(rows), grid=parts.GRID, start=parts.START, css=jinja2.utils.markupsafe.Markup((SITE / "style.css").read_text("utf-8")))
     if out.exists():
         shutil.rmtree(out)
     out.mkdir()

@@ -91,6 +91,7 @@ def test_each_page_has_what_a_browser_a_keyboard_and_a_shared_link_need(pages):
         assert 50 < len(meta["description"]) < 250 and meta["og:image"] == site.URL + "share.png", name
         assert meta["og:title"] and meta["og:url"].startswith(site.URL), name
         titles.add(re.search("<title>(.*?)</title>", html).group(1))
+        assert site.REPO in [a["href"] for a in o.all("a")], name
         for a in o.all("a"):
             href = a["href"]
             assert href.startswith(("https://", "#")) or (out / href).exists(), (name, href)
