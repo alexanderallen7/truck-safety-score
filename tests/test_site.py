@@ -106,6 +106,7 @@ def test_what_needs_javascript_is_hidden_without_it(pages):
         if o.all("script"):
             assert any(a.get("id") == "try" and "hidden" in a for a in o.all("section")), name
             assert o.all("table"), name
+            assert "[hidden]{display:none!important}" in html, name          # .form sets display, which would win otherwise
 
 
 def test_the_home_page_is_light(pages):

@@ -4,6 +4,7 @@
 @media (prefers-color-scheme:dark){:root{--paper:#121a15;--ink:#eaf0ea;--soft:#b3bfb5;--rule:#3d4a41;--form:#1a251e;--sign:#004a32;
 --current:#9e511e;--approved:#bf980b;--simple:#c25485;--glm:#83ae19;--trees:#237b4d}}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 Overpass,"Segoe UI",system-ui,sans-serif}
 .wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
 a{color:inherit;text-underline-offset:.18em}
