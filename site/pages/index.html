@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Can public records point truck inspectors to the right companies?{% endblock %}
+{% block description %}With the same number of trucks checked, a model built from public records picked companies with {{ n("main.trees.round") }} of later crashes. The government's score picked companies with {{ n("main.current.round") }}.{% endblock %}
+{% block main %}
+<h1>With the same number of trucks checked, public records pointed to companies that had {{ n("main.trees.round") }} of later crashes. The government's score pointed to {{ n("main.current.round") }}.</h1>
+<p>Inspectors can only visit a small share of trucking companies, so the government scores them to decide who gets looked at. I rebuilt that score from public records and tested it on the crashes that came after. Most companies on any of these lists had no crash at all, including {{ n("main.trees.none_round") }} of the ones the best model picked.</p>
+<figure style="margin:0">
+<figcaption><h2 style="margin-top:1.5rem">Share of later crashes at the companies each method picked</h2></figcaption>
+<ul class="bars">
+{% for m, name in methods.items() %}
+<li><span>{{ name }}</span><span class="track"><span class="bar {{ m }}" style="width:{{ '%.1f' % (n.value('main.' ~ m ~ '.share') * 120) }}%"></span><b>{{ n("main." ~ m ~ ".share") }}</b><small>{{ n("main." ~ m ~ ".range") }}</small></span></li>
+{% endfor %}
+<li><span>A random list</span><span class="track"><span class="bar chance" style="width:{{ '%.1f' % (n.value('main.chance') * 120) }}%"></span><b>{{ n("main.chance") }}</b></span></li>
+</ul>
+<p class="note">Every list has the same number of trucks in each fleet-size group, {{ n("main.picked_part") }} of all trucks in the test. {{ n("main.crashes") }} crash records, December 2025 to September 2026. The smaller figures are 95% ranges.</p>
+</figure>
+<section class="form" aria-label="In short">
+<h2>In short</h2>
+<p>The lead over the government's score is {{ n("main.trees.lead") }} points ({{ n("main.trees.lead_range") }}).</p>
+<p>A rule simple enough for a spreadsheet, past crashes per truck pulled toward the average, gets most of that: {{ n("main.simple.share") }}.</p>
+<p>The new version of the score the government has approved shows no clear gain over the current one.</p>
+</section>
+<h2>What this doesn't show</h2>
+<ul>
+<li>A crash record doesn't say who was at fault, and a visit doesn't prevent every crash. This counts crashes at the companies picked, and nothing more.</li>
+<li>Fleet sizes are the ones on file today. Using only companies that had filed theirs before the test began, the lead is {{ n("check.filed.trees.lead") }} points.</li>
+<li>I'd seen a rough version of this result on the same months before writing the plan. October 2026 was held back until every method was frozen, and then scored once.</li>
+</ul>
+<details><summary>The same results as a table</summary><div class="scroll" tabindex="0" role="region" aria-label="Results table"><table>
+<thead><tr><th>Method</th><th>Share of later crashes</th><th>95% range</th><th>Lead, points</th><th>Companies picked</th><th>Had a crash</th><th>Per 100 trucks</th></tr></thead>
+<tbody>{% for m, name in methods.items() %}<tr><td>{{ name }}</td><td>{{ n("main." ~ m ~ ".share") }}</td><td>{{ n("main." ~ m ~ ".range") }}</td><td>{{ n("main." ~ m ~ ".lead") if m != "current" else "" }}</td><td>{{ n("main." ~ m ~ ".companies") }}</td><td>{{ n("main." ~ m ~ ".any") }}</td><td>{{ n("main." ~ m ~ ".rate") }}</td></tr>
+{% endfor %}</tbody></table></div></details>
+{% endblock %}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}{{ pages[page] }}{% endblock %} | Truck safety score</title>
+<meta name="description" content="{% block description %}{% endblock %}">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{ css }}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+{% if stand_in %}<p class="standin">Layout preview. The numbers on this page are stand-ins, not results.</p>{% endif %}
+<header class="sign"><div><b>Truck safety score</b><nav aria-label="Pages">
+{% for p, name in pages.items() %}<a href="{{ p }}.html"{% if p == page %} aria-current="page"{% endif %}>{{ name }}</a>
+{% endfor %}</nav></div></header>
+<main id="main" class="wrap">
+{% block main %}{% endblock %}
+</main>
+<footer class="wrap"><p>Built by Alex Allen from public Federal Motor Carrier Safety Administration records. No company is named anywhere in this project.</p></footer>
+</body>
+</html>

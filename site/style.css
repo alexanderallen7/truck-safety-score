@@ -1,0 +1,44 @@
+@font-face{font-family:Overpass;src:url(fonts/overpass.woff2) format("woff2");font-weight:100 900;font-display:optional}
+:root{color-scheme:light dark;--paper:#fbfcf8;--ink:#17211b;--soft:#4b5850;--rule:#b9c4ba;--form:#eef3ea;--sign:#00553a;--on-sign:#fff;
+--current:#9a5b25;--approved:#c08f00;--simple:#d0629a;--glm:#6f9a1c;--trees:#00713d}
+@media (prefers-color-scheme:dark){:root{--paper:#121a15;--ink:#eaf0ea;--soft:#b3bfb5;--rule:#3d4a41;--form:#1a251e;--sign:#004a32;
+--current:#9e511e;--approved:#bf980b;--simple:#c25485;--glm:#83ae19;--trees:#237b4d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 Overpass,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+a{color:inherit;text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--approved);outline-offset:3px}
+.skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:2}
+/* a highway guide sign: green panel, white line just inside the edge */
+.sign{background:var(--sign);color:var(--on-sign);border-radius:.9rem;margin:1rem auto 0;padding:.35rem;max-width:64rem;width:calc(100% - 1.5rem)}
+.sign>div{border:2px solid var(--on-sign);border-radius:.65rem;padding:.7rem 1.1rem;display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;align-items:baseline}
+.sign b{font-weight:700;font-size:1.15rem;margin-right:auto}
+.sign nav{display:flex;flex-wrap:wrap;gap:.1rem 1.2rem}
+.sign nav a{text-decoration:none;padding:.3rem 0;border-bottom:3px solid transparent}
+.sign nav a:hover,.sign nav a[aria-current]{border-color:var(--on-sign)}
+h1{font-weight:800;font-size:clamp(1.7rem,1.1rem + 2.4vw,2.9rem);line-height:1.13;letter-spacing:-.012em;margin:2.2rem 0 1rem;max-width:24em;text-wrap:balance}
+h2{font-weight:750;font-size:1.45rem;line-height:1.25;margin:3rem 0 .6rem}
+p,li{max-width:40em}
+.note{color:var(--soft);font-size:.95rem}
+.standin{background:var(--approved);color:#17211b;padding:.5rem 1.25rem;font-weight:700}
+/* boxes on an inspection form share their edges */
+.form{border:1.5px solid var(--ink);background:var(--form);margin:2rem 0;display:grid}
+.form>*{margin:0;padding:.75rem 1rem;max-width:none}
+.form>*+*{border-top:1.5px solid var(--ink)}
+.form h2{font-size:1.1rem;margin:0}
+.bars{margin:1.5rem 0 0;padding:0;list-style:none}
+.bars li{display:grid;grid-template-columns:11.5rem 1fr;gap:0 1rem;align-items:center;max-width:none;padding:.32rem 0}
+.track{display:flex;align-items:center;gap:.6rem}
+.bar{height:22px;border-radius:0 4px 4px 0;flex:none}
+.track b{font-weight:700;font-variant-numeric:tabular-nums}
+.track small{color:var(--soft);font-size:.9rem}
+.current{background:var(--current)}.approved{background:var(--approved)}.simple{background:var(--simple)}.glm{background:var(--glm)}.trees{background:var(--trees)}.chance{background:var(--rule)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.98rem;margin:.8rem 0}
+th,td{padding:.45rem .9rem .45rem 0;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{font-weight:600;color:var(--soft);vertical-align:bottom}
+summary{cursor:pointer;padding:.4rem 0}
+footer{border-top:1px solid var(--rule);margin:4rem 0 0;padding:1.2rem 0 3rem;color:var(--soft);font-size:.95rem}
+@media (max-width:40rem){.bars li{grid-template-columns:1fr;padding:.45rem 0}.track small{display:none}.sign b{width:100%}}
+@media (forced-colors:active){.bar{forced-color-adjust:none}}
