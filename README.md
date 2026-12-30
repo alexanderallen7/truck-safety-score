@@ -1,6 +1,6 @@
 # Truck safety score
 
-**With the same number of trucks checked, a model built from public records picked companies with 57% of later crashes. The government's score picked companies with 40%.**
+**With the same number of trucks checked, companies my model picked had 57% of later crashes. Companies the government's score picked had 40%.**
 
 ![Share of later crashes at the companies each method picked](docs/finding.svg)
 

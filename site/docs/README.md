@@ -1,6 +1,6 @@
 # Truck safety score
 
-**With the same number of trucks checked, a model built from public records picked companies with {{ n("main.trees.round") }} of later crashes. The government's score picked companies with {{ n("main.current.round") }}.**
+**With the same number of trucks checked, companies my model picked had {{ n("main.trees.round") }} of later crashes. Companies the government's score picked had {{ n("main.current.round") }}.**
 
 ![Share of later crashes at the companies each method picked](docs/finding.svg)
 

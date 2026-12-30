@@ -33,7 +33,7 @@ p,li{max-width:40em}
 .track b{font-weight:700;font-variant-numeric:tabular-nums}
 .track small{color:var(--soft);font-size:.9rem}
 .current{background:var(--current)}.approved{background:var(--approved)}.simple{background:var(--simple)}.glm{background:var(--glm)}.trees{background:var(--trees)}.chance{background:var(--rule)}
-.wide li{grid-template-columns:14.5rem 1fr}
+.wide li{grid-template-columns:16rem 1fr}
 .same .track{position:relative}.same .track b{margin-left:auto}.same .track small{min-width:6.5rem}.same .track::after{content:"";position:absolute;left:28%;top:-.35rem;bottom:-.35rem;border-left:2px dashed var(--ink)}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.98rem;margin:.8rem 0}

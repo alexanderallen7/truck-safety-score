@@ -12,7 +12,7 @@
 <li>Let each other method pick companies until it has the same number of trucks, in each of 15 fleet-size bands.</li>
 <li>Count the crashes from December 2025 to September 2026 at the companies on each list.</li>
 </ol>
-<p>The group is {{ n("main.companies") }} interstate companies with at least one inspection in the year before, and {{ n("main.trucks") }} trucks. The ranges come from 1,000 resamples of whole companies.</p>
+<p>The group is {{ n("main.companies") }} interstate companies with at least one inspection in the year before, and {{ n("main.trucks") }} trucks. The ranges come from 1,000 resamples of whole companies. A random list with the same trucks would have {{ n("main.chance") }} of the crashes. That's under its {{ n("main.picked_part") }} of the trucks because the largest fleets have fewer crashes per truck and make up more of every list.</p>
 <p><b>The methods.</b> The simple rule is past crashes per truck, pulled toward the average for small fleets. The GLM is the kind of model insurers file with regulators. Boosted trees are LightGBM with the same setup. All the settings were picked on the year before. I tried {{ n("model.tried") }} versions and kept {{ n("model.kept") }} changes, and <code>docs/tried.md</code> lists every one. No model sees a company's home state or anything about who owns it.</p>
 
 <h2>Does the rebuilt score match?</h2>

@@ -11,6 +11,7 @@ import argparse
 import hashlib
 import json
 import os
+import shutil
 import sys
 from datetime import date, datetime, timedelta, timezone
 
@@ -18,7 +19,7 @@ import numpy as np
 import pandas as pd
 
 from tss import checks, fair_test, forecast, guard, history, october, raw
-from tss.stage import ROOT, SAVED, WORK, connect
+from tss.stage import ROOT, SAVED, STUDY, WORK, connect
 
 PUBLIC = ROOT / "record"
 PRIVATE = ROOT / "data" / "record"
@@ -122,6 +123,17 @@ def second_half(tryout):
         print(f"grade {m:%Y-%m}:", grade(db, m, public=public, private=private))
 
 
+def tidy(day, raw_folder, work_folder):
+    """After a real run, keep that day's scoring and company files and drop the rest, about a gigabyte a month."""
+    if day == STUDY or raw_folder.name != day or work_folder.name != f"work_{day}":
+        raise ValueError("only a monthly run's own folders are ever cleaned up")
+    for p in raw_folder.glob("*.parquet"):
+        if not p.name.startswith("sms_") and p.name != "companies.parquet":
+            p.unlink()
+    shutil.rmtree(raw_folder / "pieces", ignore_errors=True)
+    shutil.rmtree(work_folder, ignore_errors=True)
+
+
 def run(tryout):
     if not raw.FREEZE.exists() or not october.unchanged():
         raise SystemExit("the methods have to be frozen and unchanged")
@@ -135,6 +147,8 @@ def run(tryout):
         code, lowest = guard.run([sys.executable, "-W", "ignore::FutureWarning", "-m", *s])
         if code:
             raise SystemExit(f"{s[0]} stopped with code {code}, lowest free space {lowest:.1f} GB")
+    if not tryout:
+        tidy(today, ROOT / "data" / "raw" / today, ROOT / "data" / f"work_{today}")
 
 
 if __name__ == "__main__":

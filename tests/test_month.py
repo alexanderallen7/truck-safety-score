@@ -64,3 +64,15 @@ def test_grading_waits_checks_the_fingerprint_and_happens_once(setup, tmp_path, 
     g = json.loads((base / "record" / "2026-08.json").read_text())["grade"]
     assert g["crash_records"] > 0 and g["share"]["trees"] > 0
     assert month.grade(db, FIRST, data_day="2027-01-30", **how) == "already graded"
+
+
+def test_cleaning_up_keeps_the_scoring_files_and_never_touches_the_study(tmp_path):
+    raw_folder, work_folder = tmp_path / "2027-02-01", tmp_path / "work_2027-02-01"
+    raw_folder.mkdir(), work_folder.mkdir()
+    for name in ("sms_companies.parquet", "companies.parquet", "inspections.parquet", "manifest.json"):
+        (raw_folder / name).write_text("x")
+    month.tidy("2027-02-01", raw_folder, work_folder)
+    assert sorted(p.name for p in raw_folder.iterdir()) == ["companies.parquet", "manifest.json", "sms_companies.parquet"]
+    assert not work_folder.exists()
+    with pytest.raises(ValueError):
+        month.tidy(month.STUDY, tmp_path / month.STUDY, tmp_path / f"work_{month.STUDY}")

@@ -1,24 +1,24 @@
 {% extends "base.html" %}
 {% block title %}Can public records point truck inspectors to the right companies?{% endblock %}
-{% block description %}With the same number of trucks checked, a model built from public records picked companies with {{ n("main.trees.round") }} of later crashes. The government's score picked companies with {{ n("main.current.round") }}.{% endblock %}
+{% block description %}With the same number of trucks checked, companies my model picked had {{ n("main.trees.round") }} of later crashes. Companies the government's score picked had {{ n("main.current.round") }}. Built from public inspection and crash records.{% endblock %}
 {% block main %}
-<h1>With the same number of trucks checked, a model built from public records picked companies with {{ n("main.trees.round") }} of later crashes. The government's score picked companies with {{ n("main.current.round") }}.</h1>
-<p>Inspectors can only visit a small share of trucking companies, so the government scores them to decide who gets looked at. I rebuilt that score from public records and tested it on the crashes that came after. Most companies on any of these lists had no crash at all, including {{ n("main.trees.none_round") }} of the ones the best model picked.</p>
+<h1>With the same number of trucks checked, companies my model picked had {{ n("main.trees.round") }} of later crashes. Companies the government's score picked had {{ n("main.current.round") }}.</h1>
+<p>Inspectors can only visit a small share of trucking companies, so the government scores them to decide who gets looked at. I rebuilt that score from public records, built a model from the same records, and tested both on the crashes that came after. Most companies on any of these lists had no crash at all, including {{ n("main.trees.none_round") }} of the ones the best model picked.</p>
 <figure style="margin:0">
 <figcaption><h2 style="margin-top:1.5rem">Share of later crashes at the companies each method picked</h2></figcaption>
 <ul class="bars wide">
-{% for m, name in dict(methods, glm="Insurer-style model (GLM)", trees="Best model (boosted trees)").items() %}
+{% for m, name in dict(methods, approved="Approved update, not in use yet", simple="Simple rule (past crashes)", glm="Insurer-style model (GLM)", trees="My best model (boosted trees)").items() %}
 <li><span>{{ name }}</span><span class="track"><span class="bar {{ m }}" style="--w:{{ '%.1f' % (n.value('main.' ~ m ~ '.share') * 120) }}%"></span><b>{{ n("main." ~ m ~ ".share") }}</b><small>{{ n("main." ~ m ~ ".range") }}</small></span></li>
 {% endfor %}
 <li><span>A random list</span><span class="track"><span class="bar chance" style="--w:{{ '%.1f' % (n.value('main.chance') * 120) }}%"></span><b>{{ n("main.chance") }}</b></span></li>
 </ul>
-<p class="note">Every list has the same number of trucks in each fleet-size group, {{ n("main.picked_part") }} of all trucks in the test. {{ n("main.crashes") }} crash records, December 2025 to September 2026. The smaller figures are 95% ranges.</p>
+<p class="note">Every list has the same number of trucks in each fleet-size group, {{ n("main.picked_part") }} of all trucks in the test. {{ n("main.crashes") }} crash records from December 2025 to September 2026, one for each truck in a crash. The smaller figures are 95% ranges.</p>
 </figure>
 <section class="form" aria-label="In short">
 <h2>In short</h2>
 <p>The lead over the government's score is {{ n("main.trees.lead") }} points ({{ n("main.trees.lead_range") }}).</p>
 <p>A rule simple enough for a spreadsheet, past crashes per truck pulled toward the average, gets most of that: {{ n("main.simple.share") }}.</p>
-<p>The new version of the score the government has approved shows no clear gain over the current one.</p>
+<p>The government has approved an update to its score. In this test it shows no clear gain over the current one.</p>
 </section>
 <h2>What this doesn't show</h2>
 <ul>
