@@ -3,14 +3,16 @@
 government(db)      the agency's own monthly scoring input, for checking the rules
 raw(db, as_of)      the public inspection, violation and crash files, as they stood on a past date
 """
+import os
 from pathlib import Path
 
 import duckdb
 
 ROOT = Path(__file__).resolve().parents[2]
-SAVED = "2026-12-29"
+STUDY = "2026-12-29"                                # the files the study uses
+SAVED = os.environ.get("TSS_SAVED", STUDY)          # the monthly job points this at the files it just fetched
 RAW = ROOT / "data" / "raw" / SAVED
-WORK = ROOT / "data" / "work"
+WORK = ROOT / "data" / ("work" if SAVED == STUDY else f"work_{SAVED}")
 INPUTS = ROOT / "inputs"
 
 BASICS = {

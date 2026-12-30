@@ -21,8 +21,9 @@ def free_gb():
     return shutil.disk_usage(ROOT).free / 2**30
 
 
-def run(command, stop_at=STOP_AT, free=free_gb, every=2.0):
-    """The step's exit code and the lowest free space seen. LOW_DISK if it was stopped or never started."""
+def run(command, stop_at=STOP_AT, free=free_gb, every=2.0, look=None):
+    """The step's exit code and the lowest free space seen. LOW_DISK if it was stopped or never started. look is called
+    with the process id at each reading."""
     lowest = free()
     if lowest < stop_at:
         return LOW_DISK, lowest
@@ -33,6 +34,8 @@ def run(command, stop_at=STOP_AT, free=free_gb, every=2.0):
                 return step.wait(timeout=every), min(lowest, free())
             except subprocess.TimeoutExpired:
                 lowest = min(lowest, free())
+                if look:
+                    look(step.pid)
                 if lowest < stop_at:
                     return LOW_DISK, lowest
     finally:
