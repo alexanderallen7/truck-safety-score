@@ -41,6 +41,10 @@ FILES = {
         insp_viol_unit insp_unit_id insp_violation_category_id
         out_of_service_indicator defect_verification_id citation_number viol_code
         """),
+    # What a court did with a ticket. The score drops the ones that were dismissed.
+    "citations": ("qbt8-7vic", """
+        change_date inspection_id vioseqnum adjseq citation_code citation_result
+        """),
     "units": ("wt8s-2hbx", """
         change_date inspection_id insp_unit_id insp_unit_type_id insp_unit_number
         insp_unit_make insp_unit_license_state insp_unit_vehicle_id_number
@@ -129,7 +133,7 @@ DATE_COLUMN = {
 # Read as whole numbers. Everything else is kept exactly as published, as text.
 WHOLE_NUMBERS = {
     "inspection_id", "insp_violation_id", "insp_unit_id", "crash_id", "unique_id",
-    "insp_violation_category_id", "seq_no",
+    "insp_violation_category_id", "seq_no", "vioseqnum",
 }
 
 
