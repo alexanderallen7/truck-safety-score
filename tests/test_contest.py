@@ -82,7 +82,6 @@ def test_the_fast_resampling_gives_the_same_answer_as_the_plain_one():
     c.order("a", rng.random(n))
     c.order("b", size * rng.random(n))
     fast = c.draws(["current", "a", "b"], 40, seed=5)
-    again = np.random.default_rng(5)
-    for row in fast:
-        w = np.bincount(again.integers(0, n, n), minlength=n).astype(float)
+    for i, row in enumerate(fast):
+        w = np.bincount(np.random.default_rng([5, i]).integers(0, n, n), minlength=n).astype(float)
         assert row == pytest.approx([c.share(name, w) for name in ("current", "a", "b")], abs=1e-9)

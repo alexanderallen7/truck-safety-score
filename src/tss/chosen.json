@@ -1,0 +1,17 @@
+{
+ "simple": {
+  "k": 20,
+  "crashes": "crashes_recent"
+ },
+ "glm": {
+  "k": 20,
+  "crashes": "crashes_recent"
+ },
+ "trees": {
+  "added": [
+   "trucks_seen",
+   "trucks_seen_per_truck",
+   "miles_per_truck"
+  ]
+ }
+}

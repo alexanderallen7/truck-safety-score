@@ -3,12 +3,15 @@
 The number is whatever the current score flags in that band. A method ranks the companies in a band and goes down
 its list until it has that many trucks. The last company on a list counts in part, so the totals are equal.
 """
+from concurrent.futures import ThreadPoolExecutor
+
 import numpy as np
 
 BAND_ENDS = [1, 2, 3, 5, 8, 12, 20, 35, 60, 100, 200, 500, 1000, 2500]
 BIG_ENTRY = 60_000      # entries reporting more trucks than this are left out of the main result
 DRAWS = 1000
 SEED = 20261229
+THREADS = 8
 
 
 def band(trucks):
@@ -79,36 +82,37 @@ class Contest:
         The same answer as share(name, weight), worked out faster: with the companies in list order, running totals
         of size and crashes say where each cell's budget runs out.
         """
-        rng = np.random.default_rng(seed)
         by_cell = np.argsort(self.cells, kind="stable")
-        ready = {}
+        first = np.searchsorted(self.cells[by_cell], np.arange(self.k))
+        lists = {}
         for name in names:
             if name != "current":
                 o, starts = self.orders[name]
-                ready[name] = (o, starts, self.size[o], self.crashes[o])
-        flagged_size, flagged_crashes = self.size * self.flagged, self.crashes * self.flagged
-        first = np.searchsorted(self.cells[by_cell], np.arange(self.k))
-        out = np.empty((draws, len(names)))
-        for i in range(draws):
-            w = np.bincount(rng.integers(0, self.n, self.n), minlength=self.n).astype(float)
+                lists[name] = (o, starts, self.size[o], self.crashes[o])
+        flagged_size, flagged_crashes = (self.size * self.flagged)[by_cell], self.crashes * self.flagged
+
+        def one(i):
+            w = np.bincount(np.random.default_rng([seed, i]).integers(0, self.n, self.n), minlength=self.n).astype(float)
             everything = w @ self.crashes
-            budget = np.add.reduceat((flagged_size * w)[by_cell], first)
-            for j, name in enumerate(names):
+            budget = np.add.reduceat(flagged_size * w[by_cell], first)
+            row = []
+            for name in names:
                 if name == "current":
-                    out[i, j] = (w @ flagged_crashes) / everything
+                    row.append((w @ flagged_crashes) / everything)
                     continue
-                o, starts, size, crashes = ready[name]
+                o, starts, size, crashes = lists[name]
                 wo = w[o]
                 s, c = size * wo, crashes * wo
                 ends_s, ends_c = np.cumsum(s), np.cumsum(c)
-                before_s = ends_s[starts] - s[starts]
-                before_c = ends_c[starts] - c[starts]
-                stop = before_s + budget
+                stop = ends_s[starts] - s[starts] + budget
                 at = np.minimum(np.searchsorted(ends_s, stop), self.n - 1)         # the company where the budget runs out
                 part = np.where(s[at] > 0, (stop - (ends_s[at] - s[at])) / np.where(s[at] > 0, s[at], 1), 0)
-                got = ends_c[at] - c[at] + np.clip(part, 0, 1) * c[at] - before_c
-                out[i, j] = np.where(budget > 0, got, 0).sum() / everything
-        return out
+                got = ends_c[at] - c[at] + np.clip(part, 0, 1) * c[at] - (ends_c[starts] - c[starts])
+                row.append(np.where(budget > 0, got, 0).sum() / everything)
+            return row
+
+        with ThreadPoolExecutor(THREADS) as pool:
+            return np.array(list(pool.map(one, range(draws))))
 
 
 def interval(values):

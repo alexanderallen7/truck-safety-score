@@ -132,7 +132,9 @@ def scramble(source, target, as_of, seed=2, companies_filed_later=False):
     db.execute(f"create temp table late_inspections as select inspection_id from {file(source, 'inspections')} where {late}")
     db.execute(f"""copy (
         select v.* replace (case when l.inspection_id is null then v.weight else (random() * 10)::int end as weight,
-                            case when l.inspection_id is null then v.oos else random() < 0.5 end as oos)
+                            case when l.inspection_id is null then v.oos else random() < 0.5 end as oos,
+                            case when court_day >= date '{as_of}' then random() < 0.5 else dismissed end as dismissed,
+                            case when court_day >= date '{as_of}' then random() < 0.5 else lesser end as lesser)
         from {file(source, 'violations')} v left join late_inspections l using (inspection_id)
     ) to {file(target, 'violations')} (format parquet, compression zstd)""")
     db.execute(f"""copy (
