@@ -168,3 +168,10 @@ the GLM as a table of relativities on invented fleets, with no premiums, because
 | # | Date | Before or after a result | What changed and why |
 |---|---|---|---|
 | 1 | December 29, 2026 | Before | The rules file for this project listed no public percentiles. Bus companies' percentiles are public, so check 4 of section 9 was added |
+| 2 | December 29, 2026 | Before | The server drops long downloads, so big files are read in pieces by month and each piece is checked against the server's count. The site answers from two copies, one a day behind the other, so a few pieces can be a day older than the rest |
+| 3 | December 29, 2026 | Before | Crash records before 2018 were left on the server. Nothing here looks back further than five years |
+| 4 | December 29, 2026 | Before | Court results on tickets were added to the files saved, because the score drops a violation when its ticket was dismissed |
+| 5 | December 29, 2026 | Before | Inspections start on December 29, 2023, which is 338 days before the first forecast date. Models look back 338 days on every date, so a count means the same thing when a model learns and when it's used. The current score still uses everything it can, up to its own 24 months. On the earlier period that is only 11 months, so the current score is weaker there than it would be in practice. That period is used only for choices about the other methods |
+| 6 | December 29, 2026 | Before | For check 1, the models also learn only from companies whose fleet size was filed before the forecast date. With that, nothing in the forecast comes from later, and check 11 scrambles the later fleet sizes too |
+| 7 | December 29, 2026 | Before | The approved version's list of violation groups is from June 2022. 91 codes added since then aren't in it. 82 get the group of the code most like theirs and 9 were placed by hand. `inputs/approved_violation_groups.csv` marks each one |
+| 8 | December 29, 2026 | Before | Earlier public tests of older versions exist: the agency's own (2014, on version 3.0) and one inside a GAO report (GAO-14-114, 2014). What wasn't found is a public test of the version in use now |
