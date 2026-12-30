@@ -17,7 +17,7 @@ where c.operation = 'A' and c.trucks >= 1
 create or replace temp table inspection_facts as
 select company,
        count(*)                                           as inspections,
-       sum(exp(-days_ago * ln(2) / 120))                  as inspections_recent,
+       round(sum(exp(-days_ago * ln(2) / 120)), 6)        as inspections_recent,   -- rounded so the order of adding can't matter
        count(*) filter (days_ago <= 90)                   as inspections_90,
        count(*) filter (level = 1)                        as level_1,
        count(*) filter (level = 2)                        as level_2,
@@ -73,7 +73,7 @@ select company,
        count(*) filter (days_ago > 1095 and days_ago <= 1826)          as crashes_4_5,
        count(*) filter (days_ago <= 730 and hurt)                      as crashes_hurt,
        count(*) filter (days_ago <= 730 and not_preventable)           as crashes_not_preventable,
-       sum(exp(-days_ago * ln(2) / 365))                               as crashes_recent
+       round(sum(exp(-days_ago * ln(2) / 365)), 6)                     as crashes_recent
 from (select c.*, l.as_of - c.day as days_ago from src_crashes c, look l
       where c.day < l.as_of and c.known < l.as_of and c.day >= l.as_of - 1826)
 group by company;

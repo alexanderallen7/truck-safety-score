@@ -73,7 +73,7 @@ def show(r):
         a, b = m.get("lead_range", (np.nan, np.nan))
         rows.append([name, f"{m['share']:.1%}", f"{low:.1%} to {high:.1%}", f"{m.get('lead', np.nan) * 100:+.1f}",
                      f"{a * 100:+.1f} to {b * 100:+.1f}", f"{m['companies']:,.0f}", f"{m['with_a_crash']:.1%}",
-                     f"{m['rate'] * 100:.3f}"])
+                     f"{m['rate'] * (1e6 if m['size'] > 1e8 else 100):.3f}"])
     print(f"{r['companies']:,} companies, {r['trucks']:,.0f} trucks, {r['crashes']:,.0f} crash records, "
           f"{r['picked_size']:,.0f} picked")
     print(pd.DataFrame(rows, columns=["method", "share", "range", "lead", "lead range", "companies", "any crash", "per 100"]).to_string(index=False))
