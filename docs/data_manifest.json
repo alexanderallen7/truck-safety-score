@@ -1,0 +1,144 @@
+{
+ "saved_on": "2026-12-29",
+ "source": "https://data.transportation.gov",
+ "files": [
+  {
+   "file": "citations",
+   "dataset": "qbt8-7vic",
+   "fetched_utc": "2026-12-30T00:57:08+00:00",
+   "rows": 28814,
+   "rows_on_server": 28814,
+   "bytes_received": 1915911,
+   "parquet_bytes": 162893
+  },
+  {
+   "file": "closing_orders",
+   "dataset": "p2mt-9ige",
+   "fetched_utc": "2026-12-30T00:29:44+00:00",
+   "rows": 408800,
+   "bytes_received": 36257900,
+   "parquet_bytes": 2353206
+  },
+  {
+   "file": "companies",
+   "dataset": "az4n-8mr2",
+   "fetched_utc": "2026-12-30T01:47:18+00:00",
+   "rows": 4548058,
+   "rows_on_server": 4548058,
+   "bytes_received": 1149178884,
+   "parquet_bytes": 85426638
+  },
+  {
+   "file": "crashes",
+   "dataset": "aayw-vxb3",
+   "fetched_utc": "2026-12-30T00:39:37+00:00",
+   "rows": 1665275,
+   "rows_on_server": 5049607,
+   "bytes_received": 549652857,
+   "parquet_bytes": 89092456,
+   "first_day": "2018-01-01",
+   "last_day": "2026-12-23"
+  },
+  {
+   "file": "inspections",
+   "dataset": "fx4q-ay7w",
+   "fetched_utc": "2026-12-30T01:05:19+00:00",
+   "rows": 8308121,
+   "rows_on_server": 8308113,
+   "bytes_received": 2708281961,
+   "parquet_bytes": 230748614,
+   "first_day": "2023-12-29",
+   "last_day": "2026-12-27"
+  },
+  {
+   "file": "sms_answers_interstate",
+   "dataset": "4y6x-dmck",
+   "fetched_utc": "2026-12-30T00:25:12+00:00",
+   "rows": 675421,
+   "bytes_received": 62195075,
+   "parquet_bytes": 5865185
+  },
+  {
+   "file": "sms_answers_intrastate",
+   "dataset": "h9zy-gjn8",
+   "fetched_utc": "2026-12-30T00:02:06+00:00",
+   "rows": 1462511,
+   "bytes_received": 131971979,
+   "parquet_bytes": 6322991
+  },
+  {
+   "file": "sms_buses_interstate",
+   "dataset": "m3ry-qcip",
+   "fetched_utc": "2026-12-30T00:25:26+00:00",
+   "rows": 6505,
+   "bytes_received": 1534693,
+   "parquet_bytes": 82340
+  },
+  {
+   "file": "sms_buses_intrastate",
+   "dataset": "h3zn-uid9",
+   "fetched_utc": "2026-12-30T00:25:38+00:00",
+   "rows": 19925,
+   "bytes_received": 4778092,
+   "parquet_bytes": 143092
+  },
+  {
+   "file": "sms_companies",
+   "dataset": "kjg3-diqy",
+   "fetched_utc": "2026-12-30T00:29:32+00:00",
+   "rows": 2137932,
+   "bytes_received": 415964476,
+   "parquet_bytes": 23036105
+  },
+  {
+   "file": "sms_crashes",
+   "dataset": "4wxs-vbns",
+   "fetched_utc": "2026-12-30T00:39:45+00:00",
+   "rows": 255950,
+   "rows_on_server": 255950,
+   "bytes_received": 27265266,
+   "parquet_bytes": 4581015,
+   "first_day": "2024-11-27",
+   "last_day": "2026-11-25"
+  },
+  {
+   "file": "sms_inspections",
+   "dataset": "rbkj-cgst",
+   "fetched_utc": "2026-12-30T01:37:21+00:00",
+   "rows": 5839206,
+   "rows_on_server": 5839206,
+   "bytes_received": 1210240757,
+   "parquet_bytes": 165654199,
+   "first_day": "2024-11-27",
+   "last_day": "2026-11-26"
+  },
+  {
+   "file": "sms_violations",
+   "dataset": "8mt8-2mdr",
+   "fetched_utc": "2026-12-30T00:57:02+00:00",
+   "rows": 6642314,
+   "rows_on_server": 6642314,
+   "bytes_received": 1263641649,
+   "parquet_bytes": 61477277,
+   "first_day": "2024-11-27",
+   "last_day": "2026-11-26"
+  },
+  {
+   "file": "units",
+   "dataset": "wt8s-2hbx",
+   "fetched_utc": "2026-12-30T00:12:50+00:00",
+   "rows": 13857067,
+   "bytes_received": 1182712881,
+   "parquet_bytes": 198151210
+  },
+  {
+   "file": "violations",
+   "dataset": "876r-jsdb",
+   "fetched_utc": "2026-12-30T00:55:44+00:00",
+   "rows": 13675344,
+   "rows_on_server": 13672508,
+   "bytes_received": 1366169779,
+   "parquet_bytes": 141028954
+  }
+ ]
+}

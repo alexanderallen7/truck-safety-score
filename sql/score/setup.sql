@@ -33,11 +33,12 @@ create or replace macro use_factor(combination, miles_per_truck, top) as (
     end
 );
 
--- p. 3-2: average trucks is now, six months ago and 18 months ago, divided by three.
+-- p. 3-2: average trucks is now, six months ago and 18 months ago, divided by three. The published measures only come
+-- out right if it's rounded to two decimals, which the methodology doesn't mention.
 create or replace temp table exposure as
 select company, combination, average_trucks,
        average_trucks * use_factor(combination, miles / nullif(average_trucks, 0), 200000) as weighted_trucks
 from (
-    select *, (trucks_now + coalesce(trucks_6, trucks_now) + coalesce(trucks_18, trucks_now)) / 3.0 as average_trucks
+    select *, round((trucks_now + coalesce(trucks_6, trucks_now) + coalesce(trucks_18, trucks_now)) / 3.0, 2) as average_trucks
     from companies
 );

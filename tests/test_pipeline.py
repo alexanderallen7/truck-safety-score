@@ -88,6 +88,28 @@ def test_a_record_counts_only_after_it_arrives(world, db):
     assert 0 < kept < dated
 
 
+def test_ticket_results_and_crash_inspections_change_what_counts(world, db, tmp_path):
+    day = date(2025, 10, 1)
+    made_up.save(pd.DataFrame({"inspection_id": [1, 2], "company": [5, 5], "day": pd.to_datetime([day, day]), "known": pd.to_datetime([day, day]),
+                               "level": [1, 1], "placarded": False, "tank": False, "after_crash": [False, True]}), tmp_path / "inspections.parquet")
+    row = {"counts_from": pd.NaT, "violation_group": "g", "disqualifying": False, "dismissed": False, "lesser": False,
+           "court_day": pd.Timestamp("2025-11-01")}
+    made_up.save(pd.DataFrame([
+        {**row, "inspection_id": 1, "code": "A", "category": "driver_fitness", "new_category": "driver_fitness", "weight": 8, "oos": True},
+        {**row, "inspection_id": 1, "code": "B", "category": "driver_fitness", "new_category": "driver_fitness", "weight": 8, "oos": True, "dismissed": True},
+        {**row, "inspection_id": 1, "code": "C", "category": "driver_fitness", "new_category": "driver_fitness", "weight": 8, "oos": True, "lesser": True},
+        {**row, "inspection_id": 2, "code": "D", "category": "vehicle_maintenance", "new_category": "vehicle_maintenance", "weight": 4, "oos": True},
+        {**row, "inspection_id": 2, "code": "E", "category": "driver_fitness", "new_category": "driver_fitness", "weight": 5, "oos": False},
+    ]), tmp_path / "violations.parquet")
+    made_up.save(pd.DataFrame({"company": [5], "day": pd.to_datetime([day]), "known": pd.to_datetime([day]), "hurt": True, "spill": False,
+                               "not_preventable": False}), tmp_path / "crashes.parquet")
+    folder, _ = world
+    pd.read_parquet(folder / "companies.parquet").head(1).assign(company=5).to_parquet(tmp_path / "companies.parquet")
+    count = lambda when: {(r[0], r[1], bool(r[2])) for r in (raw.score_tables(db, when, tmp_path), db.execute("select code, weight, oos from violations").fetchall())[1]}
+    assert count(date(2025, 12, 1)) == {("A", 8, True), ("C", 1, False), ("E", 5, False)}
+    assert count(date(2025, 10, 15)) == {("A", 8, True), ("B", 8, True), ("C", 8, True), ("E", 5, False)}     # before the court ruled
+
+
 def test_folds_keep_a_company_together():
     ids = np.arange(1, 10_001)
     assert (models.folds(ids) == models.folds(ids[::-1])[::-1]).all()

@@ -17,9 +17,8 @@ BASICS = {
     "Unsafe Driving": "unsafe_driving",
     "Hours-of-Service Compliance": "hours_of_service",
     "Vehicle Maintenance": "vehicle_maintenance",
-    "Controlled Substances/Alcohol": "controlled_substances",
+    "Controlled Substances/&#8203;Alcohol": "controlled_substances",      # that's how the file spells it
     "Hazardous Materials Compliance": "hazardous_materials",
-    "HM Compliance": "hazardous_materials",
     "Driver Fitness": "driver_fitness",
 }
 

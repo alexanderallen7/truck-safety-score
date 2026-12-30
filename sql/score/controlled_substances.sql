@@ -13,8 +13,7 @@ with once as (                      -- p. 3-17: a violation counts once per insp
            count(points)                                                as events,
            coalesce(bool_or(recent) filter (points is not null), false) as any_recent
     from dated_inspections left join found using (inspection_id)
-    where level in (1, 2, 3, 6)     -- p. 3-17: driver inspections,
-       or points is not null        -- and any other inspection that found one of these
+    where level in (1, 2, 3, 6)     -- p. 3-17: driver inspections. The agency's input has none of these from other levels
     group by all
 )
 select company, measure, events,

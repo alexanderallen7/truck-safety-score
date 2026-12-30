@@ -79,7 +79,8 @@ def world(folder, companies=3000, seed=1):
         "category": pick.category.to_numpy(), "weight": pick.weight.to_numpy(), "counts_from": pd.Series([pd.NaT] * len(which)),
         "new_category": new.category.to_numpy(), "violation_group": new.violation_group.to_numpy(),
         "disqualifying": (new.disqualifying == "Y").to_numpy(), "oos": rng.random(len(which)) < 0.15,
-        "unit": "D", "verification": "3",
+        "unit": "D", "verification": "3", "dismissed": rng.random(len(which)) < 0.01, "lesser": rng.random(len(which)) < 0.01,
+        "court_day": (pd.to_datetime(i.day.to_numpy()[which]) + pd.Timedelta(days=90)).date,
     }).to_parquet(folder / "violations.parquet")
 
     pd.DataFrame({"inspection_id": i.inspection_id, "vin": (ids[who] * 10_000 + rng.integers(0, trucks[who])).astype("uint64"),

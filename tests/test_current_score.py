@@ -104,11 +104,11 @@ def test_inspection_levels(fleet, category, levels):
     assert {n for n in range(1, 8) if fleet.get(category, n)} == levels
 
 
-def test_controlled_substances_takes_other_levels_only_with_a_violation(fleet):
+def test_controlled_substances_reads_driver_inspections_only(fleet):
     fleet.company(1)
-    fleet.inspect(1, level=1)
-    fleet.inspect(1, level=5)                                                          # clean, so left out
-    fleet.inspect(1, level=5, found=[("controlled_substances", "3925A", 10, False)])   # counts
+    fleet.inspect(1, level=1, found=[("controlled_substances", "3925A", 10, False)])
+    fleet.inspect(1, level=3)
+    fleet.inspect(1, level=4, found=[("controlled_substances", "3925A", 10, False)])   # not a driver inspection
     fleet.score()
     assert fleet.get("controlled_substances", 1) == pytest.approx(10 / 2)
 

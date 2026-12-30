@@ -16,10 +16,15 @@ FREEZE = ROOT / "docs" / "freeze.json"
 FIRST_DAY = date(2023, 12, 29)      # the oldest day in the inspection file
 
 
-def prepare(db):
-    WORK.mkdir(parents=True, exist_ok=True)
-    (WORK / "spill").mkdir(exist_ok=True)
-    stage_companies(db)
+def prepare(db, parts=("companies", "inspections", "violations", "trucks_seen", "crashes")):
+    (WORK / "spill").mkdir(parents=True, exist_ok=True)
+    make = {"companies": stage_companies, "inspections": prepare_inspections, "violations": prepare_violations,
+            "trucks_seen": prepare_trucks_seen, "crashes": prepare_crashes}
+    for name in parts:
+        make[name](db)
+
+
+def prepare_inspections(db):
     db.execute(f"""
         copy (
             select inspection_id, try_cast(dot_number as bigint) as company,
@@ -35,6 +40,9 @@ def prepare(db):
             from {saved('inspections')}
             where try_cast(dot_number as bigint) > 0
         ) to {work('inspections')} (format parquet, compression zstd)""")
+
+
+def prepare_violations(db):
     db.execute(f"""
         create or replace temp table weights as select * from read_csv('{(INPUTS / "violation_weights.csv").as_posix()}', header = true,
             columns = {{category: varchar, plain_code: varchar, code: varchar, weight: int, violation_group: varchar, counts_from: date, description: varchar}});
@@ -48,12 +56,20 @@ def prepare(db):
                 select viol_code, plain, w.category, w.weight, w.counts_from, g.category as new_category, g.violation_group,
                        g.disqualifying = 'Y' as disqualifying
                 from codes left join weights w on w.plain_code = plain left join groups g on g.plain_code = plain
+            ), court as (           -- what became of the ticket, if it went to court
+                select inspection_id, vioseqnum as seq_no,
+                       bool_or(citation_code = '3') as dismissed, bool_or(citation_code = '2') as lesser,
+                       min(strptime(left(change_date, 8), '%Y%m%d')::date) as court_day
+                from {saved('citations')} group by all
             )
             select v.inspection_id, v.seq_no, k.plain as code, k.category, k.weight, k.counts_from, k.new_category, k.violation_group,
                    k.disqualifying, v.out_of_service_indicator = 'Y' as oos, v.insp_viol_unit as unit,
-                   v.defect_verification_id as verification
-            from {saved('violations')} v join known k using (viol_code)
+                   v.defect_verification_id as verification, court.dismissed, court.lesser, court.court_day
+            from {saved('violations')} v join known k using (viol_code) left join court using (inspection_id, seq_no)
         ) to {work('violations')} (format parquet, compression zstd)""")
+
+
+def prepare_trucks_seen(db):
     db.execute(f"""
         copy (
             select inspection_id, hash(upper(trim(insp_unit_vehicle_id_number))) as vin,
@@ -61,7 +77,6 @@ def prepare(db):
             from {saved('units')}
             where insp_unit_number = '1' and length(trim(insp_unit_vehicle_id_number)) >= 11
         ) to {work('trucks_seen')} (format parquet, compression zstd)""")
-    prepare_crashes(db)
 
 
 def prepare_crashes(db):
@@ -87,6 +102,12 @@ def folder_file(folder, name):
     return f"'{(folder / (name + '.parquet')).as_posix()}'"
 
 
+def before_crash(category):
+    """The score leaves out violations a crash caused, and the public file doesn't say which those are. In the agency's
+    own input, 73% of vehicle violations found right after a crash are left out and 90% or more of driver ones stay."""
+    return f"not (after_crash and {category} in ('vehicle_maintenance', 'vehicle_maintenance_driver', 'hazardous_materials'))"
+
+
 def score_tables(db, as_of, folder=WORK, extra=""):
     """What the agency's system held on a date, in the shape the scoring rules read."""
     f = lambda name: folder_file(folder, name)
@@ -96,14 +117,18 @@ def score_tables(db, as_of, folder=WORK, extra=""):
         select inspection_id, company, day, level, placarded, tank, after_crash
         from {f('inspections')}
         where day < date '{as_of}' and known < date '{as_of}' and day >= date '{as_of}' - interval 24 month;
+        create or replace temp table counted as             -- methodology p. 2-3 and footnote 8
+        select v.*, coalesce(lesser and court_day < date '{as_of}', false) as reduced
+        from {f('violations')} v join inspections using (inspection_id)
+        where not coalesce(dismissed and court_day < date '{as_of}', false);
         create or replace temp table violations as
-        select inspection_id, v.category, code, weight, oos
-        from {f('violations')} v join inspections using (inspection_id)
-        where v.category is not null and (counts_from is null or counts_from < date '{as_of}');
+        select inspection_id, v.category, code, case when reduced then 1 else weight end as weight, oos and not reduced as oos
+        from counted v join inspections using (inspection_id)
+        where v.category is not null and (counts_from is null or counts_from < date '{as_of}') and {before_crash('v.category')};
         create or replace temp table new_violations as
-        select inspection_id, new_category as category, violation_group, oos, disqualifying
-        from {f('violations')} v join inspections using (inspection_id)
-        where new_category is not null;
+        select inspection_id, new_category as category, violation_group, oos and not reduced as oos, disqualifying
+        from counted join inspections using (inspection_id)
+        where new_category is not null and {before_crash('new_category')};
         create or replace temp table crashes as
         select company, day, hurt, spill, not_preventable
         from {f('crashes')} where day < date '{as_of}' and known < date '{as_of}' and day >= date '{as_of}' - interval 24 month;

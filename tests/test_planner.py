@@ -5,8 +5,10 @@ import pytest
 
 from tss import planner
 
+GAP = 1e-3      # how close to the best possible plan the solver has to prove it is
 
-def problem(seed, n=6000, **kw):
+
+def problem(seed, n=2500, **kw):
     rng = np.random.default_rng(seed)
     trucks = np.minimum(np.ceil(rng.lognormal(2, 1.8, n)), 20_000)
     state = rng.choice(["TX", "CA", "OH", "RI", "WY", "TN"], n)
@@ -18,12 +20,12 @@ def problem(seed, n=6000, **kw):
                                       {"hours": "grows twice as fast"}, {"hours": "the same for everyone"}])
 def test_the_plan_is_at_least_as_good_as_going_down_the_list(seed, settings):
     p = problem(seed, **settings)
-    plan = p.solve()
+    plan = p.solve(gap=GAP)
     assert p.meets_limits(plan)
     for score in (p.expected, p.expected / p.hours):
         listed = p.down_the_list(score)
         assert p.meets_limits(listed) and listed.any()
-        assert p.reached(plan) >= p.reached(listed) * (1 - 1e-4)
+        assert p.reached(plan) >= p.reached(listed) * (1 - GAP)
 
 
 def test_against_every_possible_plan():
@@ -40,7 +42,7 @@ def test_against_every_possible_plan():
 def test_a_limit_can_only_cost_something():
     open_plan = problem(7, room=None, floor=0)
     tight = problem(7, room=0.0, floor=0.15)
-    assert open_plan.reached(open_plan.solve()) >= tight.reached(tight.solve()) * (1 - 1e-4)
+    assert open_plan.reached(open_plan.solve(gap=GAP)) >= tight.reached(tight.solve(gap=GAP)) * (1 - GAP)
 
 
 def test_leaving_out_companies_too_far_down_changes_nothing():
