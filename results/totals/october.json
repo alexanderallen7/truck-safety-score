@@ -1,0 +1,202 @@
+{
+ "all": {
+  "companies": 276085,
+  "trucks": 4719053.0,
+  "crashes": 8493.0,
+  "picked_size": 1334530.0,
+  "size": 4719053.0,
+  "by_chance": 0.260163185,
+  "methods": {
+   "current": {
+    "share": 0.399152243,
+    "crashes": 3390.0,
+    "size": 1334530.0,
+    "rate": 0.00254022015,
+    "companies": 45291.0,
+    "companies_touched": 45291,
+    "with_a_crash": 0.0519529266,
+    "share_range": [
+     0.37858719,
+     0.41818578
+    ],
+    "lead": 0.0,
+    "lead_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "approved": {
+    "share": 0.405905513,
+    "crashes": 3447.35552,
+    "size": 1334530.0,
+    "rate": 0.00258319822,
+    "companies": 45302.5038,
+    "companies_touched": 45309,
+    "with_a_crash": 0.0521915736,
+    "share_range": [
+     0.380893031,
+     0.427126839
+    ],
+    "lead": 0.00675326974,
+    "lead_range": [
+     -0.00734786977,
+     0.0194169084
+    ]
+   },
+   "simple": {
+    "share": 0.515082321,
+    "crashes": 4374.59415,
+    "size": 1334530.0,
+    "rate": 0.00327800361,
+    "companies": 45293.0178,
+    "companies_touched": 45298,
+    "with_a_crash": 0.0610658261,
+    "share_range": [
+     0.492482087,
+     0.532723498
+    ],
+    "lead": 0.115930078,
+    "lead_range": [
+     0.0955758159,
+     0.132843191
+    ]
+   },
+   "glm": {
+    "share": 0.530354342,
+    "crashes": 4504.29943,
+    "size": 1334530.0,
+    "rate": 0.00337519533,
+    "companies": 45490.7483,
+    "companies_touched": 45497,
+    "with_a_crash": 0.0640178752,
+    "share_range": [
+     0.5088795,
+     0.550352955
+    ],
+    "lead": 0.131202099,
+    "lead_range": [
+     0.11421063,
+     0.149884842
+    ]
+   },
+   "trees": {
+    "share": 0.547613427,
+    "crashes": 4650.88084,
+    "size": 1334530.0,
+    "rate": 0.00348503281,
+    "companies": 45438.8378,
+    "companies_touched": 45445,
+    "with_a_crash": 0.0661880038,
+    "share_range": [
+     0.52474935,
+     0.565319256
+    ],
+    "lead": 0.148461184,
+    "lead_range": [
+     0.129296079,
+     0.164105057
+    ]
+   }
+  }
+ },
+ "filed": {
+  "companies": 238017,
+  "trucks": 3888053.0,
+  "crashes": 6827.0,
+  "picked_size": 1074974.0,
+  "size": 3888053.0,
+  "by_chance": 0.254011993,
+  "methods": {
+   "current": {
+    "share": 0.382452029,
+    "crashes": 2611.0,
+    "size": 1074974.0,
+    "rate": 0.00242889595,
+    "companies": 37846.0,
+    "companies_touched": 37846,
+    "with_a_crash": 0.0474026317,
+    "share_range": [
+     0.359247512,
+     0.407840613
+    ],
+    "lead": 0.0,
+    "lead_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "approved": {
+    "share": 0.389772444,
+    "crashes": 2660.97648,
+    "size": 1074974.0,
+    "rate": 0.00247538683,
+    "companies": 37862.1408,
+    "companies_touched": 37869,
+    "with_a_crash": 0.0476595245,
+    "share_range": [
+     0.362804965,
+     0.418418142
+    ],
+    "lead": 0.00732041564,
+    "lead_range": [
+     -0.00858990227,
+     0.023815409
+    ]
+   },
+   "simple": {
+    "share": 0.509701302,
+    "crashes": 3479.73079,
+    "size": 1074974.0,
+    "rate": 0.00323703717,
+    "companies": 37827.2996,
+    "companies_touched": 37833,
+    "with_a_crash": 0.0573207482,
+    "share_range": [
+     0.480431854,
+     0.531166714
+    ],
+    "lead": 0.127249274,
+    "lead_range": [
+     0.101958531,
+     0.147345386
+    ]
+   },
+   "glm": {
+    "share": 0.520086677,
+    "crashes": 3550.63174,
+    "size": 1074974.0,
+    "rate": 0.00330299314,
+    "companies": 37971.196,
+    "companies_touched": 37976,
+    "with_a_crash": 0.0593497286,
+    "share_range": [
+     0.488921112,
+     0.540707642
+    ],
+    "lead": 0.137634648,
+    "lead_range": [
+     0.113004278,
+     0.155330592
+    ]
+   },
+   "trees": {
+    "share": 0.535703793,
+    "crashes": 3657.24979,
+    "size": 1074974.0,
+    "rate": 0.00340217512,
+    "companies": 37980.1208,
+    "companies_touched": 37986,
+    "with_a_crash": 0.061384136,
+    "share_range": [
+     0.506170594,
+     0.556831655
+    ],
+    "lead": 0.153251764,
+    "lead_range": [
+     0.128382416,
+     0.172434433
+    ]
+   }
+  }
+ }
+}
