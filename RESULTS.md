@@ -3209,8 +3209,8 @@ The rebuild.
 
 | Name | Shown as | What it is |
 |---|---|---|
-| `run.minutes` | 14 | Minutes to rebuild everything from the saved files |
-| `run.peak_gb` | 5.8 | Most memory any step used, GB |
+| `run.minutes` | 13 | Minutes to rebuild everything from the saved files |
+| `run.peak_gb` | 5.5 | Most memory any step used, GB |
 
 ## source
 

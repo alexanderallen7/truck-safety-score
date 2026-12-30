@@ -105,13 +105,13 @@
   "note": "Planner settings: least share of hours for each fleet size"
  },
  "run.minutes": {
-  "value": 14.433333333333334,
-  "text": "14",
+  "value": 12.983333333333333,
+  "text": "13",
   "note": "Minutes to rebuild everything from the saved files"
  },
  "run.peak_gb": {
-  "value": 5.8,
-  "text": "5.8",
+  "value": 5.5,
+  "text": "5.5",
   "note": "Most memory any step used, GB"
  },
  "data.inspections": {

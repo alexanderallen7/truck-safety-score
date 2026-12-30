@@ -58,6 +58,6 @@ python -m pytest
 python -m tss site
 ```
 
-The tests use made-up companies and the pages build from saved totals, so neither needs a download. To rebuild everything, `python -m tss.download 2026-12-29` saves the files and `python -m tss build` makes every table and page. The test that scrambles the future is on its own, `python -m tss.look_ahead`, because it needs more memory and time than the rest. The government drops its oldest inspections as new ones arrive, so a later download won't give exactly these numbers. The rebuild took 14 minutes and up to 5.8 GB of memory on my laptop.
+The tests use made-up companies and the pages build from saved totals, so neither needs a download. To rebuild everything, `python -m tss.download 2026-12-29` saves the files and `python -m tss build` makes every table and page. The test that scrambles the future is on its own, `python -m tss.look_ahead`, because it needs more memory and time than the rest. The government drops its oldest inspections as new ones arrive, so a later download won't give exactly these numbers. On my laptop the tables took 13 minutes and up to 5.5 GB of memory, and the pages took under a minute more.
 
 No company is named anywhere here. The files with company numbers aren't in the repository, and a test looks for any that slip in.

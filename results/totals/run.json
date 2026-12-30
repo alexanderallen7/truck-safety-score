@@ -4,45 +4,45 @@
    "step": "raw",
    "seconds": 16,
    "peak_gb": 2.9,
-   "lowest_free_gb": 72.2
+   "lowest_free_gb": 71.3
   },
   {
    "step": "check_key",
-   "seconds": 146,
-   "peak_gb": 3.5,
-   "lowest_free_gb": 69.9
+   "seconds": 132,
+   "peak_gb": 3.6,
+   "lowest_free_gb": 69.1
   },
   {
    "step": "checks main",
-   "seconds": 44,
-   "peak_gb": 4.8,
-   "lowest_free_gb": 71.9
+   "seconds": 42,
+   "peak_gb": 3.2,
+   "lowest_free_gb": 69.3
   },
   {
    "step": "checks checks",
-   "seconds": 227,
-   "peak_gb": 5.2,
-   "lowest_free_gb": 71.4
+   "seconds": 298,
+   "peak_gb": 5.5,
+   "lowest_free_gb": 70.5
   },
   {
    "step": "checks dates",
-   "seconds": 177,
-   "peak_gb": 5.7,
-   "lowest_free_gb": 71.2
+   "seconds": 124,
+   "peak_gb": 5.5,
+   "lowest_free_gb": 70.3
   },
   {
    "step": "october",
-   "seconds": 84,
-   "peak_gb": 5.8,
-   "lowest_free_gb": 70.9
+   "seconds": 60,
+   "peak_gb": 4.0,
+   "lowest_free_gb": 70.3
   },
   {
    "step": "parts",
-   "seconds": 172,
-   "peak_gb": 3.4,
-   "lowest_free_gb": 73.1
+   "seconds": 107,
+   "peak_gb": 3.9,
+   "lowest_free_gb": 71.8
   }
  ],
- "seconds": 866,
- "peak_gb": 5.8
+ "seconds": 779,
+ "peak_gb": 5.5
 }
