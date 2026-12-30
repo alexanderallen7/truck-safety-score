@@ -14,8 +14,8 @@ def problem(seed, n=2500, **kw):
     state = rng.choice(["TX", "CA", "OH", "RI", "WY", "TN"], n)
     p = planner.Problem(trucks * rng.gamma(2, 0.01, n), trucks, state, **{"total": 0.2, **kw})
     # Only six states are in this world, so the hours are what those six did.
-    done = planner.visits_by_state()
-    p.total_hours = 0.2 * planner.MEDIAN_HOURS * sum(done[s] for s in set(state))
+    done = planner.hours_by_state()
+    p.total_hours = 0.2 * sum(done[s] for s in set(state))
     return p
 
 
@@ -73,3 +73,11 @@ def test_a_group_with_few_companies_doesnt_hold_the_rest_back():
     plan = p.solve(gap=GAP)
     assert p.hours[plan].sum() > 0.99 * p.total_hours
     assert (p.group[plan] == 4).sum() >= 3
+
+
+def test_hours_follow_the_kind_of_investigation():
+    """A focused visit takes 11.75 hours and an off-site one 8.50, so a state's hours aren't its count times a full visit."""
+    ak = planner.last_year()["AK"]
+    assert ak["investigations"] == ak["full_on_site"] + ak["focused_on_site"] + ak["off_site"] + ak["other"]
+    assert planner.hours_by_state()["AK"] == pytest.approx(7 * 16.88 + 3 * 11.75 + 7 * 8.50)
+    assert all(r["investigations"] == sum(r[k] for k in planner.BY_KIND) for r in planner.last_year().values())

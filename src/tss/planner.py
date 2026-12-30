@@ -15,9 +15,10 @@ from tss.stage import INPUTS
 GROUPS = ["1 to 4", "5 to 19", "20 to 99", "100 to 999", "1,000 or more"]
 GROUP_ENDS = [4, 19, 99, 999]
 
-# Median labor hours for an onsite comprehensive investigation in the 2008-09 field test: 16.88 (UMTRI evaluation,
-# table 57). That is the published number. How it changes with fleet size isn't published, so these are assumptions.
-MEDIAN_HOURS = 16.88
+# Median labor hours in the 2008-09 field test (UMTRI evaluation, tables 55 to 57). Investigations of any other kind,
+# under 2% of them, get the focused time. How hours change with fleet size isn't published, so HOURS is an assumption.
+MEDIAN_HOURS = 16.88        # a full visit on site, which is what the planner plans
+BY_KIND = {"full_on_site": MEDIAN_HOURS, "focused_on_site": 11.75, "off_site": 8.50, "other": 11.75}
 HOURS = {
     "grows with fleet size": [12, 17, 24, 40, 80],
     "the same for everyone": [MEDIAN_HOURS] * 5,
@@ -29,26 +30,32 @@ def group(trucks):
     return np.searchsorted(GROUP_ENDS, np.asarray(trucks), side="left")
 
 
-def visits_by_state():
+def last_year():
+    """Investigations by state and kind in fiscal 2026."""
     with open(INPUTS / "investigations_by_state.csv", encoding="utf-8") as f:
-        return {r["state"]: int(r["investigations"]) for r in csv.DictReader(f)}
+        return {r["state"]: {k: int(v) for k, v in r.items() if k != "state"} for r in csv.DictReader(f)}
+
+
+def hours_by_state():
+    """Inspector hours each state spent last year, from how many investigations of each kind it did."""
+    return {s: sum(r[k] * h for k, h in BY_KIND.items()) for s, r in last_year().items()}
 
 
 class Problem:
-    """expected: crashes expected at each company. room: how far over last year's visits a state can go. floor: the share
+    """expected: crashes expected at each company. room: how far over last year's hours a state can go. floor: the share
     of the hours every fleet-size group gets, or half of its companies if that takes less."""
 
     def __init__(self, expected, trucks, state, hours="grows with fleet size", total=1.0, room=0.25, floor=0.1):
         self.expected = np.asarray(expected, float)
         self.group = group(trucks)
-        done = visits_by_state()
+        done = hours_by_state()
         self.states = sorted(done)
         at = {s: i for i, s in enumerate(self.states)}
         self.state = np.array([at.get(s, -1) for s in state])
         self.hours = np.asarray(HOURS[hours], float)[self.group]
-        last_year = np.array([done[s] for s in self.states], float) * MEDIAN_HOURS
-        self.total_hours = total * last_year.sum()
-        self.state_hours = None if room is None else total * (1 + room) * last_year
+        spent = np.array([done[s] for s in self.states], float)
+        self.total_hours = total * spent.sum()
+        self.state_hours = None if room is None else total * (1 + room) * spent
         self.floor = floor
         self.n = len(self.expected)
 
