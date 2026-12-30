@@ -72,3 +72,17 @@ def test_draws_are_paired_and_repeatable():
     assert (a == b).all()
     low, high = interval(a[:, 1] - a[:, 0])
     assert low < c.share("truth") - c.share("current") < high
+
+
+def test_the_fast_resampling_gives_the_same_answer_as_the_plain_one():
+    rng = np.random.default_rng(12)
+    n = 4000
+    size = np.ceil(rng.lognormal(1.5, 1.5, n))
+    c = Contest(size, rng.poisson(size * 0.05), rng.random(n) < 0.1, band(size) * 10 + rng.integers(0, 6, n))
+    c.order("a", rng.random(n))
+    c.order("b", size * rng.random(n))
+    fast = c.draws(["current", "a", "b"], 40, seed=5)
+    again = np.random.default_rng(5)
+    for row in fast:
+        w = np.bincount(again.integers(0, n, n), minlength=n).astype(float)
+        assert row == pytest.approx([c.share(name, w) for name in ("current", "a", "b")], abs=1e-9)

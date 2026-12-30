@@ -56,6 +56,6 @@ def snapshot(db, as_of, folder=WORK, with_scores=True, look_back=LOOK_BACK):
     if with_scores:
         f = f.merge(scores(db, as_of, folder), on="company", how="left")
         for c in [c for c in f.columns if c.startswith("flagged") or c == "new_flagged"]:
-            f[c] = f[c].fillna(False).astype(bool)
+            f[c] = f[c].eq(True)
         f["over"], f["new_over"] = f["over"].fillna(-101), f["new_over"].fillna(-101)
     return f

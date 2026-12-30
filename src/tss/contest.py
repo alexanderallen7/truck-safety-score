@@ -74,12 +74,40 @@ class Contest:
         }
 
     def draws(self, names, draws=DRAWS, seed=SEED):
-        """Shares of later crashes in resamples of whole companies, with the picks made again each time."""
+        """Shares of later crashes in resamples of whole companies, with the picks made again each time.
+
+        The same answer as share(name, weight), worked out faster: with the companies in list order, running totals
+        of size and crashes say where each cell's budget runs out.
+        """
         rng = np.random.default_rng(seed)
+        by_cell = np.argsort(self.cells, kind="stable")
+        ready = {}
+        for name in names:
+            if name != "current":
+                o, starts = self.orders[name]
+                ready[name] = (o, starts, self.size[o], self.crashes[o])
+        flagged_size, flagged_crashes = self.size * self.flagged, self.crashes * self.flagged
+        first = np.searchsorted(self.cells[by_cell], np.arange(self.k))
         out = np.empty((draws, len(names)))
         for i in range(draws):
             w = np.bincount(rng.integers(0, self.n, self.n), minlength=self.n).astype(float)
-            out[i] = [self.share(name, w) for name in names]
+            everything = w @ self.crashes
+            budget = np.add.reduceat((flagged_size * w)[by_cell], first)
+            for j, name in enumerate(names):
+                if name == "current":
+                    out[i, j] = (w @ flagged_crashes) / everything
+                    continue
+                o, starts, size, crashes = ready[name]
+                wo = w[o]
+                s, c = size * wo, crashes * wo
+                ends_s, ends_c = np.cumsum(s), np.cumsum(c)
+                before_s = ends_s[starts] - s[starts]
+                before_c = ends_c[starts] - c[starts]
+                stop = before_s + budget
+                at = np.minimum(np.searchsorted(ends_s, stop), self.n - 1)         # the company where the budget runs out
+                part = np.where(s[at] > 0, (stop - (ends_s[at] - s[at])) / np.where(s[at] > 0, s[at], 1), 0)
+                got = ends_c[at] - c[at] + np.clip(part, 0, 1) * c[at] - before_c
+                out[i, j] = np.where(budget > 0, got, 0).sum() / everything
         return out
 
 

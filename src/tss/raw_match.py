@@ -13,7 +13,7 @@ from tss.stage import saved
 AS_OF = date(2026, 11, 27)          # the agency's run covers everything recorded through November 26, 2026
 TEXAS_FROM = date(2026, 8, 6)       # Texas violations stop reaching the score between this day and August 13
 REASONS = {
-    1: "Every inspection of the company is left out of the public file",
+    1: "The company has closed, or is held back from every public company file, so none of its inspections are public",
     2: "Texas violations since August 6, 2026 that never reached the score",
     3: "Violations found right after a crash",
     4: "Other violations in one file and not the other",

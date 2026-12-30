@@ -93,6 +93,7 @@ def table(f):
     x["crashes_5"] = x.crashes_2 + f.crashes_3 + f.crashes_4_5
     x["crashes_5_per_truck"] = x.crashes_5 / trucks
     x["crashes_older_per_truck"] = (f.crashes_3 + f.crashes_4_5) / trucks
+    x["crashes_recent"] = f.crashes_recent
     x["crashes_recent_per_truck"] = f.crashes_recent / trucks
     x["trucks_seen"] = f.trucks_seen
     x["trucks_seen_per_truck"] = f.trucks_seen / trucks
@@ -103,7 +104,7 @@ def table(f):
     return x
 
 
-TRIED_LATER = ["crashes_5", "crashes_5_per_truck", "crashes_older_per_truck", "crashes_recent_per_truck",
+TRIED_LATER = ["crashes_5", "crashes_5_per_truck", "crashes_older_per_truck", "crashes_recent", "crashes_recent_per_truck",
                "trucks_seen", "trucks_seen_per_truck", "inspections_recent_per_truck", "inspections_90_share",
                "after_crash_per_truck", "miles_per_truck"]
 
