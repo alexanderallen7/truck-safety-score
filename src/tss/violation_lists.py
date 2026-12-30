@@ -32,6 +32,21 @@ APPROVED = {
 }
 
 
+# The approved version's list is from June 2022, so codes added since then have no group in it. They get the group of
+# the code that starts the most like theirs, except for these, where that lands on something unrelated.
+BY_HAND = {
+    "392.2-LCDLR": ("driver_fitness", "Restriction or No Endorsement"),
+    "392.2-LCDLRN": ("driver_fitness", "Restriction or No Endorsement"),
+    "392.2-NCDLR": ("driver_fitness", "Restriction or No Endorsement"),
+    "392.2-SLLML": ("unsafe_driving", "Failing to Maintain Lane"),
+    "393.17B2LSLDMWR": ("vehicle_maintenance_driver", "Lighting - Driver Observed"),
+    "393.3-SV": ("vehicle_maintenance_driver", "Driver Visibility Obstructed"),
+    "396.3A1E-PNCNB": ("vehicle_maintenance", "Brakes"),
+    "396.7-CDMMNU": ("vehicle_maintenance_driver", "Coupling Device"),
+    "396.7-CDPHNU": ("vehicle_maintenance_driver", "Coupling Device"),
+}
+
+
 def plain(code):
     """393.9A-LIL and 3939ALIL are the same violation, so keep only letters and digits."""
     return re.sub(r"[^A-Z0-9]", "", str(code).upper())
@@ -68,7 +83,24 @@ def approved_rows():
                 continue
             disqualifies = category == "unsafe_driving" and str(rest[0]).strip().upper() == "Y"
             yield [category, plain(code), str(code).strip(), " ".join(str(group).split()),
-                   "Y" if disqualifies else "N", " ".join(str(what).split())]
+                   "Y" if disqualifies else "N", " ".join(str(what).split()), "agency's list"]
+
+
+def newer_rows(now, approved):
+    """Codes the score uses today that are newer than the approved version's list."""
+    def alike(a, b):
+        return next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+    have = {row[1] for row in approved}
+    for _, key, code, _, _, _, what in now:
+        if key in have:
+            continue
+        if code in BY_HAND:
+            category, group = BY_HAND[code]
+            like = next(r for r in approved if (r[0], r[3]) == (category, group))
+            yield [category, key, code, group, like[4], what, "placed by hand"]
+        else:
+            like = max(approved, key=lambda r: alike(r[1], key))
+            yield [like[0], key, code, like[3], like[4], what, f"closest code, {like[2]}"]
 
 
 def write(name, header, rows):
@@ -92,13 +124,12 @@ def write(name, header, rows):
 def main():
     INPUTS.mkdir(exist_ok=True)
     now = write("violation_weights.csv",
-                ["category", "plain_code", "code", "weight", "violation_group", "counts_from", "description"], current_rows())
-    new = write("approved_violation_groups.csv",
-                ["category", "plain_code", "code", "violation_group", "disqualifying", "description"], approved_rows())
-    a, b = {r[1] for r in now}, {r[1] for r in new}
-    print(len(a - b), "codes in the score in use have no group in the approved version;", len(b - a), "the other way")
-    print(sorted(a - b)[:60])
-    print("groups", len({(r[0], r[3]) for r in new}))
+                ["category", "plain_code", "code", "weight", "violation_group", "counts_from", "description"],
+                list(current_rows()))
+    approved = list(approved_rows())
+    write("approved_violation_groups.csv",
+          ["category", "plain_code", "code", "violation_group", "disqualifying", "description", "source"],
+          approved + list(newer_rows(now, approved)))
 
 
 if __name__ == "__main__":
