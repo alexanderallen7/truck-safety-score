@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block description %}Which companies to visit with a fixed number of inspector hours, state limits and a minimum for every fleet size, and what each limit costs.{% endblock %}
+{% block main %}
+<h1>With the same inspector hours, planned visits reach companies with {{ n("planner.best.share") }} of later crashes. Taking the government's flagged companies biggest first reaches {{ n("planner.list_current_biggest.share") }}.</h1>
+<p>Ranking companies is only half the job. Someone has {{ n("planner.hours") }} hours, bigger fleets take longer, each state can only do so many visits, and no size of company can be ignored. The planner picks the visits that reach the most expected crashes inside those limits.</p>
+<p><b>These are crashes at the companies visited.</b> A visit won't prevent all of them, and nothing here measures how many it would. A crash record doesn't say who was at fault either.</p>
+
+<section class="form" id="try" hidden aria-labelledby="try-h">
+<h2 id="try-h">Change the limits</h2>
+<div class="picks">
+<div class="pick"><label for="hours">How visit time grows</label><select id="hours">{% for h in grid.hours %}<option value="{{ loop.index0 }}"{% if h == start.hours %} selected{% endif %}>{{ h|capitalize }}</option>{% endfor %}</select></div>
+<div class="pick"><label for="total">Hours, against last year</label><select id="total">{% for x in grid.total %}<option value="{{ loop.index0 }}"{% if x == start.total %} selected{% endif %}>{{ "%.0f%%" % (x * 100) }}</option>{% endfor %}</select></div>
+<div class="pick"><label for="room">How far a state can go over last year</label><select id="room">{% for x in grid.room %}<option value="{{ loop.index0 }}"{% if x == start.room %} selected{% endif %}>{{ "No limit" if x is none else ("%.0f%%" % (x * 100)) }}</option>{% endfor %}</select></div>
+<div class="pick"><label for="floor">Least share of hours for each fleet size</label><select id="floor">{% for x in grid.floor %}<option value="{{ loop.index0 }}"{% if x == start.floor %} selected{% endif %}>{{ "%.0f%%" % (x * 100) }}</option>{% endfor %}</select></div>
+</div>
+<p class="answer" role="status" aria-live="polite"><b id="visits"></b> visits, to companies that had <b id="share"></b> of later crashes.</p>
+<p id="mix"></p>
+</section>
+
+<h2>Against going down a list</h2>
+<p>Every row has the same hours, state limits and minimums. The first is the planner. The others take a ranked list from the top and skip a company when it doesn't fit.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Plans"><table>
+<thead><tr><th>How visits are picked</th><th>Visits</th><th>Expected crash records</th><th>Crash records that happened</th><th>Share of all of them</th></tr></thead><tbody>
+{% for k, name in [("best", "The planner"), ("list_trees_per_hour", "Model, by crashes per hour of visit"), ("list_trees_total", "Model, by crashes per company"), ("list_simple", "Simple rule, by crashes per hour of visit"), ("list_biggest", "Biggest fleets, with no score"), ("list_current_biggest", "Government's flagged companies, biggest first"), ("list_trees_rate", "Model, by crashes per truck"), ("list_current", "Government's list, furthest over the cutoffs first"), ("list_approved", "Approved version, furthest over the cutoffs first")] %}
+<tr><td>{{ name }}</td><td>{{ n("planner." ~ k ~ ".visits") }}</td><td>{{ n("planner." ~ k ~ ".expected") }}</td><td>{{ n("planner." ~ k ~ ".crashes") }}</td><td>{{ n("planner." ~ k ~ ".share") }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p><b>Fleet size does a lot of the work here.</b> Bigger fleets have more crashes, and a visit doesn't take that much longer. So visiting the biggest fleets with no score at all reaches {{ n("planner.list_biggest.share") }}, which is more than any version of the government's list. The main test on the first page keeps the number of trucks the same in every size group, so size can't help anyone there.</p>
+<p>The planner is only {{ n("planner.list_trees_per_hour.against") }} better than sorting the model's forecasts by crashes per hour of visit. What it adds is proof: for every setting above, no plan inside the limits could reach over {{ n("planner.worst_gap") }} more expected crashes than the one shown.</p>
+
+<h2>What each limit costs</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="What each limit costs"><table>
+<thead><tr><th>Plan</th><th>Visits</th><th>Expected crash records</th><th>More than the starting plan</th></tr></thead><tbody>
+<tr><td>Starting plan, with every limit</td><td>{{ n("planner.best.visits") }}</td><td>{{ n("planner.best.expected") }}</td><td></td></tr>
+{% for k, name in [("without_states", "No state limits"), ("without_floor", "No minimum for each fleet size"), ("without_either", "Neither")] %}
+<tr><td>{{ name }}</td><td>{{ n("planner." ~ k ~ ".visits") }}</td><td>{{ n("planner." ~ k ~ ".expected") }}</td><td>{{ n("planner." ~ k ~ ".against") }}</td></tr>
+{% endfor %}</tbody></table></div>
+
+<h2>Where the limits come from</h2>
+<ul>
+<li><b>Published:</b> {{ n("planner.done") }} investigations finished in fiscal 2026, by state, and a median of {{ n("planner.median_hours") }} hours for a full visit on site, from a field test in 2008 and 2009. Those two give the total hours.</li>
+<li><b>My assumptions:</b> how visit time grows with fleet size, how far a state can go over last year, and the minimum for each fleet size. I didn't find published figures for any of them, so change them above and see what moves.</li>
+</ul>
+{% endblock %}
+{% block script %}
+<script>
+(() => {
+  const plans = {{ plans | tojson }}, names = ["1 to 4 trucks", "5 to 19", "20 to 99", "100 to 999", "1,000 or more"];
+  const picks = ["hours", "total", "room", "floor"].map(id => document.getElementById(id));
+  const show = () => {
+    const [visits, share, ...mix] = plans[picks.map(s => s.value).join("-")];
+    document.getElementById("visits").textContent = visits;
+    document.getElementById("share").textContent = share;
+    document.getElementById("mix").textContent = "Visits by fleet size: " + mix.map((v, i) => `${names[i]}, ${v}`).join("; ") + ".";
+  };
+  picks.forEach(s => s.addEventListener("change", show));
+  document.getElementById("try").hidden = false;
+  show();
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,4467 @@
+{
+ "start": {
+  "hours": "grows with fleet size",
+  "total": 1.0,
+  "room": 0.25,
+  "floor": 0.1
+ },
+ "all_crashes": 78724.0,
+ "grid": [
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 0.75,
+    "room": 0.0,
+    "floor": 0.0
+   },
+   "gap": 0.000615400589,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3783,
+   "hours": 127259.0,
+   "expected": 27270.1127,
+   "crashes": 28966.0,
+   "share": 0.367943702,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 142,
+     "hours": 1704.0,
+     "crashes": 89.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 259,
+     "hours": 4403.0,
+     "crashes": 268.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1558,
+     "hours": 37392.0,
+     "crashes": 3450.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1554,
+     "hours": 62160.0,
+     "crashes": 11529.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 270,
+     "hours": 21600.0,
+     "crashes": 13630.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 0.75,
+    "room": 0.0,
+    "floor": 0.1
+   },
+   "gap": 0.000496645042,
+   "nodes": 1,
+   "finished": true,
+   "visits": 4516,
+   "hours": 127314.0,
+   "expected": 26877.2733,
+   "crashes": 28487.0,
+   "share": 0.361859153,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1063,
+     "hours": 12756.0,
+     "crashes": 317.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 750,
+     "hours": 12750.0,
+     "crashes": 657.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1052,
+     "hours": 25248.0,
+     "crashes": 2807.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1388,
+     "hours": 55520.0,
+     "crashes": 11126.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 263,
+     "hours": 21040.0,
+     "crashes": 13580.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 0.75,
+    "room": 0.0,
+    "floor": 0.15
+   },
+   "gap": 0.000484906891,
+   "nodes": 1,
+   "finished": true,
+   "visits": 5011,
+   "hours": 127329.0,
+   "expected": 26346.1988,
+   "crashes": 27907.0,
+   "share": 0.354491642,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1593,
+     "hours": 19116.0,
+     "crashes": 449.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1125,
+     "hours": 19125.0,
+     "crashes": 911.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 797,
+     "hours": 19128.0,
+     "crashes": 2347.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1243,
+     "hours": 49720.0,
+     "crashes": 10696.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 253,
+     "hours": 20240.0,
+     "crashes": 13504.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 0.75,
+    "room": 0.25,
+    "floor": 0.0
+   },
+   "gap": 0.00024603989,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3674,
+   "hours": 127397.0,
+   "expected": 28164.7924,
+   "crashes": 30048.0,
+   "share": 0.381687922,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 136,
+     "hours": 1632.0,
+     "crashes": 105.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 141,
+     "hours": 2397.0,
+     "crashes": 210.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1477,
+     "hours": 35448.0,
+     "crashes": 3815.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1642,
+     "hours": 65680.0,
+     "crashes": 12225.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 278,
+     "hours": 22240.0,
+     "crashes": 13693.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 0.75,
+    "room": 0.25,
+    "floor": 0.1
+   },
+   "gap": 0.000275424323,
+   "nodes": 1,
+   "finished": true,
+   "visits": 4479,
+   "hours": 127390.0,
+   "expected": 27569.3347,
+   "crashes": 29208.0,
+   "share": 0.371017733,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1062,
+     "hours": 12744.0,
+     "crashes": 369.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 750,
+     "hours": 12750.0,
+     "crashes": 687.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 969,
+     "hours": 23256.0,
+     "crashes": 2856.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1430,
+     "hours": 57200.0,
+     "crashes": 11637.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 268,
+     "hours": 21440.0,
+     "crashes": 13659.0
+    }
+   ],
+   "states_full": 23
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 0.75,
+    "room": 0.25,
+    "floor": 0.15
+   },
+   "gap": 0.000224168929,
+   "nodes": 1,
+   "finished": true,
+   "visits": 5011,
+   "hours": 127393.0,
+   "expected": 26922.2064,
+   "crashes": 28533.0,
+   "share": 0.362443473,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1593,
+     "hours": 19116.0,
+     "crashes": 500.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1125,
+     "hours": 19125.0,
+     "crashes": 975.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 798,
+     "hours": 19152.0,
+     "crashes": 2546.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1240,
+     "hours": 49600.0,
+     "crashes": 10962.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 255,
+     "hours": 20400.0,
+     "crashes": 13550.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 0.75,
+    "room": null,
+    "floor": 0.0
+   },
+   "gap": 1.63065185e-06,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3583,
+   "hours": 127397.0,
+   "expected": 29611.814,
+   "crashes": 31829.0,
+   "share": 0.404311265,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 134,
+     "hours": 1608.0,
+     "crashes": 116.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 77,
+     "hours": 1309.0,
+     "crashes": 121.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1335,
+     "hours": 32040.0,
+     "crashes": 4174.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1763,
+     "hours": 70520.0,
+     "crashes": 13701.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 274,
+     "hours": 21920.0,
+     "crashes": 13717.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 0.75,
+    "room": null,
+    "floor": 0.1
+   },
+   "gap": 0.000106764547,
+   "nodes": 1,
+   "finished": true,
+   "visits": 4464,
+   "hours": 127374.0,
+   "expected": 28676.7228,
+   "crashes": 30569.0,
+   "share": 0.38830598,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1062,
+     "hours": 12744.0,
+     "crashes": 407.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 750,
+     "hours": 12750.0,
+     "crashes": 779.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 910,
+     "hours": 21840.0,
+     "crashes": 3165.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1483,
+     "hours": 59320.0,
+     "crashes": 12645.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 259,
+     "hours": 20720.0,
+     "crashes": 13573.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 0.75,
+    "room": null,
+    "floor": 0.15
+   },
+   "gap": 0.000151331094,
+   "nodes": 1,
+   "finished": true,
+   "visits": 5024,
+   "hours": 127393.0,
+   "expected": 27822.2432,
+   "crashes": 29534.0,
+   "share": 0.375158783,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1593,
+     "hours": 19116.0,
+     "crashes": 519.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1125,
+     "hours": 19125.0,
+     "crashes": 1071.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 803,
+     "hours": 19272.0,
+     "crashes": 2891.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1259,
+     "hours": 50360.0,
+     "crashes": 11627.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 244,
+     "hours": 19520.0,
+     "crashes": 13426.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.0,
+    "room": 0.0,
+    "floor": 0.0
+   },
+   "gap": 0.000394482375,
+   "nodes": 1,
+   "finished": true,
+   "visits": 5417,
+   "hours": 169773.0,
+   "expected": 30281.9985,
+   "crashes": 32120.0,
+   "share": 0.408007723,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 255,
+     "hours": 3060.0,
+     "crashes": 139.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 577,
+     "hours": 9809.0,
+     "crashes": 500.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2371,
+     "hours": 56904.0,
+     "crashes": 4878.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1928,
+     "hours": 77120.0,
+     "crashes": 12866.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 286,
+     "hours": 22880.0,
+     "crashes": 13737.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.0,
+    "room": 0.0,
+    "floor": 0.1
+   },
+   "gap": 0.000407566126,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6234,
+   "hours": 169776.0,
+   "expected": 29964.1524,
+   "crashes": 31761.0,
+   "share": 0.403447487,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1416,
+     "hours": 16992.0,
+     "crashes": 394.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1000,
+     "hours": 17000.0,
+     "crashes": 814.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1771,
+     "hours": 42504.0,
+     "crashes": 4208.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1762,
+     "hours": 70480.0,
+     "crashes": 12604.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 285,
+     "hours": 22800.0,
+     "crashes": 13741.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.0,
+    "room": 0.0,
+    "floor": 0.15
+   },
+   "gap": 0.00044148106,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6853,
+   "hours": 169771.0,
+   "expected": 29440.8027,
+   "crashes": 31183.0,
+   "share": 0.396105381,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2124,
+     "hours": 25488.0,
+     "crashes": 532.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1499,
+     "hours": 25483.0,
+     "crashes": 1126.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1340,
+     "hours": 32160.0,
+     "crashes": 3587.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1614,
+     "hours": 64560.0,
+     "crashes": 12247.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 276,
+     "hours": 22080.0,
+     "crashes": 13691.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.0,
+    "room": 0.25,
+    "floor": 0.0
+   },
+   "gap": 0.000201565991,
+   "nodes": 1,
+   "finished": true,
+   "visits": 5255,
+   "hours": 169863.0,
+   "expected": 31210.6244,
+   "crashes": 33231.0,
+   "share": 0.422120319,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 229,
+     "hours": 2748.0,
+     "crashes": 140.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 355,
+     "hours": 6035.0,
+     "crashes": 401.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2355,
+     "hours": 56520.0,
+     "crashes": 5244.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2018,
+     "hours": 80720.0,
+     "crashes": 13627.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 298,
+     "hours": 23840.0,
+     "crashes": 13819.0
+    }
+   ],
+   "states_full": 26
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.0,
+    "room": 0.25,
+    "floor": 0.1
+   },
+   "gap": 0.00016472032,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6193,
+   "hours": 169856.0,
+   "expected": 30700.3882,
+   "crashes": 32632.0,
+   "share": 0.414511458,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1416,
+     "hours": 16992.0,
+     "crashes": 460.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1000,
+     "hours": 17000.0,
+     "crashes": 883.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1671,
+     "hours": 40104.0,
+     "crashes": 4343.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1818,
+     "hours": 72720.0,
+     "crashes": 13181.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 288,
+     "hours": 23040.0,
+     "crashes": 13765.0
+    }
+   ],
+   "states_full": 22
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.0,
+    "room": 0.25,
+    "floor": 0.15
+   },
+   "gap": 0.000118479776,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6827,
+   "hours": 169859.0,
+   "expected": 30049.9686,
+   "crashes": 31909.0,
+   "share": 0.405327473,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2124,
+     "hours": 25488.0,
+     "crashes": 614.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1499,
+     "hours": 25483.0,
+     "crashes": 1250.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1277,
+     "hours": 30648.0,
+     "crashes": 3630.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1648,
+     "hours": 65920.0,
+     "crashes": 12704.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 279,
+     "hours": 22320.0,
+     "crashes": 13711.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.0,
+    "room": null,
+    "floor": 0.0
+   },
+   "gap": 4.81417029e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 5079,
+   "hours": 169840.0,
+   "expected": 32783.0944,
+   "crashes": 35292.0,
+   "share": 0.448300391,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 188,
+     "hours": 2256.0,
+     "crashes": 158.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 160,
+     "hours": 2720.0,
+     "crashes": 228.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2281,
+     "hours": 54744.0,
+     "crashes": 6091.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2147,
+     "hours": 85880.0,
+     "crashes": 14925.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 303,
+     "hours": 24240.0,
+     "crashes": 13890.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.0,
+    "room": null,
+    "floor": 0.1
+   },
+   "gap": 0.000120706992,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6162,
+   "hours": 169824.0,
+   "expected": 31906.3036,
+   "crashes": 34091.0,
+   "share": 0.433044561,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1416,
+     "hours": 16992.0,
+     "crashes": 478.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1000,
+     "hours": 17000.0,
+     "crashes": 976.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1588,
+     "hours": 38112.0,
+     "crashes": 4748.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1873,
+     "hours": 74920.0,
+     "crashes": 14105.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 285,
+     "hours": 22800.0,
+     "crashes": 13784.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.0,
+    "room": null,
+    "floor": 0.15
+   },
+   "gap": 7.99014291e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6813,
+   "hours": 169843.0,
+   "expected": 31050.3335,
+   "crashes": 33048.0,
+   "share": 0.419795742,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2124,
+     "hours": 25488.0,
+     "crashes": 654.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1499,
+     "hours": 25483.0,
+     "crashes": 1346.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1228,
+     "hours": 29472.0,
+     "crashes": 3926.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1689,
+     "hours": 67560.0,
+     "crashes": 13411.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 273,
+     "hours": 21840.0,
+     "crashes": 13711.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.25,
+    "room": 0.0,
+    "floor": 0.0
+   },
+   "gap": 0.00029388316,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7117,
+   "hours": 212233.0,
+   "expected": 32758.285,
+   "crashes": 34819.0,
+   "share": 0.442292058,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 373,
+     "hours": 4476.0,
+     "crashes": 190.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 989,
+     "hours": 16813.0,
+     "crashes": 761.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 3211,
+     "hours": 77064.0,
+     "crashes": 6077.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2241,
+     "hours": 89640.0,
+     "crashes": 13953.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 303,
+     "hours": 24240.0,
+     "crashes": 13838.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.25,
+    "room": 0.0,
+    "floor": 0.1
+   },
+   "gap": 0.000287235172,
+   "nodes": 1,
+   "finished": true,
+   "visits": 8005,
+   "hours": 212225.0,
+   "expected": 32500.5702,
+   "crashes": 34449.0,
+   "share": 0.437592094,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1770,
+     "hours": 21240.0,
+     "crashes": 461.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1249,
+     "hours": 21233.0,
+     "crashes": 976.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2598,
+     "hours": 62352.0,
+     "crashes": 5520.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2091,
+     "hours": 83640.0,
+     "crashes": 13681.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 297,
+     "hours": 23760.0,
+     "crashes": 13811.0
+    }
+   ],
+   "states_full": 50
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.25,
+    "room": 0.0,
+    "floor": 0.15
+   },
+   "gap": 0.000289940478,
+   "nodes": 1,
+   "finished": true,
+   "visits": 8756,
+   "hours": 212230.0,
+   "expected": 32018.8083,
+   "crashes": 34020.0,
+   "share": 0.432142676,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2655,
+     "hours": 31860.0,
+     "crashes": 642.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1874,
+     "hours": 31858.0,
+     "crashes": 1368.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2018,
+     "hours": 48432.0,
+     "crashes": 4819.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1916,
+     "hours": 76640.0,
+     "crashes": 13392.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 293,
+     "hours": 23440.0,
+     "crashes": 13799.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.25,
+    "room": 0.25,
+    "floor": 0.0
+   },
+   "gap": 0.000134575186,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6911,
+   "hours": 212329.0,
+   "expected": 33735.9301,
+   "crashes": 35935.0,
+   "share": 0.456468167,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 325,
+     "hours": 3900.0,
+     "crashes": 175.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 677,
+     "hours": 11509.0,
+     "crashes": 648.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 3255,
+     "hours": 78120.0,
+     "crashes": 6619.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2338,
+     "hours": 93520.0,
+     "crashes": 14570.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 316,
+     "hours": 25280.0,
+     "crashes": 13923.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.25,
+    "room": 0.25,
+    "floor": 0.1
+   },
+   "gap": 0.000100519079,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7968,
+   "hours": 212329.0,
+   "expected": 33304.7468,
+   "crashes": 35373.0,
+   "share": 0.449329302,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1770,
+     "hours": 21240.0,
+     "crashes": 532.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1249,
+     "hours": 21233.0,
+     "crashes": 1068.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2524,
+     "hours": 60576.0,
+     "crashes": 5718.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2118,
+     "hours": 84720.0,
+     "crashes": 14174.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 307,
+     "hours": 24560.0,
+     "crashes": 13881.0
+    }
+   ],
+   "states_full": 22
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.25,
+    "room": 0.25,
+    "floor": 0.15
+   },
+   "gap": 8.48503493e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 8722,
+   "hours": 212326.0,
+   "expected": 32688.0204,
+   "crashes": 34777.0,
+   "share": 0.441758549,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2655,
+     "hours": 31860.0,
+     "crashes": 708.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1874,
+     "hours": 31858.0,
+     "crashes": 1494.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1937,
+     "hours": 46488.0,
+     "crashes": 4928.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1959,
+     "hours": 78360.0,
+     "crashes": 13826.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 297,
+     "hours": 23760.0,
+     "crashes": 13821.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.25,
+    "room": null,
+    "floor": 0.0
+   },
+   "gap": 2.04987789e-06,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6672,
+   "hours": 212328.0,
+   "expected": 35386.9104,
+   "crashes": 38221.0,
+   "share": 0.485506326,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 265,
+     "hours": 3180.0,
+     "crashes": 177.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 324,
+     "hours": 5508.0,
+     "crashes": 409.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 3290,
+     "hours": 78960.0,
+     "crashes": 7813.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2469,
+     "hours": 98760.0,
+     "crashes": 15853.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 324,
+     "hours": 25920.0,
+     "crashes": 13969.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.25,
+    "room": null,
+    "floor": 0.1
+   },
+   "gap": 9.57030805e-06,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7919,
+   "hours": 212329.0,
+   "expected": 34616.9224,
+   "crashes": 37009.0,
+   "share": 0.470110767,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1770,
+     "hours": 21240.0,
+     "crashes": 557.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1249,
+     "hours": 21233.0,
+     "crashes": 1152.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2399,
+     "hours": 57576.0,
+     "crashes": 6321.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2195,
+     "hours": 87800.0,
+     "crashes": 15079.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 306,
+     "hours": 24480.0,
+     "crashes": 13900.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows with fleet size",
+    "total": 1.25,
+    "room": null,
+    "floor": 0.15
+   },
+   "gap": 3.35422596e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 8706,
+   "hours": 212326.0,
+   "expected": 33769.3828,
+   "crashes": 36048.0,
+   "share": 0.457903562,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2655,
+     "hours": 31860.0,
+     "crashes": 742.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1874,
+     "hours": 31858.0,
+     "crashes": 1626.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1887,
+     "hours": 45288.0,
+     "crashes": 5347.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1997,
+     "hours": 79880.0,
+     "crashes": 14513.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 293,
+     "hours": 23440.0,
+     "crashes": 13820.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 0.75,
+    "room": 0.0,
+    "floor": 0.0
+   },
+   "gap": 0.000646064855,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7531,
+   "hours": 127123.28,
+   "expected": 34837.4919,
+   "crashes": 37304.0,
+   "share": 0.473858036,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 80,
+     "hours": 1350.4,
+     "crashes": 59.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 375,
+     "hours": 6330.0,
+     "crashes": 354.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 3514,
+     "hours": 59316.32,
+     "crashes": 6440.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3187,
+     "hours": 53796.56,
+     "crashes": 16323.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 375,
+     "hours": 6330.0,
+     "crashes": 14128.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 0.75,
+    "room": 0.0,
+    "floor": 0.1
+   },
+   "gap": 0.000725074463,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7531,
+   "hours": 127123.28,
+   "expected": 34472.3084,
+   "crashes": 36742.0,
+   "share": 0.466719171,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 755,
+     "hours": 12744.4,
+     "crashes": 236.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 755,
+     "hours": 12744.4,
+     "crashes": 676.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2624,
+     "hours": 44293.12,
+     "crashes": 5559.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3023,
+     "hours": 51028.24,
+     "crashes": 16143.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 374,
+     "hours": 6313.12,
+     "crashes": 14128.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 0.75,
+    "room": 0.0,
+    "floor": 0.15
+   },
+   "gap": 0.000837770096,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7531,
+   "hours": 127123.28,
+   "expected": 33945.3743,
+   "crashes": 36145.0,
+   "share": 0.459135715,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1133,
+     "hours": 19125.04,
+     "crashes": 329.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1133,
+     "hours": 19125.04,
+     "crashes": 923.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2029,
+     "hours": 34249.52,
+     "crashes": 4818.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2865,
+     "hours": 48361.2,
+     "crashes": 15952.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 371,
+     "hours": 6262.48,
+     "crashes": 14123.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 0.75,
+    "room": 0.25,
+    "floor": 0.0
+   },
+   "gap": 0.000226561579,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7547,
+   "hours": 127393.36,
+   "expected": 35685.5498,
+   "crashes": 38247.0,
+   "share": 0.485836594,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 83,
+     "hours": 1401.04,
+     "crashes": 71.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 203,
+     "hours": 3426.64,
+     "crashes": 274.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 3566,
+     "hours": 60194.08,
+     "crashes": 6952.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3318,
+     "hours": 56007.84,
+     "crashes": 16822.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 377,
+     "hours": 6363.76,
+     "crashes": 14128.0
+    }
+   ],
+   "states_full": 25
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 0.75,
+    "room": 0.25,
+    "floor": 0.1
+   },
+   "gap": 0.000179833257,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7547,
+   "hours": 127393.36,
+   "expected": 35124.27,
+   "crashes": 37372.0,
+   "share": 0.474721813,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 755,
+     "hours": 12744.4,
+     "crashes": 285.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 755,
+     "hours": 12744.4,
+     "crashes": 692.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2585,
+     "hours": 43634.8,
+     "crashes": 5750.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3077,
+     "hours": 51939.76,
+     "crashes": 16521.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 375,
+     "hours": 6330.0,
+     "crashes": 14124.0
+    }
+   ],
+   "states_full": 22
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 0.75,
+    "room": 0.25,
+    "floor": 0.15
+   },
+   "gap": 0.000191204351,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7547,
+   "hours": 127393.36,
+   "expected": 34492.3441,
+   "crashes": 36721.0,
+   "share": 0.466452416,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1133,
+     "hours": 19125.04,
+     "crashes": 378.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1133,
+     "hours": 19125.04,
+     "crashes": 994.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1988,
+     "hours": 33557.44,
+     "crashes": 4935.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2920,
+     "hours": 49289.6,
+     "crashes": 16293.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 373,
+     "hours": 6296.24,
+     "crashes": 14121.0
+    }
+   ],
+   "states_full": 23
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 0.75,
+    "room": null,
+    "floor": 0.0
+   },
+   "gap": 8.66388655e-06,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7547,
+   "hours": 127393.36,
+   "expected": 37145.2989,
+   "crashes": 40127.0,
+   "share": 0.509717494,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 84,
+     "hours": 1417.92,
+     "crashes": 87.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 106,
+     "hours": 1789.28,
+     "crashes": 173.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 3550,
+     "hours": 59924.0,
+     "crashes": 8194.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3426,
+     "hours": 57830.88,
+     "crashes": 17536.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 381,
+     "hours": 6431.28,
+     "crashes": 14137.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 0.75,
+    "room": null,
+    "floor": 0.1
+   },
+   "gap": 2.52074022e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7547,
+   "hours": 127393.36,
+   "expected": 36289.7129,
+   "crashes": 38893.0,
+   "share": 0.494042478,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 755,
+     "hours": 12744.4,
+     "crashes": 330.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 755,
+     "hours": 12744.4,
+     "crashes": 787.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2520,
+     "hours": 42537.6,
+     "crashes": 6527.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3143,
+     "hours": 53053.84,
+     "crashes": 17121.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 374,
+     "hours": 6313.12,
+     "crashes": 14128.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 0.75,
+    "room": null,
+    "floor": 0.15
+   },
+   "gap": 7.44862673e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 7547,
+   "hours": 127393.36,
+   "expected": 35465.6646,
+   "crashes": 37894.0,
+   "share": 0.481352574,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1133,
+     "hours": 19125.04,
+     "crashes": 420.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1133,
+     "hours": 19125.04,
+     "crashes": 1074.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1969,
+     "hours": 33236.72,
+     "crashes": 5514.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2940,
+     "hours": 49627.2,
+     "crashes": 16763.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 372,
+     "hours": 6279.36,
+     "crashes": 14123.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.0,
+    "room": 0.0,
+    "floor": 0.0
+   },
+   "gap": -8.10462808e-15,
+   "nodes": 1,
+   "finished": true,
+   "visits": 10063,
+   "hours": 169863.44,
+   "expected": 37635.2615,
+   "crashes": 40350.0,
+   "share": 0.512550175,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 152,
+     "hours": 2565.76,
+     "crashes": 83.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 903,
+     "hours": 15242.64,
+     "crashes": 699.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 5044,
+     "hours": 85142.72,
+     "crashes": 8317.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3582,
+     "hours": 60464.16,
+     "crashes": 17120.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 382,
+     "hours": 6448.16,
+     "crashes": 14131.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.0,
+    "room": 0.0,
+    "floor": 0.1
+   },
+   "gap": 1.25742252e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 10063,
+   "hours": 169863.44,
+   "expected": 37375.0108,
+   "crashes": 39951.0,
+   "share": 0.507481835,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1007,
+     "hours": 16998.16,
+     "crashes": 296.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1007,
+     "hours": 16998.16,
+     "crashes": 825.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 4206,
+     "hours": 70997.28,
+     "crashes": 7668.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3462,
+     "hours": 58438.56,
+     "crashes": 17031.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 381,
+     "hours": 6431.28,
+     "crashes": 14131.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.0,
+    "room": 0.0,
+    "floor": 0.15
+   },
+   "gap": 1.72971957e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 10063,
+   "hours": 169863.44,
+   "expected": 36911.5079,
+   "crashes": 39370.0,
+   "share": 0.500101621,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1510,
+     "hours": 25488.8,
+     "crashes": 415.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1510,
+     "hours": 25488.8,
+     "crashes": 1171.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 3368,
+     "hours": 56851.84,
+     "crashes": 6805.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3296,
+     "hours": 55636.48,
+     "crashes": 16848.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 379,
+     "hours": 6397.52,
+     "crashes": 14131.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.0,
+    "room": 0.25,
+    "floor": 0.0
+   },
+   "gap": 0.000164725073,
+   "nodes": 1,
+   "finished": true,
+   "visits": 10063,
+   "hours": 169863.44,
+   "expected": 38506.1124,
+   "crashes": 41406.0,
+   "share": 0.525964128,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 127,
+     "hours": 2143.76,
+     "crashes": 92.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 576,
+     "hours": 9722.88,
+     "crashes": 587.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 5269,
+     "hours": 88940.72,
+     "crashes": 9123.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3709,
+     "hours": 62607.92,
+     "crashes": 17473.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 382,
+     "hours": 6448.16,
+     "crashes": 14131.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.0,
+    "room": 0.25,
+    "floor": 0.1
+   },
+   "gap": 0.000149974789,
+   "nodes": 1,
+   "finished": true,
+   "visits": 10063,
+   "hours": 169863.44,
+   "expected": 38066.6095,
+   "crashes": 40666.0,
+   "share": 0.516564199,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1007,
+     "hours": 16998.16,
+     "crashes": 355.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1007,
+     "hours": 16998.16,
+     "crashes": 902.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 4158,
+     "hours": 70187.04,
+     "crashes": 8029.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3512,
+     "hours": 59282.56,
+     "crashes": 17249.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 379,
+     "hours": 6397.52,
+     "crashes": 14131.0
+    }
+   ],
+   "states_full": 21
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.0,
+    "room": 0.25,
+    "floor": 0.15
+   },
+   "gap": 0.000132852613,
+   "nodes": 1,
+   "finished": true,
+   "visits": 10063,
+   "hours": 169863.44,
+   "expected": 37486.1447,
+   "crashes": 39970.0,
+   "share": 0.507723185,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1510,
+     "hours": 25488.8,
+     "crashes": 476.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1510,
+     "hours": 25488.8,
+     "crashes": 1261.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 3325,
+     "hours": 56126.0,
+     "crashes": 7037.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3339,
+     "hours": 56362.32,
+     "crashes": 17065.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 379,
+     "hours": 6397.52,
+     "crashes": 14131.0
+    }
+   ],
+   "states_full": 22
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.0,
+    "room": null,
+    "floor": 0.0
+   },
+   "gap": -3.01980663e-14,
+   "nodes": 1,
+   "finished": true,
+   "visits": 10063,
+   "hours": 169863.44,
+   "expected": 39985.7989,
+   "crashes": 43312.0,
+   "share": 0.550175296,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 135,
+     "hours": 2278.8,
+     "crashes": 116.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 272,
+     "hours": 4591.36,
+     "crashes": 362.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 5454,
+     "hours": 92063.52,
+     "crashes": 10663.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3818,
+     "hours": 64447.84,
+     "crashes": 18028.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 384,
+     "hours": 6481.92,
+     "crashes": 14143.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.0,
+    "room": null,
+    "floor": 0.1
+   },
+   "gap": 2.35252002e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 10063,
+   "hours": 169863.44,
+   "expected": 39277.6405,
+   "crashes": 42172.0,
+   "share": 0.535694324,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1007,
+     "hours": 16998.16,
+     "crashes": 392.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1007,
+     "hours": 16998.16,
+     "crashes": 983.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 4108,
+     "hours": 69343.04,
+     "crashes": 8944.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3560,
+     "hours": 60092.8,
+     "crashes": 17716.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 381,
+     "hours": 6431.28,
+     "crashes": 14137.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.0,
+    "room": null,
+    "floor": 0.15
+   },
+   "gap": 2.48575914e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 10063,
+   "hours": 169863.44,
+   "expected": 38510.937,
+   "crashes": 41264.0,
+   "share": 0.524160358,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1510,
+     "hours": 25488.8,
+     "crashes": 495.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1510,
+     "hours": 25488.8,
+     "crashes": 1354.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 3297,
+     "hours": 55653.36,
+     "crashes": 7824.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3366,
+     "hours": 56818.08,
+     "crashes": 17456.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 380,
+     "hours": 6414.4,
+     "crashes": 14135.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.25,
+    "room": 0.0,
+    "floor": 0.0
+   },
+   "gap": 0.000441674604,
+   "nodes": 1,
+   "finished": true,
+   "visits": 12560,
+   "hours": 212012.8,
+   "expected": 39856.0411,
+   "crashes": 42821.0,
+   "share": 0.543938316,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 238,
+     "hours": 4017.44,
+     "crashes": 122.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1601,
+     "hours": 27024.88,
+     "crashes": 1117.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 6471,
+     "hours": 109230.48,
+     "crashes": 9884.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3867,
+     "hours": 65274.96,
+     "crashes": 17567.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 383,
+     "hours": 6465.04,
+     "crashes": 14131.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.25,
+    "room": 0.0,
+    "floor": 0.1
+   },
+   "gap": 0.000467655153,
+   "nodes": 1,
+   "finished": true,
+   "visits": 12560,
+   "hours": 212012.8,
+   "expected": 39665.1752,
+   "crashes": 42539.0,
+   "share": 0.540356181,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1258,
+     "hours": 21235.04,
+     "crashes": 359.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1258,
+     "hours": 21235.04,
+     "crashes": 1002.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 5869,
+     "hours": 99068.72,
+     "crashes": 9528.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3793,
+     "hours": 64025.84,
+     "crashes": 17519.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 382,
+     "hours": 6448.16,
+     "crashes": 14131.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.25,
+    "room": 0.0,
+    "floor": 0.15
+   },
+   "gap": 0.000522093367,
+   "nodes": 1,
+   "finished": true,
+   "visits": 12560,
+   "hours": 212012.8,
+   "expected": 39282.0217,
+   "crashes": 42103.0,
+   "share": 0.534817845,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1887,
+     "hours": 31852.56,
+     "crashes": 499.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1887,
+     "hours": 31852.56,
+     "crashes": 1433.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 4779,
+     "hours": 80669.52,
+     "crashes": 8657.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3625,
+     "hours": 61190.0,
+     "crashes": 17383.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 382,
+     "hours": 6448.16,
+     "crashes": 14131.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.25,
+    "room": 0.25,
+    "floor": 0.0
+   },
+   "gap": 0.000162022489,
+   "nodes": 1,
+   "finished": true,
+   "visits": 12578,
+   "hours": 212316.64,
+   "expected": 40782.4913,
+   "crashes": 43886.0,
+   "share": 0.557466592,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 214,
+     "hours": 3612.32,
+     "crashes": 129.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1151,
+     "hours": 19428.88,
+     "crashes": 1008.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 6824,
+     "hours": 115189.12,
+     "crashes": 10741.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 4003,
+     "hours": 67570.64,
+     "crashes": 17870.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 386,
+     "hours": 6515.68,
+     "crashes": 14138.0
+    }
+   ],
+   "states_full": 25
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.25,
+    "room": 0.25,
+    "floor": 0.1
+   },
+   "gap": 0.000143748126,
+   "nodes": 1,
+   "finished": true,
+   "visits": 12578,
+   "hours": 212316.64,
+   "expected": 40443.6251,
+   "crashes": 43362.0,
+   "share": 0.550810426,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1258,
+     "hours": 21235.04,
+     "crashes": 419.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1258,
+     "hours": 21235.04,
+     "crashes": 1086.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 5825,
+     "hours": 98326.0,
+     "crashes": 9969.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3852,
+     "hours": 65021.76,
+     "crashes": 17750.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 385,
+     "hours": 6498.8,
+     "crashes": 14138.0
+    }
+   ],
+   "states_full": 22
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.25,
+    "room": 0.25,
+    "floor": 0.15
+   },
+   "gap": 0.000130147688,
+   "nodes": 1,
+   "finished": true,
+   "visits": 12578,
+   "hours": 212316.64,
+   "expected": 39932.5551,
+   "crashes": 42755.0,
+   "share": 0.543099944,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1887,
+     "hours": 31852.56,
+     "crashes": 546.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1887,
+     "hours": 31852.56,
+     "crashes": 1509.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 4752,
+     "hours": 80213.76,
+     "crashes": 8991.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3668,
+     "hours": 61915.84,
+     "crashes": 17571.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 384,
+     "hours": 6481.92,
+     "crashes": 14138.0
+    }
+   ],
+   "states_full": 22
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.25,
+    "room": null,
+    "floor": 0.0
+   },
+   "gap": 1.44356697e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 12578,
+   "hours": 212316.64,
+   "expected": 42248.5261,
+   "crashes": 45838.0,
+   "share": 0.58226208,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 186,
+     "hours": 3139.68,
+     "crashes": 156.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 623,
+     "hours": 10516.24,
+     "crashes": 666.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 7271,
+     "hours": 122734.48,
+     "crashes": 12524.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 4109,
+     "hours": 69359.92,
+     "crashes": 18347.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 389,
+     "hours": 6566.32,
+     "crashes": 14145.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.25,
+    "room": null,
+    "floor": 0.1
+   },
+   "gap": 1.99743618e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 12578,
+   "hours": 212316.64,
+   "expected": 41675.159,
+   "crashes": 44919.0,
+   "share": 0.570588385,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1258,
+     "hours": 21235.04,
+     "crashes": 444.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1258,
+     "hours": 21235.04,
+     "crashes": 1158.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 5792,
+     "hours": 97768.96,
+     "crashes": 11059.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3886,
+     "hours": 65595.68,
+     "crashes": 18115.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 384,
+     "hours": 6481.92,
+     "crashes": 14143.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "the same for everyone",
+    "total": 1.25,
+    "room": null,
+    "floor": 0.15
+   },
+   "gap": 2.59259503e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 12578,
+   "hours": 212316.64,
+   "expected": 40975.64,
+   "crashes": 44052.0,
+   "share": 0.559575225,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1887,
+     "hours": 31852.56,
+     "crashes": 593.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1887,
+     "hours": 31852.56,
+     "crashes": 1636.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 4728,
+     "hours": 79808.64,
+     "crashes": 9787.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 3692,
+     "hours": 62320.96,
+     "crashes": 17893.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 384,
+     "hours": 6481.92,
+     "crashes": 14143.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 0.75,
+    "room": 0.0,
+    "floor": 0.0
+   },
+   "gap": 0.00404562409,
+   "nodes": 1,
+   "finished": true,
+   "visits": 1968,
+   "hours": 127228.0,
+   "expected": 20252.2078,
+   "crashes": 21486.0,
+   "share": 0.272928205,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 220,
+     "hours": 2640.0,
+     "crashes": 130.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 174,
+     "hours": 3828.0,
+     "crashes": 201.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 645,
+     "hours": 25800.0,
+     "crashes": 1692.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 757,
+     "hours": 60560.0,
+     "crashes": 7645.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 172,
+     "hours": 34400.0,
+     "crashes": 11818.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 0.75,
+    "room": 0.0,
+    "floor": 0.1
+   },
+   "gap": 0.00368627092,
+   "nodes": 9,
+   "finished": true,
+   "visits": 2870,
+   "hours": 127286.0,
+   "expected": 19975.8177,
+   "crashes": 21075.0,
+   "share": 0.267707434,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1062,
+     "hours": 12744.0,
+     "crashes": 319.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 581,
+     "hours": 12782.0,
+     "crashes": 538.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 408,
+     "hours": 16320.0,
+     "crashes": 1304.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 653,
+     "hours": 52240.0,
+     "crashes": 7180.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 166,
+     "hours": 33200.0,
+     "crashes": 11734.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 0.75,
+    "room": 0.0,
+    "floor": 0.15
+   },
+   "gap": 0.00350133765,
+   "nodes": 122,
+   "finished": true,
+   "visits": 3583,
+   "hours": 127326.0,
+   "expected": 19522.7992,
+   "crashes": 20629.0,
+   "share": 0.262042071,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1594,
+     "hours": 19128.0,
+     "crashes": 455.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 869,
+     "hours": 19118.0,
+     "crashes": 744.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 478,
+     "hours": 19120.0,
+     "crashes": 1510.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 487,
+     "hours": 38960.0,
+     "crashes": 6307.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 155,
+     "hours": 31000.0,
+     "crashes": 11613.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 0.75,
+    "room": 0.25,
+    "floor": 0.0
+   },
+   "gap": 0.00144819626,
+   "nodes": 1,
+   "finished": true,
+   "visits": 1829,
+   "hours": 127396.0,
+   "expected": 21215.0913,
+   "crashes": 22395.0,
+   "share": 0.284474874,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 196,
+     "hours": 2352.0,
+     "crashes": 130.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 102,
+     "hours": 2244.0,
+     "crashes": 159.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 538,
+     "hours": 21520.0,
+     "crashes": 1656.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 811,
+     "hours": 64880.0,
+     "crashes": 8279.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 182,
+     "hours": 36400.0,
+     "crashes": 12171.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 0.75,
+    "room": 0.25,
+    "floor": 0.1
+   },
+   "gap": 0.0012683561,
+   "nodes": 1,
+   "finished": true,
+   "visits": 2830,
+   "hours": 127396.0,
+   "expected": 20778.6366,
+   "crashes": 21856.0,
+   "share": 0.277628169,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1063,
+     "hours": 12756.0,
+     "crashes": 367.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 580,
+     "hours": 12760.0,
+     "crashes": 586.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 355,
+     "hours": 14200.0,
+     "crashes": 1251.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 656,
+     "hours": 52480.0,
+     "crashes": 7538.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 176,
+     "hours": 35200.0,
+     "crashes": 12114.0
+    }
+   ],
+   "states_full": 25
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 0.75,
+    "room": 0.25,
+    "floor": 0.15
+   },
+   "gap": 0.00123023539,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3582,
+   "hours": 127394.0,
+   "expected": 20175.7704,
+   "crashes": 21199.0,
+   "share": 0.269282557,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1593,
+     "hours": 19116.0,
+     "crashes": 494.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 869,
+     "hours": 19118.0,
+     "crashes": 773.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 479,
+     "hours": 19160.0,
+     "crashes": 1626.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 485,
+     "hours": 38800.0,
+     "crashes": 6498.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 156,
+     "hours": 31200.0,
+     "crashes": 11808.0
+    }
+   ],
+   "states_full": 22
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 0.75,
+    "room": null,
+    "floor": 0.0
+   },
+   "gap": 5.55459505e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 1707,
+   "hours": 127380.0,
+   "expected": 22723.636,
+   "crashes": 24211.0,
+   "share": 0.307542808,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 169,
+     "hours": 2028.0,
+     "crashes": 137.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 56,
+     "hours": 1232.0,
+     "crashes": 84.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 452,
+     "hours": 18080.0,
+     "crashes": 1831.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 833,
+     "hours": 66640.0,
+     "crashes": 9288.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 197,
+     "hours": 39400.0,
+     "crashes": 12871.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 0.75,
+    "room": null,
+    "floor": 0.1
+   },
+   "gap": 9.60738533e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 2802,
+   "hours": 127396.0,
+   "expected": 21980.4969,
+   "crashes": 23227.0,
+   "share": 0.295043443,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1063,
+     "hours": 12756.0,
+     "crashes": 407.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 580,
+     "hours": 12760.0,
+     "crashes": 623.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 320,
+     "hours": 12800.0,
+     "crashes": 1415.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 656,
+     "hours": 52480.0,
+     "crashes": 8135.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 183,
+     "hours": 36600.0,
+     "crashes": 12647.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 0.75,
+    "room": null,
+    "floor": 0.15
+   },
+   "gap": 7.94011021e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3565,
+   "hours": 127394.0,
+   "expected": 21116.7855,
+   "crashes": 22307.0,
+   "share": 0.283357045,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1593,
+     "hours": 19116.0,
+     "crashes": 519.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 869,
+     "hours": 19118.0,
+     "crashes": 863.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 478,
+     "hours": 19120.0,
+     "crashes": 1931.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 458,
+     "hours": 36640.0,
+     "crashes": 6626.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 167,
+     "hours": 33400.0,
+     "crashes": 12368.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.0,
+    "room": 0.0,
+    "floor": 0.0
+   },
+   "gap": 0.00119446062,
+   "nodes": 1,
+   "finished": true,
+   "visits": 2807,
+   "hours": 169670.0,
+   "expected": 23086.3493,
+   "crashes": 24383.0,
+   "share": 0.309727656,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 306,
+     "hours": 3672.0,
+     "crashes": 156.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 309,
+     "hours": 6798.0,
+     "crashes": 324.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1001,
+     "hours": 40040.0,
+     "crashes": 2448.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 992,
+     "hours": 79360.0,
+     "crashes": 8943.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 199,
+     "hours": 39800.0,
+     "crashes": 12512.0
+    }
+   ],
+   "states_full": 50
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.0,
+    "room": 0.0,
+    "floor": 0.1
+   },
+   "gap": 0.00093746596,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3949,
+   "hours": 169730.0,
+   "expected": 22811.8639,
+   "crashes": 24012.0,
+   "share": 0.305014989,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1417,
+     "hours": 17004.0,
+     "crashes": 405.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 773,
+     "hours": 17006.0,
+     "crashes": 664.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 695,
+     "hours": 27800.0,
+     "crashes": 1951.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 874,
+     "hours": 69920.0,
+     "crashes": 8568.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 190,
+     "hours": 38000.0,
+     "crashes": 12424.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.0,
+    "room": 0.0,
+    "floor": 0.15
+   },
+   "gap": 0.000892712882,
+   "nodes": 1,
+   "finished": true,
+   "visits": 4814,
+   "hours": 169768.0,
+   "expected": 22368.994,
+   "crashes": 23517.0,
+   "share": 0.298727199,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2124,
+     "hours": 25488.0,
+     "crashes": 554.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1160,
+     "hours": 25520.0,
+     "crashes": 917.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 637,
+     "hours": 25480.0,
+     "crashes": 1898.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 711,
+     "hours": 56880.0,
+     "crashes": 7816.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 182,
+     "hours": 36400.0,
+     "crashes": 12332.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.0,
+    "room": 0.25,
+    "floor": 0.0
+   },
+   "gap": 0.000483675767,
+   "nodes": 1,
+   "finished": true,
+   "visits": 2655,
+   "hours": 169862.0,
+   "expected": 24011.2678,
+   "crashes": 25480.0,
+   "share": 0.323662416,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 294,
+     "hours": 3528.0,
+     "crashes": 160.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 197,
+     "hours": 4334.0,
+     "crashes": 263.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 908,
+     "hours": 36320.0,
+     "crashes": 2561.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1046,
+     "hours": 83680.0,
+     "crashes": 9668.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 210,
+     "hours": 42000.0,
+     "crashes": 12828.0
+    }
+   ],
+   "states_full": 23
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.0,
+    "room": 0.25,
+    "floor": 0.1
+   },
+   "gap": 0.000402023149,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3885,
+   "hours": 169860.0,
+   "expected": 23583.1208,
+   "crashes": 24859.0,
+   "share": 0.315774097,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1416,
+     "hours": 16992.0,
+     "crashes": 458.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 774,
+     "hours": 17028.0,
+     "crashes": 704.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 597,
+     "hours": 23880.0,
+     "crashes": 1947.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 897,
+     "hours": 71760.0,
+     "crashes": 9010.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 201,
+     "hours": 40200.0,
+     "crashes": 12740.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.0,
+    "room": 0.25,
+    "floor": 0.15
+   },
+   "gap": 0.000376059316,
+   "nodes": 1,
+   "finished": true,
+   "visits": 4807,
+   "hours": 169860.0,
+   "expected": 23003.3828,
+   "crashes": 24311.0,
+   "share": 0.308813068,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2125,
+     "hours": 25500.0,
+     "crashes": 613.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1160,
+     "hours": 25520.0,
+     "crashes": 1011.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 637,
+     "hours": 25480.0,
+     "crashes": 2094.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 697,
+     "hours": 55760.0,
+     "crashes": 8011.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 188,
+     "hours": 37600.0,
+     "crashes": 12582.0
+    }
+   ],
+   "states_full": 22
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.0,
+    "room": null,
+    "floor": 0.0
+   },
+   "gap": 1.73388012e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 2487,
+   "hours": 169856.0,
+   "expected": 25490.4825,
+   "crashes": 27235.0,
+   "share": 0.34595549,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 231,
+     "hours": 2772.0,
+     "crashes": 168.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 102,
+     "hours": 2244.0,
+     "crashes": 167.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 838,
+     "hours": 33520.0,
+     "crashes": 2974.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1099,
+     "hours": 87920.0,
+     "crashes": 10807.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 217,
+     "hours": 43400.0,
+     "crashes": 13119.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.0,
+    "room": null,
+    "floor": 0.1
+   },
+   "gap": 0.000105877307,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3854,
+   "hours": 169838.0,
+   "expected": 24749.3769,
+   "crashes": 26189.0,
+   "share": 0.332668564,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1416,
+     "hours": 16992.0,
+     "crashes": 478.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 773,
+     "hours": 17006.0,
+     "crashes": 797.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 552,
+     "hours": 22080.0,
+     "crashes": 2147.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 907,
+     "hours": 72560.0,
+     "crashes": 9752.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 206,
+     "hours": 41200.0,
+     "crashes": 13015.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.0,
+    "room": null,
+    "floor": 0.15
+   },
+   "gap": 0.000142870753,
+   "nodes": 1,
+   "finished": true,
+   "visits": 4810,
+   "hours": 169860.0,
+   "expected": 23957.2942,
+   "crashes": 25268.0,
+   "share": 0.320969463,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2125,
+     "hours": 25500.0,
+     "crashes": 654.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1160,
+     "hours": 25520.0,
+     "crashes": 1093.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 637,
+     "hours": 25480.0,
+     "crashes": 2399.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 702,
+     "hours": 56160.0,
+     "crashes": 8426.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 186,
+     "hours": 37200.0,
+     "crashes": 12696.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.25,
+    "room": 0.0,
+    "floor": 0.0
+   },
+   "gap": 0.000744766602,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3759,
+   "hours": 212188.0,
+   "expected": 25405.7141,
+   "crashes": 26920.0,
+   "share": 0.341954169,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 442,
+     "hours": 5304.0,
+     "crashes": 217.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 502,
+     "hours": 11044.0,
+     "crashes": 467.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1388,
+     "hours": 55520.0,
+     "crashes": 3219.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1209,
+     "hours": 96720.0,
+     "crashes": 10108.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 218,
+     "hours": 43600.0,
+     "crashes": 12909.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.25,
+    "room": 0.0,
+    "floor": 0.1
+   },
+   "gap": 0.000595357956,
+   "nodes": 1,
+   "finished": true,
+   "visits": 5046,
+   "hours": 212212.0,
+   "expected": 25153.2978,
+   "crashes": 26597.0,
+   "share": 0.337851227,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1770,
+     "hours": 21240.0,
+     "crashes": 476.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 966,
+     "hours": 21252.0,
+     "crashes": 778.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1016,
+     "hours": 40640.0,
+     "crashes": 2721.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1081,
+     "hours": 86480.0,
+     "crashes": 9755.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 213,
+     "hours": 42600.0,
+     "crashes": 12867.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.25,
+    "room": 0.0,
+    "floor": 0.15
+   },
+   "gap": 0.000614121361,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6053,
+   "hours": 212208.0,
+   "expected": 24717.8924,
+   "crashes": 26061.0,
+   "share": 0.33104263,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2656,
+     "hours": 31872.0,
+     "crashes": 635.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1448,
+     "hours": 31856.0,
+     "crashes": 1075.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 798,
+     "hours": 31920.0,
+     "crashes": 2345.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 947,
+     "hours": 75760.0,
+     "crashes": 9229.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 204,
+     "hours": 40800.0,
+     "crashes": 12777.0
+    }
+   ],
+   "states_full": 51
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.25,
+    "room": 0.25,
+    "floor": 0.0
+   },
+   "gap": 0.00040855474,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3548,
+   "hours": 212328.0,
+   "expected": 26344.3812,
+   "crashes": 27977.0,
+   "share": 0.355380824,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 378,
+     "hours": 4536.0,
+     "crashes": 203.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 336,
+     "hours": 7392.0,
+     "crashes": 387.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1330,
+     "hours": 53200.0,
+     "crashes": 3514.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1280,
+     "hours": 102400.0,
+     "crashes": 10809.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 224,
+     "hours": 44800.0,
+     "crashes": 13064.0
+    }
+   ],
+   "states_full": 21
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.25,
+    "room": 0.25,
+    "floor": 0.1
+   },
+   "gap": 0.000358034629,
+   "nodes": 1,
+   "finished": true,
+   "visits": 5007,
+   "hours": 212326.0,
+   "expected": 25941.6286,
+   "crashes": 27393.0,
+   "share": 0.347962502,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1771,
+     "hours": 21252.0,
+     "crashes": 534.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 967,
+     "hours": 21274.0,
+     "crashes": 858.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 941,
+     "hours": 37640.0,
+     "crashes": 2785.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1112,
+     "hours": 88960.0,
+     "crashes": 10217.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 216,
+     "hours": 43200.0,
+     "crashes": 12999.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.25,
+    "room": 0.25,
+    "floor": 0.15
+   },
+   "gap": 0.000328105129,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6048,
+   "hours": 212328.0,
+   "expected": 25394.0057,
+   "crashes": 26777.0,
+   "share": 0.340137696,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2656,
+     "hours": 31872.0,
+     "crashes": 717.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1448,
+     "hours": 31856.0,
+     "crashes": 1199.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 797,
+     "hours": 31880.0,
+     "crashes": 2503.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 939,
+     "hours": 75120.0,
+     "crashes": 9430.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 208,
+     "hours": 41600.0,
+     "crashes": 12928.0
+    }
+   ],
+   "states_full": 24
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.25,
+    "room": null,
+    "floor": 0.0
+   },
+   "gap": 2.08204791e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 3321,
+   "hours": 212318.0,
+   "expected": 27835.4318,
+   "crashes": 29778.0,
+   "share": 0.378258219,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 313,
+     "hours": 3756.0,
+     "crashes": 193.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 171,
+     "hours": 3762.0,
+     "crashes": 249.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1250,
+     "hours": 50000.0,
+     "crashes": 3987.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1355,
+     "hours": 108400.0,
+     "crashes": 12034.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 232,
+     "hours": 46400.0,
+     "crashes": 13315.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.25,
+    "room": null,
+    "floor": 0.1
+   },
+   "gap": 0.000107737517,
+   "nodes": 1,
+   "finished": true,
+   "visits": 4967,
+   "hours": 212292.0,
+   "expected": 27120.511,
+   "crashes": 28721.0,
+   "share": 0.364831563,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1770,
+     "hours": 21240.0,
+     "crashes": 557.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 966,
+     "hours": 21252.0,
+     "crashes": 944.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 874,
+     "hours": 34960.0,
+     "crashes": 3070.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1138,
+     "hours": 91040.0,
+     "crashes": 11003.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 219,
+     "hours": 43800.0,
+     "crashes": 13147.0
+    }
+   ],
+   "states_full": null
+  },
+  {
+   "setting": {
+    "hours": "grows twice as fast",
+    "total": 1.25,
+    "room": null,
+    "floor": 0.15
+   },
+   "gap": 6.73203637e-05,
+   "nodes": 1,
+   "finished": true,
+   "visits": 6047,
+   "hours": 212316.0,
+   "expected": 26368.2272,
+   "crashes": 27901.0,
+   "share": 0.354415426,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 2655,
+     "hours": 31860.0,
+     "crashes": 742.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1448,
+     "hours": 31856.0,
+     "crashes": 1308.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 797,
+     "hours": 31880.0,
+     "crashes": 2870.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 939,
+     "hours": 75120.0,
+     "crashes": 9942.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 208,
+     "hours": 41600.0,
+     "crashes": 13039.0
+    }
+   ],
+   "states_full": null
+  }
+ ],
+ "lists": {
+  "current": {
+   "visits": 10248,
+   "hours": 169858.0,
+   "expected": 15300.2272,
+   "crashes": 16261.0,
+   "share": 0.206557086,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 6580,
+     "hours": 78960.0,
+     "crashes": 828.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 2138,
+     "hours": 36346.0,
+     "crashes": 1031.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 908,
+     "hours": 21792.0,
+     "crashes": 1723.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 425,
+     "hours": 17000.0,
+     "crashes": 2966.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 197,
+     "hours": 15760.0,
+     "crashes": 9713.0
+    }
+   ],
+   "states_full": 21
+  },
+  "current_biggest": {
+   "visits": 6756,
+   "hours": 169860.0,
+   "expected": 21949.6708,
+   "crashes": 23602.0,
+   "share": 0.29980692,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1417,
+     "hours": 17004.0,
+     "crashes": 244.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1000,
+     "hours": 17000.0,
+     "crashes": 596.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2849,
+     "hours": 68376.0,
+     "crashes": 4510.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1293,
+     "hours": 51720.0,
+     "crashes": 7426.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 197,
+     "hours": 15760.0,
+     "crashes": 10826.0
+    }
+   ],
+   "states_full": 14
+  },
+  "biggest": {
+   "visits": 5844,
+   "hours": 169860.0,
+   "expected": 23725.6276,
+   "crashes": 25307.0,
+   "share": 0.321464865,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1417,
+     "hours": 17004.0,
+     "crashes": 100.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1000,
+     "hours": 17000.0,
+     "crashes": 352.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 969,
+     "hours": 23256.0,
+     "crashes": 1494.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2101,
+     "hours": 84040.0,
+     "crashes": 9815.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 357,
+     "hours": 28560.0,
+     "crashes": 13546.0
+    }
+   ],
+   "states_full": 25
+  },
+  "approved": {
+   "visits": 10340,
+   "hours": 169857.0,
+   "expected": 14327.3947,
+   "crashes": 15093.0,
+   "share": 0.191720441,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 6844,
+     "hours": 82128.0,
+     "crashes": 846.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 2001,
+     "hours": 34017.0,
+     "crashes": 968.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 873,
+     "hours": 20952.0,
+     "crashes": 1620.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 425,
+     "hours": 17000.0,
+     "crashes": 2970.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 197,
+     "hours": 15760.0,
+     "crashes": 8689.0
+    }
+   ],
+   "states_full": 22
+  },
+  "simple": {
+   "visits": 6304,
+   "hours": 169856.0,
+   "expected": 28748.8205,
+   "crashes": 30993.0,
+   "share": 0.393691886,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1416,
+     "hours": 16992.0,
+     "crashes": 347.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1000,
+     "hours": 17000.0,
+     "crashes": 817.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1911,
+     "hours": 45864.0,
+     "crashes": 4426.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1704,
+     "hours": 68160.0,
+     "crashes": 11734.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 273,
+     "hours": 21840.0,
+     "crashes": 13669.0
+    }
+   ],
+   "states_full": 15
+  },
+  "trees_rate": {
+   "visits": 10908,
+   "hours": 169853.0,
+   "expected": 18656.9107,
+   "crashes": 19434.0,
+   "share": 0.246862456,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 8545,
+     "hours": 102540.0,
+     "crashes": 1135.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1033,
+     "hours": 17561.0,
+     "crashes": 679.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 708,
+     "hours": 16992.0,
+     "crashes": 1633.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 425,
+     "hours": 17000.0,
+     "crashes": 3890.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 197,
+     "hours": 15760.0,
+     "crashes": 12097.0
+    }
+   ],
+   "states_full": 17
+  },
+  "trees_total": {
+   "visits": 5986,
+   "hours": 169856.0,
+   "expected": 29926.9443,
+   "crashes": 31664.0,
+   "share": 0.402215335,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1416,
+     "hours": 16992.0,
+     "crashes": 428.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1000,
+     "hours": 17000.0,
+     "crashes": 931.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1256,
+     "hours": 30144.0,
+     "crashes": 3665.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1985,
+     "hours": 79400.0,
+     "crashes": 12748.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 329,
+     "hours": 26320.0,
+     "crashes": 13892.0
+    }
+   ],
+   "states_full": 20
+  },
+  "trees_per_hour": {
+   "visits": 6292,
+   "hours": 169857.0,
+   "expected": 30206.6047,
+   "crashes": 32006.0,
+   "share": 0.406559626,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1416,
+     "hours": 16992.0,
+     "crashes": 428.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1001,
+     "hours": 17017.0,
+     "crashes": 931.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1897,
+     "hours": 45528.0,
+     "crashes": 4736.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1698,
+     "hours": 67920.0,
+     "crashes": 12270.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 280,
+     "hours": 22400.0,
+     "crashes": 13641.0
+    }
+   ],
+   "states_full": 14
+  }
+ },
+ "limits": {
+  "no state limits": {
+   "visits": 6162,
+   "hours": 169824.0,
+   "expected": 31906.3036,
+   "crashes": 34091.0,
+   "share": 0.433044561,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 1416,
+     "hours": 16992.0,
+     "crashes": 478.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 1000,
+     "hours": 17000.0,
+     "crashes": 976.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 1588,
+     "hours": 38112.0,
+     "crashes": 4748.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 1873,
+     "hours": 74920.0,
+     "crashes": 14105.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 285,
+     "hours": 22800.0,
+     "crashes": 13784.0
+    }
+   ],
+   "states_full": null
+  },
+  "no fleet-size floor": {
+   "visits": 5255,
+   "hours": 169863.0,
+   "expected": 31210.6244,
+   "crashes": 33231.0,
+   "share": 0.422120319,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 229,
+     "hours": 2748.0,
+     "crashes": 140.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 355,
+     "hours": 6035.0,
+     "crashes": 401.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2355,
+     "hours": 56520.0,
+     "crashes": 5244.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2018,
+     "hours": 80720.0,
+     "crashes": 13627.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 298,
+     "hours": 23840.0,
+     "crashes": 13819.0
+    }
+   ],
+   "states_full": 26
+  },
+  "neither": {
+   "visits": 5079,
+   "hours": 169840.0,
+   "expected": 32783.0944,
+   "crashes": 35292.0,
+   "share": 0.448300391,
+   "groups": [
+    {
+     "fleet": "1 to 4",
+     "visits": 188,
+     "hours": 2256.0,
+     "crashes": 158.0
+    },
+    {
+     "fleet": "5 to 19",
+     "visits": 160,
+     "hours": 2720.0,
+     "crashes": 228.0
+    },
+    {
+     "fleet": "20 to 99",
+     "visits": 2281,
+     "hours": 54744.0,
+     "crashes": 6091.0
+    },
+    {
+     "fleet": "100 to 999",
+     "visits": 2147,
+     "hours": 85880.0,
+     "crashes": 14925.0
+    },
+    {
+     "fleet": "1,000 or more",
+     "visits": 303,
+     "hours": 24240.0,
+     "crashes": 13890.0
+    }
+   ],
+   "states_full": null
+  }
+ },
+ "total_hours": 169863.44,
+ "states": 51,
+ "best": {
+  "visits": 6193,
+  "hours": 169856.0,
+  "expected": 30700.3882,
+  "crashes": 32632.0,
+  "share": 0.414511458,
+  "groups": [
+   {
+    "fleet": "1 to 4",
+    "visits": 1416,
+    "hours": 16992.0,
+    "crashes": 460.0
+   },
+   {
+    "fleet": "5 to 19",
+    "visits": 1000,
+    "hours": 17000.0,
+    "crashes": 883.0
+   },
+   {
+    "fleet": "20 to 99",
+    "visits": 1671,
+    "hours": 40104.0,
+    "crashes": 4343.0
+   },
+   {
+    "fleet": "100 to 999",
+    "visits": 1818,
+    "hours": 72720.0,
+    "crashes": 13181.0
+   },
+   {
+    "fleet": "1,000 or more",
+    "visits": 288,
+    "hours": 23040.0,
+    "crashes": 13765.0
+   }
+  ],
+  "states_full": 22,
+  "gap": 0.00016472032
+ }
+}

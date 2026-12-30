@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% from "parts.html" import contest_table %}
+{% block description %}Where the government's trucking safety score works, where it doesn't, and who gets flagged with no crash afterward.{% endblock %}
+{% block main %}
+<h1>The government's score does point to higher crash rates. Two of its seven categories don't.</h1>
+<p>Companies it flagged had {{ n("category.any.times") }} times as many later crashes per truck as companies the same size ({{ n("category.any.times_range") }}). So it's better than picking at random, and most of its categories help. It just leaves a lot on the table.</p>
+<p>The score comes from roadside inspections and crash reports over two years. Violations count more when they're recent or when a truck or driver is put out of service, which means they can't keep driving yet. Each company is ranked against similar ones, and it's flagged when it passes a cutoff in any category.</p>
+
+<h2>Each category on its own</h2>
+<p>1.00 would mean flagged companies crash as often per truck as others their size.</p>
+<ul class="bars dots">
+{% for c, name in [("unsafe_driving", "Unsafe Driving"), ("crash", "Crash history"), ("hazardous_materials", "Hazardous Materials"), ("hours_of_service", "Hours of Service"), ("vehicle_maintenance", "Vehicle Maintenance"), ("driver_fitness", "Driver Fitness"), ("controlled_substances", "Controlled Substances")] %}
+<li><span>{{ name }}</span><span class="track"><span class="bar current" style="width:{{ '%.1f' % (n.value('category.' ~ c ~ '.times') * 28) }}%"></span><b>{{ n("category." ~ c ~ ".times") }}</b><small>{{ n("category." ~ c ~ ".times_range") }}</small></span></li>
+{% endfor %}
+</ul>
+<div class="scroll" tabindex="0" role="region" aria-label="By category"><table>
+<thead><tr><th>Category</th><th>Companies flagged</th><th>Crash records per 100 trucks</th><th>Against the same size</th><th>95% range</th><th>Fleet size filed before the test</th></tr></thead><tbody>
+{% for c, name in [("unsafe_driving", "Unsafe Driving"), ("crash", "Crash history"), ("hazardous_materials", "Hazardous Materials"), ("hours_of_service", "Hours of Service"), ("vehicle_maintenance", "Vehicle Maintenance"), ("driver_fitness", "Driver Fitness"), ("controlled_substances", "Controlled Substances"), ("any", "Any of them")] %}
+<tr><td>{{ name }}</td><td>{{ n("category." ~ c ~ ".companies") }}</td><td>{{ n("category." ~ c ~ ".rate") }}</td><td>{{ n("category." ~ c ~ ".times") }}</td><td>{{ n("category." ~ c ~ ".times_range") }}</td><td>{{ n("category." ~ c ~ ".times_filed") }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p>Everyone in the test averaged {{ n("category.everyone") }} crash records per 100 trucks from December 2025 to September 2026.</p>
+<p><b>Driver Fitness</b> covers things like licenses and medical cards. Its flags land below average overall, but that depends on size. Flagged companies with 1,000 or more trucks had {{ n("category.fitness.s1000.times") }} times the crash rate of others that big, and there are only {{ n("category.fitness.s1000.companies") }} of them. Flagged companies with one truck had {{ n("category.fitness.one.times") }} times the rate. With only fleet sizes filed before the test, it can't be told apart from no difference. Controlled Substances flags just {{ n("category.controlled_substances.companies") }} companies, so treat that one with care too.</p>
+
+<h2>By fleet size</h2>
+<p>Share of later crashes at the companies each method picked, with the same trucks in each group.</p>
+{{ contest_table(n, [("size.s1", "1 to 4 trucks"), ("size.s5", "5 to 19"), ("size.s20", "20 to 99"), ("size.s100", "100 to 999"), ("size.s1000", "1,000 or more")]) }}
+<p>The gap is smallest for the smallest companies, where there's little to go on, and biggest for the largest ones. There are only {{ n("size.s1000.companies") }} companies with 1,000 or more trucks, so that range is wide.</p>
+
+<h2>Who gets picked with no crash afterward</h2>
+<p>Most companies on any list had no crash in the next ten months: {{ n("wrong.current.all") }} for the government's score and {{ n("wrong.trees.all") }} for boosted trees. That's normal when crashes are rare. It's a reason to check on a company, and it isn't proof of anything.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Picked with no crash"><table>
+<thead><tr><th>Picked, with no crash afterward</th><th>Everyone that size</th><th>Government's score</th><th>Simple rule</th><th>GLM</th><th>Boosted trees</th></tr></thead><tbody>
+{% for s, name in [("one", "1 truck"), ("s2", "2 to 4"), ("s5", "5 to 19"), ("s20", "20 to 99"), ("s100", "100 to 999"), ("s1000", "1,000 or more")] %}
+<tr><td>{{ name }}</td><td>{{ n("wrong.everyone." ~ s) }}</td>{% for m in ["current", "simple", "glm", "trees"] %}<td>{{ n("wrong." ~ m ~ "." ~ s) }}</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div>
+<p>One-truck companies carry more than their share. They're {{ n("wrong.current.one_picks") }} of the companies the government's score flags and {{ n("wrong.current.one_wrong") }} of the ones with no crash afterward. The other methods are the same or slightly worse on this ({{ n("wrong.trees.one_wrong") }} for boosted trees), because every method has to pick the same trucks in each size group.</p>
+
+<h2>The approved new version</h2>
+<p>The government approved a simpler version of the score in November 2024 and isn't using it yet. It groups similar violations and uses fewer weights. In this test it did about the same as the current one: {{ n("main.approved.share") }} against {{ n("main.current.share") }}, and the difference could be chance. {{ n("category.approved.both") }} of the companies it flags are flagged now too.</p>
+
+<h2>Something odd in the Texas records</h2>
+<p>From early August 2026, almost no violations written up in Texas reach the government's score, while the inspections do. In July, {{ n("key.texas.before") }} of Texas truck inspections in its input had a violation that counts. In October it was {{ n("key.texas.after") }}, against {{ n("key.texas.others") }} in other states. The public inspection file shows {{ n("key.texas.public") }} for Texas that month. I don't know why. It means recent scores for companies that run in Texas are likely too good. It doesn't touch the main test, which only used records from before December 2025.</p>
+<p class="note">A crash record doesn't say who was at fault.</p>
+{% endblock %}

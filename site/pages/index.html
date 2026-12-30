@@ -2,7 +2,7 @@
 {% block title %}Can public records point truck inspectors to the right companies?{% endblock %}
 {% block description %}With the same number of trucks checked, a model built from public records picked companies with {{ n("main.trees.round") }} of later crashes. The government's score picked companies with {{ n("main.current.round") }}.{% endblock %}
 {% block main %}
-<h1>With the same number of trucks checked, public records pointed to companies that had {{ n("main.trees.round") }} of later crashes. The government's score pointed to {{ n("main.current.round") }}.</h1>
+<h1>With the same number of trucks checked, a model built from public records picked companies with {{ n("main.trees.round") }} of later crashes. The government's score picked companies with {{ n("main.current.round") }}.</h1>
 <p>Inspectors can only visit a small share of trucking companies, so the government scores them to decide who gets looked at. I rebuilt that score from public records and tested it on the crashes that came after. Most companies on any of these lists had no crash at all, including {{ n("main.trees.none_round") }} of the ones the best model picked.</p>
 <figure style="margin:0">
 <figcaption><h2 style="margin-top:1.5rem">Share of later crashes at the companies each method picked</h2></figcaption>
@@ -24,7 +24,7 @@
 <ul>
 <li>A crash record doesn't say who was at fault, and a visit doesn't prevent every crash. This counts crashes at the companies picked, and nothing more.</li>
 <li>Fleet sizes are the ones on file today. Using only companies that had filed theirs before the test began, the lead is {{ n("check.filed.trees.lead") }} points.</li>
-<li>I'd seen a rough version of this result on the same months before writing the plan. October 2026 was held back until every method was frozen, and then scored once.</li>
+<li>I'd seen a rough version of this result on the same months before writing the plan. October 2026 was held back until every method was frozen, and then scored once. The lead that month was {{ n("october.trees.lead") }} points ({{ n("october.trees.lead_range") }}).</li>
 </ul>
 <details><summary>The same results as a table</summary><div class="scroll" tabindex="0" role="region" aria-label="Results table"><table>
 <thead><tr><th>Method</th><th>Share of later crashes</th><th>95% range</th><th>Lead, points</th><th>Companies picked</th><th>Had a crash</th><th>Per 100 trucks</th></tr></thead>

@@ -7,6 +7,7 @@ import itertools
 import json
 import sys
 import time
+from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
 import pandas as pd
@@ -128,7 +129,21 @@ def describe(p, picked, f):
             "share": float(later[picked].sum() / later.sum()), "groups": groups, "states_full": full}
 
 
-def plans(f, months, seconds=10, gap=1e-4):
+def keep(f, expected):
+    """Give each worker its own copy of the companies once, so a job is only a setting."""
+    global COMPANIES
+    COMPANIES = f, expected
+
+
+def one_setting(job):
+    choice, gap, seconds = job
+    f, expected = COMPANIES
+    q = planner.Problem(expected, f.trucks, f.state, **choice)
+    d = describe(q, q.solve(gap, seconds), f)
+    return {"setting": choice, "gap": float(q.bound / d["expected"] - 1), **q.work, **d}
+
+
+def plans(f, months, seconds=120, gap=1e-4, workers=6):
     f = f.reset_index(drop=True)
     expected = (f.trees * f.trucks * months / 12).to_numpy()
 
@@ -143,6 +158,8 @@ def plans(f, months, seconds=10, gap=1e-4):
     rng = np.random.default_rng(5)
     lists = {
         "current": f.over.to_numpy() + rng.random(len(f)) * 1e-6,
+        "current_biggest": f.flagged.to_numpy(bool) * 1e9 + f.trucks.to_numpy() / p.hours,
+        "biggest": f.trucks.to_numpy() / p.hours,
         "approved": f.new_over.to_numpy() + rng.random(len(f)) * 1e-6,
         "simple": (f.simple * f.trucks).to_numpy() / p.hours,
         "trees_rate": f.trees.to_numpy(),
@@ -157,12 +174,10 @@ def plans(f, months, seconds=10, gap=1e-4):
     for name, kw in {"no state limits": {"room": None}, "no fleet-size floor": {"floor": 0.0}, "neither": {"room": None, "floor": 0.0}}.items():
         q = problem(**kw)
         out["limits"][name] = describe(q, q.solve(gap, seconds), f)
-    for hours, total, room, floor in itertools.product(*GRID.values()):
-        q = problem(hours=hours, total=total, room=room, floor=floor)
-        t = time.time()
-        d = describe(q, q.solve(gap, seconds), f)
-        out["grid"].append({"hours": hours, "total": total, "room": room, "floor": floor, "gap": float(q.bound / d["expected"] - 1),
-                            "seconds": round(time.time() - t, 2), **d})
+    small = f[["trucks", "state", "later"]].assign(state=f.state.fillna("").astype(str))
+    jobs = [(dict(zip(GRID, choice)), gap, seconds) for choice in itertools.product(*GRID.values())]
+    with ProcessPoolExecutor(workers, initializer=keep, initargs=(small, expected)) as pool:
+        out["grid"] = list(pool.map(one_setting, jobs))
     return out
 
 

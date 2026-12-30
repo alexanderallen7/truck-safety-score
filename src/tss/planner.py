@@ -88,10 +88,11 @@ class Problem:
         return milp(-self.expected[c], constraints=self.constraints(c), integrality=np.full(len(c), int(whole)),
                     bounds=Bounds(low, high), options=options)
 
-    def solve(self, gap=1e-4, seconds=60, near=6):
+    def solve(self, gap=1e-4, seconds=120, near=6, nodes=20_000):
         """Two solves with HiGHS. With companies allowed to count in part it's quick, and nothing can do better than that
         answer. It also shows where each list stops, so the whole-company version only has to decide the companies near
-        those stops. self.bound is the first answer, which holds for every company, near a stop or not."""
+        those stops. self.bound is the first answer, which holds for every company, near a stop or not. The search stops
+        at a number of steps, so the same inputs give the same plan on a slow day; the seconds are only a backstop."""
         c = self.candidates()
         relaxed = self.highs(c, 0, 1, False)
         if relaxed.x is None:
@@ -104,7 +105,8 @@ class Problem:
         stop = np.bincount(which, relaxed.x)[which]
         while True:
             low, high = (rank < stop - near).astype(float), (rank < stop + near).astype(float)
-            r = self.highs(c, low, high, True, mip_rel_gap=gap, time_limit=seconds)
+            r = self.highs(c, low, high, True, mip_rel_gap=gap, node_limit=nodes, time_limit=seconds)
+            self.work = {"nodes": r.mip_node_count, "finished": r.status == 0}
             if r.x is not None:
                 break
             if high.all() and not low.any():

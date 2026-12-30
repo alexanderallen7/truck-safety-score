@@ -4,12 +4,14 @@ A page asks for a number by name. The build stops if a name isn't registered, or
 that isn't. --stand-in fills missing numbers with made-up ones, for looking at the layout, and says so on every page.
 """
 import argparse
+import itertools
+import re
 import shutil
 import sys
 
 import jinja2
 
-from tss import pictures, register, results
+from tss import parts, pictures, register, results
 from tss.stage import ROOT
 
 SITE = ROOT / "site"
@@ -55,11 +57,34 @@ def factors(rows):
     return out
 
 
-def build(rows, out=OUT, stand_in=False):
+def plans(rows):
+    """What the planner page shows for each setting, keyed by the four choices. Text comes from the registry."""
+    out = {}
+    for i, choice in enumerate(itertools.product(*(range(len(v)) for v in parts.GRID.values()))):
+        keys = [f"planner.grid{i}.{x}" for x in ("visits", "share", "s1", "s5", "s20", "s100", "s1000")]
+        out["-".join(map(str, choice))] = [rows[k]["text"] if k in rows else "00" for k in keys]
+    return out
+
+
+def typed_in(template):
+    """Numbers written straight into a page's source, outside anything the registry fills in."""
+    text = re.sub(r"\{#.*?#\}|\{%.*?%\}|\{\{.*?\}\}", " ", template, flags=re.S)
+    p = results.Visible()
+    p.feed(re.sub(r"```.*?```|`[^`]*`|<code>.*?</code>", " ", text, flags=re.S))
+    return results.numbers_in(" ".join(p.text))
+
+
+def papers(n):
+    """The README and the model card, as text."""
+    env = jinja2.Environment(loader=jinja2.FileSystemLoader(SITE / "docs"), undefined=jinja2.StrictUndefined, trim_blocks=True, keep_trailing_newline=True)
+    return {name: env.get_template(name).render(n=n, methods=METHODS, url=URL) for name in PAPERS}
+
+
+def build(rows, out=OUT, stand_in=False, write_papers=True):
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(SITE / "pages"), undefined=jinja2.StrictUndefined, autoescape=True,
                              trim_blocks=True, lstrip_blocks=True)
     n = Numbers(rows, stand_in)
-    env.globals.update(n=n, methods=METHODS, pages=PAGES, stand_in=stand_in, url=URL, factors=factors(rows), examples=register.EXAMPLES, css=jinja2.utils.markupsafe.Markup((SITE / "style.css").read_text("utf-8")))
+    env.globals.update(n=n, methods=METHODS, pages=PAGES, stand_in=stand_in, url=URL, factors=factors(rows), examples=register.EXAMPLES, plans=plans(rows), grid=parts.GRID, start=parts.START, css=jinja2.utils.markupsafe.Markup((SITE / "style.css").read_text("utf-8")))
     if out.exists():
         shutil.rmtree(out)
     out.mkdir()
@@ -77,13 +102,13 @@ def build(rows, out=OUT, stand_in=False):
             wrong[page] = unknown
     if not stand_in:
         pictures.share(n, out / "share.png")
-        text = jinja2.Environment(loader=jinja2.FileSystemLoader(SITE / "docs"), undefined=jinja2.StrictUndefined, trim_blocks=True, keep_trailing_newline=True)
-        for name, path in PAPERS.items():
-            page = text.get_template(name).render(n=n, methods=METHODS, url=URL)
-            path.write_text(page, encoding="utf-8", newline="\n")
+        for name, page in papers(n).items():
+            if write_papers:
+                PAPERS[name].write_text(page, encoding="utf-8", newline="\n")
             if unknown := results.unknown_numbers(page, rows):
                 wrong[name] = unknown
-        (ROOT / "docs" / "finding.svg").write_text(pictures.chart(n, METHODS), encoding="utf-8", newline="\n")
+        if write_papers:
+            (ROOT / "docs" / "finding.svg").write_text(pictures.chart(n, METHODS), encoding="utf-8", newline="\n")
     if wrong:
         raise SystemExit(f"numbers on a page that aren't in RESULTS.md: {wrong}")
     return made, sorted(n.missing)

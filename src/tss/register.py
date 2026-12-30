@@ -9,6 +9,7 @@ from tss import planner, score
 from tss.models import BASE
 from tss.fair_test import DATES, SIZES, TOTALS
 from tss.october import FREEZE
+from tss.parts import GRID
 from tss.results import Registry, millions, number, percent, points, whole
 from tss.stage import INPUTS, ROOT
 
@@ -176,6 +177,11 @@ def parts(r):
         r.add(f"{k}.any", x["share_with_a_crash"], percent(x["share_with_a_crash"], 0), "Companies with a later crash")
     for x in c["filed"]["rows"]:
         r.add(f"category.{x['category']}.times_filed", x["against_same_size"], number(x["against_same_size"]), f"The same for {x['category'].replace('_', ' ')}, fleet size filed before the date")
+    for x in c["fitness_by_size"]:
+        k = f"category.fitness.{SLUG[x['fleet']]}"
+        what = f"Flagged for Driver Fitness, {x['fleet']}{'' if x['fleet'] == '1 truck' else ' trucks'}"
+        r.add(f"{k}.companies", x["companies"], whole(x["companies"]), f"{what}: companies")
+        r.add(f"{k}.times", x["rate"] / x["everyone"], number(x["rate"] / x["everyone"]), f"{what}: crash rate over everyone that size")
     o = c["approved_own_list"]
     r.add("category.approved.companies", o["companies"], whole(o["companies"]), "Flagged by the approved version: companies")
     r.add("category.approved.both", o["both"] / o["companies"], percent(o["both"] / o["companies"], 0), "Of those, also flagged by the current one")
@@ -242,21 +248,30 @@ def plan_rows(r):
         r.add(f"planner.{k}.crashes", d["crashes"], whole(d["crashes"]), f"{what}: crash records that happened there")
         r.add(f"planner.{k}.share", d["share"], percent(d["share"]), f"{what}: the same as a share of all later crash records")
         r.add(f"planner.{k}.against", d["expected"] / p["best"]["expected"] - 1, percent(abs(d["expected"] / p["best"]["expected"] - 1)), f"{what}: expected crashes against the starting plan")
+        by_fleet(f"planner.{k}", d, what)
+
+    def by_fleet(k, d, what):
         for g, slug in zip(d["groups"], ("s1", "s5", "s20", "s100", "s1000")):
-            if g["visits"] is not None:
-                r.add(f"planner.{k}.{slug}", g["visits"], whole(g["visits"]), f"{what}: visits to companies with {g['fleet']} trucks")
+            r.add(f"{k}.{slug}", g["visits"], "too few to show" if g["visits"] is None else whole(g["visits"]), f"{what}: visits to companies with {g['fleet']} trucks")
 
     one("best", p["best"], "The starting plan")
     r.add("planner.best.states_full", p["best"]["states_full"], whole(p["best"]["states_full"]), "States at their limit in the starting plan")
     for name, d in p["lists"].items():
-        one(f"list_{name}", d, {"current": "Down the government's list", "approved": "Down the approved version's list", "simple": "Down the simple rule's list, by crashes per hour",
+        one(f"list_{name}", d, {"current": "Down the government's list", "approved": "Down the approved version's list", "biggest": "The biggest fleets, by trucks per hour, with no score",
+                                "current_biggest": "Companies the government's score flags, by trucks per hour", "simple": "Down the simple rule's list, by crashes per hour",
                                 "trees_rate": "Down the model's list, by crashes per truck", "trees_total": "Down the model's list, by crashes per company",
                                 "trees_per_hour": "Down the model's list, by crashes per hour"}[name])
     for name, d in p["limits"].items():
         one("without_" + {"no state limits": "states", "no fleet-size floor": "floor", "neither": "either"}[name], d, f"With {name if name != 'neither' else 'neither limit'}")
     for i, d in enumerate(p["grid"]):
-        r.add(f"planner.grid{i}.crashes", d["crashes"], whole(d["crashes"]), f"{d['hours']}, {d['total']:.0%} of hours, room {d['room']}, floor {d['floor']}")
-        r.add(f"planner.grid{i}.visits", d["visits"], whole(d["visits"]), "Visits in that plan")
+        s = d["setting"]
+        what = f"Visit time {s['hours']}, {s['total']:.0%} of the hours, room {'any' if s['room'] is None else format(s['room'], '.0%')}, floor {s['floor']:.0%}"
+        r.add(f"planner.grid{i}.crashes", d["crashes"], whole(d["crashes"]), f"{what}: crash records that happened at companies visited")
+        r.add(f"planner.grid{i}.share", d["share"], percent(d["share"]), f"{what}: as a share of all of them")
+        r.add(f"planner.grid{i}.visits", d["visits"], whole(d["visits"]), f"{what}: visits")
+        by_fleet(f"planner.grid{i}", d, what)
+    r.add("planner.settings", len(p["grid"]), whole(len(p["grid"])), "Settings the planner page can show")
+    assert all(d["finished"] for d in p["grid"])
     worst = max(d["gap"] for d in p["grid"])
     r.add("planner.worst_gap", worst, percent(max(worst, 0), 2), "The most any plan could still be improved, as proved by the solver")
 
@@ -270,8 +285,33 @@ def data(r):
     r.add("data.rows_million", total, millions(total, 1), "Rows saved in all files")
 
 
-def main():
+def rules(r):
+    """Settings that were fixed, and figures from other people's work. Each one is typed here once."""
+    for key, text, note in (
+        ("rule.version", "3.21", "Version of the score in use, June 2026"), ("rule.close", "0.01", "How close a measure has to be to count as a match"),
+        ("rule.bands", "15", "Fleet-size bands"), ("rule.draws", "1,000", "Resamples behind each range"),
+        ("rule.big", "60,000", "Entries over this many trucks are left out of the main result"),
+        ("rule.few", "20 companies or 5 crashes", "Smaller groups aren't shown"), ("rule.python", "3.14", "Python version"),
+        ("rule.learned", "2024 to 2025", "Years the pricing table learned from"),
+        ("rule.dates", "2018, 2025, 2026, December 1, December 29, 2026, September 30, March 1, June 1", "Dates of the files, forecasts and counts"),
+        ("rule.sizes", "1 to 4, 5 to 19, 20 to 99, 100 to 999, 1,000 or more, 2 to 4", "Fleet-size groups"),
+        ("rule.texas", "August 6, September 1", "Dates in the Texas records"),
+        ("source.gao", "2014, GAO-14-114", "The Government Accountability Office's report"), ("source.atri", "2012", "The American Transportation Research Institute's study"),
+        ("source.academies", "2017", "The National Academies' review"), ("source.visits", "2008, 2009", "Years of the field test the visit time comes from"),
+        ("source.range", "95%", "Every range is a 95% one"), ("price.example_step", "1.20, 20%", "How to read a factor"), ("price.one", "1.00", "The level a factor is measured from"),
+    ):
+        r.add(key, text, text, note)
+    for name, what in (("total", "total hours against last year"), ("room", "how far a state can go over last year"), ("floor", "least share of hours for each fleet size")):
+        text = ", ".join("no limit" if x is None else f"{x:.0%}" for x in GRID[name])
+        r.add(f"rule.planner_{name}", text, text, f"Planner settings: {what}")
+    run = totals("run")
+    r.add("run.minutes", run["seconds"] / 60, number(run["seconds"] / 60, 0), "Minutes to rebuild everything from the saved files")
+    r.add("run.peak_gb", run["peak_gb"], number(run["peak_gb"], 1), "Most memory any step used, GB")
+
+
+def build():
     r = Registry()
+    rules(r)
     data(r)
     answer_key(r)
     contests(r)
@@ -279,9 +319,13 @@ def main():
     parts(r)
     plan_rows(r)
     pricing(r)
+    return r
+
+
+def main():
+    r = build()
     r.save()
     print(len(r.rows), "numbers registered")
-    return r
 
 
 if __name__ == "__main__":
