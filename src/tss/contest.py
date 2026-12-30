@@ -65,6 +65,12 @@ class Contest:
         w = np.ones(self.n) if weight is None else weight
         return float((self.part(name, w) * w * self.crashes).sum() / (w * self.crashes).sum())
 
+    def by_chance(self):
+        """The share a list drawn at random would have, with the same budget in every cell."""
+        budget = np.bincount(self.cells, self.size * self.flagged, self.k)
+        rate = np.bincount(self.cells, self.crashes, self.k) / np.maximum(np.bincount(self.cells, self.size, self.k), 1e-12)
+        return float((budget * rate).sum() / self.crashes.sum())
+
     def measure(self, name):
         """Everything reported about one method's list."""
         p = self.part(name)

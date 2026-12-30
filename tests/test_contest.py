@@ -85,3 +85,13 @@ def test_the_fast_resampling_gives_the_same_answer_as_the_plain_one():
     for i, row in enumerate(fast):
         w = np.bincount(np.random.default_rng([5, i]).integers(0, n, n), minlength=n).astype(float)
         assert row == pytest.approx([c.share(name, w) for name in ("current", "a", "b")], abs=1e-9)
+
+
+def test_chance_is_what_random_lists_get_on_average():
+    rng = np.random.default_rng(21)
+    n = 3000
+    size = np.ceil(rng.lognormal(1, 1, n))
+    c = Contest(size, rng.poisson(size * 0.1), rng.random(n) < 0.2, band(size))
+    for i in range(60):
+        c.order(str(i), rng.random(n))
+    assert np.mean([c.share(str(i)) for i in range(60)]) == pytest.approx(c.by_chance(), abs=0.01)

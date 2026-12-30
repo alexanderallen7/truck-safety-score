@@ -55,6 +55,13 @@ def fits_trucks_seen(f):
     return (f.trucks_seen <= 1.25 * f.trucks) & ~((f.trucks >= 200) & (f.trucks_seen < f.trucks / 50))
 
 
+def corrected_trucks(f):
+    """Check 2 again, with a fleet size corrected from the trucks seen: raised when more were seen than reported, and
+    cut to 50 times what was seen when a big fleet hardly ever shows up."""
+    raised = np.maximum(f.trucks, f.trucks_seen)
+    return raised.where(~((f.trucks >= 200) & (f.trucks_seen < f.trucks / 50)), np.maximum(50 * f.trucks_seen, 1))
+
+
 def mileage_group(f):
     """For the test per mile: reported miles that a truck could drive."""
     per = f.miles / f.trucks
@@ -112,6 +119,8 @@ def all_checks(db):
     s = main_group(strict)
     keep("filed", result(s, METHODS))
     keep("fits", result(g[fits_trucks_seen(g)], METHODS))
+    g["corrected"] = corrected_trucks(g)
+    keep("corrected", result(g, METHODS, size="corrected", cells=lambda k: band(k.corrected)))
     keep("filed_and_fits", result(s[fits_trucks_seen(s)], METHODS))
     keep("parts", spread(g))
     keep("big_entries", result(f, METHODS))

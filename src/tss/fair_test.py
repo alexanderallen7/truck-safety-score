@@ -7,7 +7,9 @@ import pandas as pd
 
 from tss import forecast, history
 from tss.contest import BIG_ENTRY, DRAWS, Contest, band, interval
-from tss.stage import WORK
+from tss.stage import ROOT, WORK
+
+TOTALS = ROOT / "results" / "totals"
 
 DATES = {
     "earlier": (date(2024, 12, 1), date(2025, 12, 1)),
@@ -38,8 +40,8 @@ def contest(f, methods, outcome="later", size="trucks", cells=None):
     c = Contest(keep[size], keep[outcome], keep.flagged, where)
     for name, column in methods.items():
         score = keep[column]
-        if size == "miles" and column not in ("new_over", "over"):
-            score = score * keep.trucks / keep.miles
+        if size != "trucks" and column not in ("new_over", "over"):
+            score = score * keep.trucks / keep[size]        # expected crashes per mile, or per truck on another count
         c.order(name, score)
     return c, keep
 
@@ -50,7 +52,7 @@ def result(f, methods, draws=DRAWS, lead_over="current", **kw):
     names = ["current", *methods]
     d = c.draws(names, draws) if draws else None
     out = {"companies": int(c.n), "trucks": float(keep.trucks.sum()), "crashes": float(c.crashes.sum()),
-           "picked_size": float((c.size * c.flagged).sum()), "methods": {}}
+           "picked_size": float((c.size * c.flagged).sum()), "size": float(c.size.sum()), "by_chance": c.by_chance(), "methods": {}}
     base = c.share("current")
     for i, name in enumerate(names):
         m = c.measure(name)
@@ -79,7 +81,22 @@ def show(r):
     print(pd.DataFrame(rows, columns=["method", "share", "range", "lead", "lead range", "companies", "any crash", "per 100"]).to_string(index=False))
 
 
+def plain(value):
+    """Numbers rounded to nine digits, so the committed files don't change when nothing has."""
+    if isinstance(value, dict):
+        return {str(k): plain(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [plain(v) for v in value]
+    if isinstance(value, (bool, np.bool_)):
+        return bool(value)
+    if isinstance(value, (int, np.integer)):
+        return int(value)
+    if isinstance(value, (float, np.floating)):
+        return None if np.isnan(value) else float(f"{value:.9g}")
+    return value
+
+
 def save(name, value):
-    path = WORK / "results"
-    path.mkdir(exist_ok=True, parents=True)
-    (path / f"{name}.json").write_text(json.dumps(value, indent=1, default=float))
+    """Totals go in the repository. The site is built from them."""
+    TOTALS.mkdir(exist_ok=True, parents=True)
+    (TOTALS / f"{name}.json").write_text(json.dumps(plain(value), indent=1) + "\n", encoding="utf-8", newline="\n")
