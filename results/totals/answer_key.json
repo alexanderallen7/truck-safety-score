@@ -1,0 +1,1065 @@
+{
+ "from_input": [
+  {
+   "category": "controlled_substances",
+   "companies": 9912,
+   "same": 9912,
+   "rate": 1.0
+  },
+  {
+   "category": "driver_fitness",
+   "companies": 158093,
+   "same": 158093,
+   "rate": 1.0
+  },
+  {
+   "category": "hours_of_service",
+   "companies": 138020,
+   "same": 138020,
+   "rate": 1.0
+  },
+  {
+   "category": "unsafe_driving",
+   "companies": 200063,
+   "same": 141712,
+   "rate": 0.708336874
+  },
+  {
+   "category": "vehicle_maintenance",
+   "companies": 392962,
+   "same": 392962,
+   "rate": 1.0
+  }
+ ],
+ "buses": [
+  {
+   "category": "controlled_substances",
+   "ranked": 11,
+   "same_percent": 11,
+   "within_1": 11,
+   "alerts": 6,
+   "alerts_matched": 6,
+   "extra": 0
+  },
+  {
+   "category": "driver_fitness",
+   "ranked": 57,
+   "same_percent": 57,
+   "within_1": 57,
+   "alerts": 45,
+   "alerts_matched": 45,
+   "extra": 0
+  },
+  {
+   "category": "hours_of_service",
+   "ranked": 85,
+   "same_percent": 85,
+   "within_1": 85,
+   "alerts": 35,
+   "alerts_matched": 35,
+   "extra": 0
+  },
+  {
+   "category": "unsafe_driving",
+   "ranked": 90,
+   "same_percent": 54,
+   "within_1": 61,
+   "alerts": 10,
+   "alerts_matched": 9,
+   "extra": 0
+  },
+  {
+   "category": "vehicle_maintenance",
+   "ranked": 563,
+   "same_percent": 562,
+   "within_1": 563,
+   "alerts": 53,
+   "alerts_matched": 53,
+   "extra": 0
+  }
+ ],
+ "past_fleets": {
+  "companies": 200022,
+  "same": 141683,
+  "tested": 57889,
+  "explained": 57142,
+  "by_luck": 15396,
+  "tested_one_or_more": 49019,
+  "explained_one_or_more": 48399,
+  "by_luck_one_or_more": 8670
+ },
+ "broken": {
+  "nothing added for out of service": {
+   "controlled_substances": 1.0,
+   "driver_fitness": 0.126436927,
+   "hours_of_service": 0.51642587,
+   "unsafe_driving": 0.708336874,
+   "vehicle_maintenance": 0.391796153
+  },
+  "the run dated one day late": {
+   "controlled_substances": 0.980730428,
+   "driver_fitness": 0.981422327,
+   "hours_of_service": 0.975061766,
+   "unsafe_driving": 0.70215882,
+   "vehicle_maintenance": 0.980333976
+  },
+  "one violation's weight off by one": {
+   "controlled_substances": 1.0,
+   "driver_fitness": 1.0,
+   "hours_of_service": 1.0,
+   "unsafe_driving": 0.708336874,
+   "vehicle_maintenance": 0.833238328
+  }
+ },
+ "from_raw": [
+  {
+   "category": "controlled_substances",
+   "companies": 10026,
+   "same": 9702,
+   "rate": 0.967684022,
+   "step": 0,
+   "repaired": "None: the public files as they are"
+  },
+  {
+   "category": "driver_fitness",
+   "companies": 159743,
+   "same": 153002,
+   "rate": 0.957800968,
+   "step": 0,
+   "repaired": "None: the public files as they are"
+  },
+  {
+   "category": "hours_of_service",
+   "companies": 139435,
+   "same": 132218,
+   "rate": 0.948241116,
+   "step": 0,
+   "repaired": "None: the public files as they are"
+  },
+  {
+   "category": "unsafe_driving",
+   "companies": 200876,
+   "same": 139920,
+   "rate": 0.696549115,
+   "step": 0,
+   "repaired": "None: the public files as they are"
+  },
+  {
+   "category": "vehicle_maintenance",
+   "companies": 396714,
+   "same": 355772,
+   "rate": 0.896797189,
+   "step": 0,
+   "repaired": "None: the public files as they are"
+  },
+  {
+   "category": "controlled_substances",
+   "companies": 10030,
+   "same": 9850,
+   "rate": 0.982053838,
+   "step": 1,
+   "repaired": "The company has closed, or is held back from every public company file, so none of its inspections are public"
+  },
+  {
+   "category": "driver_fitness",
+   "companies": 159746,
+   "same": 154373,
+   "rate": 0.966365355,
+   "step": 1,
+   "repaired": "The company has closed, or is held back from every public company file, so none of its inspections are public"
+  },
+  {
+   "category": "hours_of_service",
+   "companies": 139441,
+   "same": 134236,
+   "rate": 0.962672385,
+   "step": 1,
+   "repaired": "The company has closed, or is held back from every public company file, so none of its inspections are public"
+  },
+  {
+   "category": "unsafe_driving",
+   "companies": 200876,
+   "same": 141006,
+   "rate": 0.701955435,
+   "step": 1,
+   "repaired": "The company has closed, or is held back from every public company file, so none of its inspections are public"
+  },
+  {
+   "category": "vehicle_maintenance",
+   "companies": 396714,
+   "same": 358889,
+   "rate": 0.904654235,
+   "step": 1,
+   "repaired": "The company has closed, or is held back from every public company file, so none of its inspections are public"
+  },
+  {
+   "category": "controlled_substances",
+   "companies": 9935,
+   "same": 9859,
+   "rate": 0.992350277,
+   "step": 2,
+   "repaired": "Texas violations since August 6, 2026 that never reached the score"
+  },
+  {
+   "category": "driver_fitness",
+   "companies": 158228,
+   "same": 157481,
+   "rate": 0.995278965,
+   "step": 2,
+   "repaired": "Texas violations since August 6, 2026 that never reached the score"
+  },
+  {
+   "category": "hours_of_service",
+   "companies": 138108,
+   "same": 137178,
+   "rate": 0.99326614,
+   "step": 2,
+   "repaired": "Texas violations since August 6, 2026 that never reached the score"
+  },
+  {
+   "category": "unsafe_driving",
+   "companies": 200250,
+   "same": 141295,
+   "rate": 0.705593009,
+   "step": 2,
+   "repaired": "Texas violations since August 6, 2026 that never reached the score"
+  },
+  {
+   "category": "vehicle_maintenance",
+   "companies": 393183,
+   "same": 380156,
+   "rate": 0.966867845,
+   "step": 2,
+   "repaired": "Texas violations since August 6, 2026 that never reached the score"
+  },
+  {
+   "category": "controlled_substances",
+   "companies": 9924,
+   "same": 9865,
+   "rate": 0.994054817,
+   "step": 3,
+   "repaired": "Violations found right after a crash"
+  },
+  {
+   "category": "driver_fitness",
+   "companies": 158189,
+   "same": 157542,
+   "rate": 0.995909956,
+   "step": 3,
+   "repaired": "Violations found right after a crash"
+  },
+  {
+   "category": "hours_of_service",
+   "companies": 138076,
+   "same": 137286,
+   "rate": 0.994278513,
+   "step": 3,
+   "repaired": "Violations found right after a crash"
+  },
+  {
+   "category": "unsafe_driving",
+   "companies": 200098,
+   "same": 141582,
+   "rate": 0.707563294,
+   "step": 3,
+   "repaired": "Violations found right after a crash"
+  },
+  {
+   "category": "vehicle_maintenance",
+   "companies": 393183,
+   "same": 389841,
+   "rate": 0.991500141,
+   "step": 3,
+   "repaired": "Violations found right after a crash"
+  },
+  {
+   "category": "controlled_substances",
+   "companies": 9918,
+   "same": 9869,
+   "rate": 0.995059488,
+   "step": 4,
+   "repaired": "Other violations in one file and not the other"
+  },
+  {
+   "category": "driver_fitness",
+   "companies": 158140,
+   "same": 157711,
+   "rate": 0.997287214,
+   "step": 4,
+   "repaired": "Other violations in one file and not the other"
+  },
+  {
+   "category": "hours_of_service",
+   "companies": 138052,
+   "same": 137524,
+   "rate": 0.996175354,
+   "step": 4,
+   "repaired": "Other violations in one file and not the other"
+  },
+  {
+   "category": "unsafe_driving",
+   "companies": 200086,
+   "same": 141642,
+   "rate": 0.707905601,
+   "step": 4,
+   "repaired": "Other violations in one file and not the other"
+  },
+  {
+   "category": "vehicle_maintenance",
+   "companies": 392996,
+   "same": 392122,
+   "rate": 0.997776059,
+   "step": 4,
+   "repaired": "Other violations in one file and not the other"
+  },
+  {
+   "category": "controlled_substances",
+   "companies": 9912,
+   "same": 9912,
+   "rate": 1.0,
+   "step": 5,
+   "repaired": "Inspections in one file and not the other, or under another company, level or date"
+  },
+  {
+   "category": "driver_fitness",
+   "companies": 158093,
+   "same": 158093,
+   "rate": 1.0,
+   "step": 5,
+   "repaired": "Inspections in one file and not the other, or under another company, level or date"
+  },
+  {
+   "category": "hours_of_service",
+   "companies": 138020,
+   "same": 138020,
+   "rate": 1.0,
+   "step": 5,
+   "repaired": "Inspections in one file and not the other, or under another company, level or date"
+  },
+  {
+   "category": "unsafe_driving",
+   "companies": 200063,
+   "same": 141712,
+   "rate": 0.708336874,
+   "step": 5,
+   "repaired": "Inspections in one file and not the other, or under another company, level or date"
+  },
+  {
+   "category": "vehicle_maintenance",
+   "companies": 392962,
+   "same": 392962,
+   "rate": 1.0,
+   "step": 5,
+   "repaired": "Inspections in one file and not the other, or under another company, level or date"
+  }
+ ],
+ "reasons": [
+  {
+   "reason": 0,
+   "inspections": 5553751,
+   "why": "The same in both"
+  },
+  {
+   "reason": 1,
+   "inspections": 153091,
+   "why": "The company has closed, or is held back from every public company file, so none of its inspections are public"
+  },
+  {
+   "reason": 2,
+   "inspections": 80901,
+   "why": "Texas violations since August 6, 2026 that never reached the score"
+  },
+  {
+   "reason": 3,
+   "inspections": 12979,
+   "why": "Violations found right after a crash"
+  },
+  {
+   "reason": 4,
+   "inspections": 35929,
+   "why": "Other violations in one file and not the other"
+  },
+  {
+   "reason": 5,
+   "inspections": 17039,
+   "why": "Inspections in one file and not the other, or under another company, level or date"
+  }
+ ],
+ "withheld_companies": 4108,
+ "withheld_placarded": 0.344272466,
+ "all_placarded": 0.0436045586,
+ "texas": [
+  {
+   "source": "agency",
+   "month": "2024-12",
+   "texas": false,
+   "inspections": 103213,
+   "share": 0.512619534
+  },
+  {
+   "source": "agency",
+   "month": "2025-01",
+   "texas": false,
+   "inspections": 106594,
+   "share": 0.533416515
+  },
+  {
+   "source": "agency",
+   "month": "2025-02",
+   "texas": false,
+   "inspections": 104488,
+   "share": 0.547048465
+  },
+  {
+   "source": "agency",
+   "month": "2025-03",
+   "texas": false,
+   "inspections": 123732,
+   "share": 0.533984741
+  },
+  {
+   "source": "agency",
+   "month": "2025-04",
+   "texas": false,
+   "inspections": 130590,
+   "share": 0.547867371
+  },
+  {
+   "source": "agency",
+   "month": "2025-05",
+   "texas": false,
+   "inspections": 131959,
+   "share": 0.544957146
+  },
+  {
+   "source": "agency",
+   "month": "2025-06",
+   "texas": false,
+   "inspections": 124104,
+   "share": 0.532504996
+  },
+  {
+   "source": "agency",
+   "month": "2025-07",
+   "texas": false,
+   "inspections": 130984,
+   "share": 0.557075673
+  },
+  {
+   "source": "agency",
+   "month": "2025-08",
+   "texas": false,
+   "inspections": 133425,
+   "share": 0.556657298
+  },
+  {
+   "source": "agency",
+   "month": "2025-09",
+   "texas": false,
+   "inspections": 131570,
+   "share": 0.546499962
+  },
+  {
+   "source": "agency",
+   "month": "2025-10",
+   "texas": false,
+   "inspections": 134501,
+   "share": 0.539356585
+  },
+  {
+   "source": "agency",
+   "month": "2025-11",
+   "texas": false,
+   "inspections": 110031,
+   "share": 0.530305096
+  },
+  {
+   "source": "agency",
+   "month": "2025-12",
+   "texas": false,
+   "inspections": 111845,
+   "share": 0.523957262
+  },
+  {
+   "source": "agency",
+   "month": "2026-01",
+   "texas": false,
+   "inspections": 112147,
+   "share": 0.540255201
+  },
+  {
+   "source": "agency",
+   "month": "2026-02",
+   "texas": false,
+   "inspections": 112750,
+   "share": 0.55675388
+  },
+  {
+   "source": "agency",
+   "month": "2026-03",
+   "texas": false,
+   "inspections": 127759,
+   "share": 0.561525998
+  },
+  {
+   "source": "agency",
+   "month": "2026-04",
+   "texas": false,
+   "inspections": 129443,
+   "share": 0.558794218
+  },
+  {
+   "source": "agency",
+   "month": "2026-05",
+   "texas": false,
+   "inspections": 128895,
+   "share": 0.556227937
+  },
+  {
+   "source": "agency",
+   "month": "2026-06",
+   "texas": false,
+   "inspections": 131125,
+   "share": 0.552953289
+  },
+  {
+   "source": "agency",
+   "month": "2026-07",
+   "texas": false,
+   "inspections": 124268,
+   "share": 0.575345222
+  },
+  {
+   "source": "agency",
+   "month": "2026-08",
+   "texas": false,
+   "inspections": 133236,
+   "share": 0.571474677
+  },
+  {
+   "source": "agency",
+   "month": "2026-09",
+   "texas": false,
+   "inspections": 130291,
+   "share": 0.568120592
+  },
+  {
+   "source": "agency",
+   "month": "2026-10",
+   "texas": false,
+   "inspections": 129149,
+   "share": 0.554336464
+  },
+  {
+   "source": "agency",
+   "month": "2026-11",
+   "texas": false,
+   "inspections": 92402,
+   "share": 0.561080929
+  },
+  {
+   "source": "agency",
+   "month": "2024-12",
+   "texas": true,
+   "inspections": 19724,
+   "share": 0.673646319
+  },
+  {
+   "source": "agency",
+   "month": "2025-01",
+   "texas": true,
+   "inspections": 20480,
+   "share": 0.671142578
+  },
+  {
+   "source": "agency",
+   "month": "2025-02",
+   "texas": true,
+   "inspections": 20890,
+   "share": 0.689516515
+  },
+  {
+   "source": "agency",
+   "month": "2025-03",
+   "texas": true,
+   "inspections": 23001,
+   "share": 0.682926829
+  },
+  {
+   "source": "agency",
+   "month": "2025-04",
+   "texas": true,
+   "inspections": 25293,
+   "share": 0.689439766
+  },
+  {
+   "source": "agency",
+   "month": "2025-05",
+   "texas": true,
+   "inspections": 26117,
+   "share": 0.685760233
+  },
+  {
+   "source": "agency",
+   "month": "2025-06",
+   "texas": true,
+   "inspections": 24195,
+   "share": 0.688241372
+  },
+  {
+   "source": "agency",
+   "month": "2025-07",
+   "texas": true,
+   "inspections": 26454,
+   "share": 0.689082936
+  },
+  {
+   "source": "agency",
+   "month": "2025-08",
+   "texas": true,
+   "inspections": 25270,
+   "share": 0.714206569
+  },
+  {
+   "source": "agency",
+   "month": "2025-09",
+   "texas": true,
+   "inspections": 25235,
+   "share": 0.710798494
+  },
+  {
+   "source": "agency",
+   "month": "2025-10",
+   "texas": true,
+   "inspections": 28293,
+   "share": 0.71088255
+  },
+  {
+   "source": "agency",
+   "month": "2025-11",
+   "texas": true,
+   "inspections": 24265,
+   "share": 0.71155986
+  },
+  {
+   "source": "agency",
+   "month": "2025-12",
+   "texas": true,
+   "inspections": 27646,
+   "share": 0.695688346
+  },
+  {
+   "source": "agency",
+   "month": "2026-01",
+   "texas": true,
+   "inspections": 28321,
+   "share": 0.700328378
+  },
+  {
+   "source": "agency",
+   "month": "2026-02",
+   "texas": true,
+   "inspections": 31107,
+   "share": 0.707879255
+  },
+  {
+   "source": "agency",
+   "month": "2026-03",
+   "texas": true,
+   "inspections": 30956,
+   "share": 0.709523194
+  },
+  {
+   "source": "agency",
+   "month": "2026-04",
+   "texas": true,
+   "inspections": 32703,
+   "share": 0.705898541
+  },
+  {
+   "source": "agency",
+   "month": "2026-05",
+   "texas": true,
+   "inspections": 32345,
+   "share": 0.698562374
+  },
+  {
+   "source": "agency",
+   "month": "2026-06",
+   "texas": true,
+   "inspections": 34493,
+   "share": 0.686226191
+  },
+  {
+   "source": "agency",
+   "month": "2026-07",
+   "texas": true,
+   "inspections": 37415,
+   "share": 0.689188828
+  },
+  {
+   "source": "agency",
+   "month": "2026-08",
+   "texas": true,
+   "inspections": 34883,
+   "share": 0.237880916
+  },
+  {
+   "source": "agency",
+   "month": "2026-09",
+   "texas": true,
+   "inspections": 37701,
+   "share": 0.0457547545
+  },
+  {
+   "source": "agency",
+   "month": "2026-10",
+   "texas": true,
+   "inspections": 35707,
+   "share": 0.0428207354
+  },
+  {
+   "source": "agency",
+   "month": "2026-11",
+   "texas": true,
+   "inspections": 25602,
+   "share": 0.0365987032
+  },
+  {
+   "source": "public",
+   "month": "2024-12",
+   "texas": false,
+   "inspections": 100217,
+   "share": 0.52275562
+  },
+  {
+   "source": "public",
+   "month": "2025-01",
+   "texas": false,
+   "inspections": 103297,
+   "share": 0.544410777
+  },
+  {
+   "source": "public",
+   "month": "2025-02",
+   "texas": false,
+   "inspections": 101507,
+   "share": 0.557902411
+  },
+  {
+   "source": "public",
+   "month": "2025-03",
+   "texas": false,
+   "inspections": 120166,
+   "share": 0.543756137
+  },
+  {
+   "source": "public",
+   "month": "2025-04",
+   "texas": false,
+   "inspections": 126987,
+   "share": 0.556726279
+  },
+  {
+   "source": "public",
+   "month": "2025-05",
+   "texas": false,
+   "inspections": 128442,
+   "share": 0.553479391
+  },
+  {
+   "source": "public",
+   "month": "2025-06",
+   "texas": false,
+   "inspections": 119988,
+   "share": 0.542979298
+  },
+  {
+   "source": "public",
+   "month": "2025-07",
+   "texas": false,
+   "inspections": 127465,
+   "share": 0.5660142
+  },
+  {
+   "source": "public",
+   "month": "2025-08",
+   "texas": false,
+   "inspections": 129891,
+   "share": 0.565566513
+  },
+  {
+   "source": "public",
+   "month": "2025-09",
+   "texas": false,
+   "inspections": 127905,
+   "share": 0.556248778
+  },
+  {
+   "source": "public",
+   "month": "2025-10",
+   "texas": false,
+   "inspections": 130637,
+   "share": 0.549032816
+  },
+  {
+   "source": "public",
+   "month": "2025-11",
+   "texas": false,
+   "inspections": 106962,
+   "share": 0.538995157
+  },
+  {
+   "source": "public",
+   "month": "2025-12",
+   "texas": false,
+   "inspections": 108888,
+   "share": 0.533805378
+  },
+  {
+   "source": "public",
+   "month": "2026-01",
+   "texas": false,
+   "inspections": 108705,
+   "share": 0.550848627
+  },
+  {
+   "source": "public",
+   "month": "2026-02",
+   "texas": false,
+   "inspections": 109364,
+   "share": 0.566841008
+  },
+  {
+   "source": "public",
+   "month": "2026-03",
+   "texas": false,
+   "inspections": 124055,
+   "share": 0.570658176
+  },
+  {
+   "source": "public",
+   "month": "2026-04",
+   "texas": false,
+   "inspections": 125891,
+   "share": 0.567546528
+  },
+  {
+   "source": "public",
+   "month": "2026-05",
+   "texas": false,
+   "inspections": 125633,
+   "share": 0.564230736
+  },
+  {
+   "source": "public",
+   "month": "2026-06",
+   "texas": false,
+   "inspections": 126747,
+   "share": 0.564179034
+  },
+  {
+   "source": "public",
+   "month": "2026-07",
+   "texas": false,
+   "inspections": 120960,
+   "share": 0.584548611
+  },
+  {
+   "source": "public",
+   "month": "2026-08",
+   "texas": false,
+   "inspections": 129431,
+   "share": 0.580085142
+  },
+  {
+   "source": "public",
+   "month": "2026-09",
+   "texas": false,
+   "inspections": 126680,
+   "share": 0.577099779
+  },
+  {
+   "source": "public",
+   "month": "2026-10",
+   "texas": false,
+   "inspections": 125368,
+   "share": 0.563126157
+  },
+  {
+   "source": "public",
+   "month": "2026-11",
+   "texas": false,
+   "inspections": 98000,
+   "share": 0.570510204
+  },
+  {
+   "source": "public",
+   "month": "2024-12",
+   "texas": true,
+   "inspections": 19231,
+   "share": 0.682023816
+  },
+  {
+   "source": "public",
+   "month": "2025-01",
+   "texas": true,
+   "inspections": 19723,
+   "share": 0.681944937
+  },
+  {
+   "source": "public",
+   "month": "2025-02",
+   "texas": true,
+   "inspections": 20283,
+   "share": 0.69708623
+  },
+  {
+   "source": "public",
+   "month": "2025-03",
+   "texas": true,
+   "inspections": 22346,
+   "share": 0.693233688
+  },
+  {
+   "source": "public",
+   "month": "2025-04",
+   "texas": true,
+   "inspections": 24586,
+   "share": 0.699137721
+  },
+  {
+   "source": "public",
+   "month": "2025-05",
+   "texas": true,
+   "inspections": 25421,
+   "share": 0.693678455
+  },
+  {
+   "source": "public",
+   "month": "2025-06",
+   "texas": true,
+   "inspections": 23605,
+   "share": 0.696038975
+  },
+  {
+   "source": "public",
+   "month": "2025-07",
+   "texas": true,
+   "inspections": 25850,
+   "share": 0.696827853
+  },
+  {
+   "source": "public",
+   "month": "2025-08",
+   "texas": true,
+   "inspections": 24652,
+   "share": 0.722456596
+  },
+  {
+   "source": "public",
+   "month": "2025-09",
+   "texas": true,
+   "inspections": 24805,
+   "share": 0.717073171
+  },
+  {
+   "source": "public",
+   "month": "2025-10",
+   "texas": true,
+   "inspections": 27730,
+   "share": 0.716985215
+  },
+  {
+   "source": "public",
+   "month": "2025-11",
+   "texas": true,
+   "inspections": 23798,
+   "share": 0.719304143
+  },
+  {
+   "source": "public",
+   "month": "2025-12",
+   "texas": true,
+   "inspections": 27020,
+   "share": 0.703367876
+  },
+  {
+   "source": "public",
+   "month": "2026-01",
+   "texas": true,
+   "inspections": 27384,
+   "share": 0.711619924
+  },
+  {
+   "source": "public",
+   "month": "2026-02",
+   "texas": true,
+   "inspections": 30317,
+   "share": 0.71659465
+  },
+  {
+   "source": "public",
+   "month": "2026-03",
+   "texas": true,
+   "inspections": 30147,
+   "share": 0.717351644
+  },
+  {
+   "source": "public",
+   "month": "2026-04",
+   "texas": true,
+   "inspections": 31897,
+   "share": 0.714581309
+  },
+  {
+   "source": "public",
+   "month": "2026-05",
+   "texas": true,
+   "inspections": 31512,
+   "share": 0.706556233
+  },
+  {
+   "source": "public",
+   "month": "2026-06",
+   "texas": true,
+   "inspections": 33671,
+   "share": 0.698197262
+  },
+  {
+   "source": "public",
+   "month": "2026-07",
+   "texas": true,
+   "inspections": 36622,
+   "share": 0.711648736
+  },
+  {
+   "source": "public",
+   "month": "2026-08",
+   "texas": true,
+   "inspections": 34136,
+   "share": 0.700785095
+  },
+  {
+   "source": "public",
+   "month": "2026-09",
+   "texas": true,
+   "inspections": 36874,
+   "share": 0.717171991
+  },
+  {
+   "source": "public",
+   "month": "2026-10",
+   "texas": true,
+   "inspections": 35169,
+   "share": 0.725695925
+  },
+  {
+   "source": "public",
+   "month": "2026-11",
+   "texas": true,
+   "inspections": 29889,
+   "share": 0.713004784
+  }
+ ]
+}

@@ -50,7 +50,7 @@ def test_the_check_run_on_the_real_records_works_on_made_up_ones(world):
     folder, _ = world
     records, fleets, early = (look_ahead.stage(s, folder, builders=BUILDERS) for s in look_ahead.STAGES)
     zero = [records["forecasts_moved"], records["scores_moved"], fleets["filed_forecasts_moved"]]
-    assert all(v == 0 for part in zero for k, v in part.items() if k != "companies")
+    assert all(v == 0 for part in zero for k, v in part.items() if k not in ("companies", "in_both"))
     assert early["moved_when_the_past_is_scrambled"]["trees"] > 100
     assert not (folder / "scrambled").exists()
 

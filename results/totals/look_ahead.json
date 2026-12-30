@@ -1,0 +1,51 @@
+{
+ "forecast_date": "2025-12-01",
+ "scrambled": {
+  "inspections": 3151769,
+  "crashes": 133043,
+  "crashes_held_back": 25120
+ },
+ "forecasts_moved": {
+  "companies": 266351,
+  "only_in_one": 0,
+  "in_both": 266351,
+  "simple": 0,
+  "glm": 0,
+  "trees": 0
+ },
+ "scores_moved": {
+  "companies": 570985,
+  "only_in_one": 0,
+  "in_both": 570985,
+  "flagged": 0,
+  "over": 0,
+  "new_over": 0
+ },
+ "scrambled_with_fleets": {
+  "inspections": 3151769,
+  "crashes": 133043,
+  "crashes_held_back": 25120,
+  "companies": 534413
+ },
+ "filed_forecasts_moved": {
+  "companies": 121325,
+  "only_in_one": 0,
+  "in_both": 121325,
+  "simple": 0,
+  "glm": 0,
+  "trees": 0
+ },
+ "scrambled_too_early": {
+  "inspections": 4583777,
+  "crashes": 199576,
+  "crashes_held_back": 25120
+ },
+ "moved_when_the_past_is_scrambled": {
+  "companies": 266351,
+  "only_in_one": 449952,
+  "in_both": 206657,
+  "simple": 206657,
+  "glm": 206657,
+  "trees": 206657
+ }
+}

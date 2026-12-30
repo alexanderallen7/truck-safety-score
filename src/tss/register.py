@@ -157,10 +157,11 @@ def look_ahead(r):
     r.add("check.ahead.inspections", s["inspections"], whole(s["inspections"]), "Look-ahead test: inspections scrambled")
     r.add("check.ahead.crashes", s["crashes"] + s["crashes_held_back"], whole(s["crashes"] + s["crashes_held_back"]), "Look-ahead test: crash records scrambled")
     r.add("check.ahead.fleets", a["scrambled_with_fleets"]["companies"], whole(a["scrambled_with_fleets"]["companies"]), "Look-ahead test: later fleet sizes scrambled, for the companies in check 1")
-    moved = sum(v for part in ("forecasts_moved", "scores_moved", "filed_forecasts_moved") for k, v in a[part].items() if k not in ("companies",))
+    moved = sum(v for part in ("forecasts_moved", "scores_moved", "filed_forecasts_moved") for k, v in a[part].items() if k not in ("companies", "in_both"))
     r.add("check.ahead.moved", moved, whole(moved), "Look-ahead test: forecasts or scores that moved")
     b = a["moved_when_the_past_is_scrambled"]
     r.add("check.ahead.past", b["trees"], whole(b["trees"]), "Forecasts that moved when the six months before the date were scrambled too")
+    r.add("check.ahead.past_of", b["in_both"], whole(b["in_both"]), "Companies forecast both times in that version")
 
 
 def parts(r):

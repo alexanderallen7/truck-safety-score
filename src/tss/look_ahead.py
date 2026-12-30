@@ -21,6 +21,8 @@ STAGES = ("records", "fleets", "early")
 def moved(a, b, columns):
     both = a.merge(b, on="company", how="outer", suffixes=("", "_after"), indicator=True)
     out = {"companies": len(a), "only_in_one": int((both._merge != "both").sum())}
+    both = both[both._merge == "both"]          # a company on one side only is already counted
+    out["in_both"] = len(both)
     for c in columns:
         out[c] = int((both[c] != both[f"{c}_after"]).sum())
     return out
