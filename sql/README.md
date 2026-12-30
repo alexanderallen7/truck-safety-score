@@ -6,6 +6,9 @@ There is one file per category. Each rule has the page it comes from:
 - Score in use: [SMS Methodology](https://csa.fmcsa.dot.gov/Documents/SMSMethodology.pdf). "p. 3-12" is the page printed at the top of the sheet.
 - Approved version: [Foundational Document](https://csa.fmcsa.dot.gov/Documents/New_Methodology_for_Prioritization_Foundational_Document_112222_508.pdf) ("FD p. 12") and the [Approved Changes Guide](https://csa.fmcsa.dot.gov/Documents/FMCSA-SMS-Approved-Updates-Guide.pdf) ("Guide p. 4").
 
+One page reference is off. `new_score/setup.sql` gives Guide p. 4 for a group's weight having no cap, and that part is on
+the twelfth page of the Foundational Document's PDF. I left the comment alone because the file is part of the freeze.
+
 Every file reads the same five tables, whether they come from the government's scoring input, from the raw
 inspection files on a past date, or from the made-up companies in the tests:
 

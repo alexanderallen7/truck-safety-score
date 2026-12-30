@@ -9,7 +9,12 @@
    "rows": 28814,
    "rows_on_server": 28814,
    "bytes_received": 1915911,
-   "parquet_bytes": 162893
+   "parquet_bytes": 162893,
+   "sha256_received": "2014d3211cb86174bf923228a60c6d4523ec964fa6c47a930bfd19b6545ce3d6",
+   "sha256_parquet": "d7a61fe22d6ebfcc8a389bbc9214858b4516be944bfcfa0e8a3224474799e0ed",
+   "date_column": "change_date",
+   "first_day": "2024-01-25",
+   "last_day": "2026-12-27"
   },
   {
    "file": "closing_orders",
@@ -17,7 +22,12 @@
    "fetched_utc": "2026-12-30T00:29:44+00:00",
    "rows": 408800,
    "bytes_received": 36257900,
-   "parquet_bytes": 2353206
+   "parquet_bytes": 2353206,
+   "sha256_received": "ef94559dc62baa792daf092d2e26a7bfc3afb3c2cdd96f1cf626c9ca5d052fc2",
+   "sha256_parquet": "b3d265be44ae9f742dcccea8ca18cd58b52561bb0ee87ecdbb2ff65afc1a9fa7",
+   "date_column": "oos_date",
+   "first_day": "1995-01-30",
+   "last_day": "2026-12-28"
   },
   {
    "file": "companies",
@@ -26,7 +36,12 @@
    "rows": 4548058,
    "rows_on_server": 4548058,
    "bytes_received": 1149178884,
-   "parquet_bytes": 85426638
+   "parquet_bytes": 85426638,
+   "sha256_received": "f3ca5e0af165c4293520f599b1e945dbd270ad119caf4df4488b9665ea423b96",
+   "sha256_parquet": "0f5b8216960080bce21719f56f7d1c2c262912538dde4d419b46744261b93dd0",
+   "date_column": "mcs150_date",
+   "first_day": "1996-08-12",
+   "last_day": "2026-12-27"
   },
   {
    "file": "crashes",
@@ -36,6 +51,9 @@
    "rows_on_server": 5049607,
    "bytes_received": 549652857,
    "parquet_bytes": 89092456,
+   "sha256_received": "f7bd62c51c578fcd73338525ec418bd75c7762f6d1a50a49173c19fa58c5784b",
+   "sha256_parquet": "e43c9bfa624f3291610ad308c42c1e374a73d980a05d58c63721f71115d88cbc",
+   "date_column": "report_date",
    "first_day": "2018-01-01",
    "last_day": "2026-12-23"
   },
@@ -47,6 +65,9 @@
    "rows_on_server": 8308113,
    "bytes_received": 2708281961,
    "parquet_bytes": 230748614,
+   "sha256_received": "ecc0713cb4e737bb2651ff8657acee006cc91d48ad4648915ee837318372fa8a",
+   "sha256_parquet": "b587b01d332044679721b974b30f9ad364ecb5348ef371fd47bec4d3aafc36fe",
+   "date_column": "insp_date",
    "first_day": "2023-12-29",
    "last_day": "2026-12-27"
   },
@@ -56,7 +77,9 @@
    "fetched_utc": "2026-12-30T00:25:12+00:00",
    "rows": 675421,
    "bytes_received": 62195075,
-   "parquet_bytes": 5865185
+   "parquet_bytes": 5865185,
+   "sha256_received": "4ccdc1c4ab3ed6c272c9b5f95eed82836e27c6876928040c5a63cce9460c1eca",
+   "sha256_parquet": "3f495524fc9e78f3b1bb39aaec5d35139c3055df9cdab12126f87146e8dd8784"
   },
   {
    "file": "sms_answers_intrastate",
@@ -64,7 +87,9 @@
    "fetched_utc": "2026-12-30T00:02:06+00:00",
    "rows": 1462511,
    "bytes_received": 131971979,
-   "parquet_bytes": 6322991
+   "parquet_bytes": 6322991,
+   "sha256_received": "6c87599d4bfce195242bd7f4b1830a35256740ca14faca79f8c407c0c28b8750",
+   "sha256_parquet": "4e74680fc3431d1cd43df778e95202ec13cff3a437ec01e0f3db2597af6c1a8f"
   },
   {
    "file": "sms_buses_interstate",
@@ -72,7 +97,9 @@
    "fetched_utc": "2026-12-30T00:25:26+00:00",
    "rows": 6505,
    "bytes_received": 1534693,
-   "parquet_bytes": 82340
+   "parquet_bytes": 82340,
+   "sha256_received": "383362a1864d26c463fa321bd5c2a205cf8393b9afba62effe1fa6036e4c3d6c",
+   "sha256_parquet": "11eb4a72adab91b72c6fc2252a368ce55e3de29fd9482161014096e7e5b37f7a"
   },
   {
    "file": "sms_buses_intrastate",
@@ -80,7 +107,9 @@
    "fetched_utc": "2026-12-30T00:25:38+00:00",
    "rows": 19925,
    "bytes_received": 4778092,
-   "parquet_bytes": 143092
+   "parquet_bytes": 143092,
+   "sha256_received": "33a259100af3061403bfe12c46a25b484367c17427d48a4b8e3d219cf2cc072d",
+   "sha256_parquet": "61ed9c8b8a6e2a0bcaf2867d9b3cfa74e1a743d3b111b87d6e63d4a86ae1c33e"
   },
   {
    "file": "sms_companies",
@@ -88,7 +117,12 @@
    "fetched_utc": "2026-12-30T00:29:32+00:00",
    "rows": 2137932,
    "bytes_received": 415964476,
-   "parquet_bytes": 23036105
+   "parquet_bytes": 23036105,
+   "sha256_received": "15e7b2551523278f74749d529781596f87567468fad3bd086d60576a0ec91775",
+   "sha256_parquet": "4e2aa774fb9d7de45577378bc26654749818082d7cd567aedfa0a7388dbe594c",
+   "date_column": "mcs150_date",
+   "first_day": "1999-02-07",
+   "last_day": "2026-11-27"
   },
   {
    "file": "sms_crashes",
@@ -98,6 +132,9 @@
    "rows_on_server": 255950,
    "bytes_received": 27265266,
    "parquet_bytes": 4581015,
+   "sha256_received": "bb8c22e21a7e4c3c8a29d23d3c7e8dc98851dcf116982cfe171668984f39b4fd",
+   "sha256_parquet": "912bb7de4adb2f2f31c5f937cc057d6658df768b18b459eb7aa6dc4b1e565c0a",
+   "date_column": "report_date",
    "first_day": "2024-11-27",
    "last_day": "2026-11-25"
   },
@@ -109,6 +146,9 @@
    "rows_on_server": 5839206,
    "bytes_received": 1210240757,
    "parquet_bytes": 165654199,
+   "sha256_received": "bd356c7c1518dd2625bcd2698f939cc67ae2d75a38808cf62ca3fc294110b0cd",
+   "sha256_parquet": "78506013315077c899e1859612b352609e6e7aa41d2b586ff9b950e4d1bcc483",
+   "date_column": "insp_date",
    "first_day": "2024-11-27",
    "last_day": "2026-11-26"
   },
@@ -120,6 +160,9 @@
    "rows_on_server": 6642314,
    "bytes_received": 1263641649,
    "parquet_bytes": 61477277,
+   "sha256_received": "ca47ee4b7addb990711b9032a1905dff2ee4f20081a3179318b118624493edad",
+   "sha256_parquet": "b25ac9d54568e8d81dcfb607893bcc1119500f0d5786357a9a3dfa914a505747",
+   "date_column": "insp_date",
    "first_day": "2024-11-27",
    "last_day": "2026-11-26"
   },
@@ -129,7 +172,12 @@
    "fetched_utc": "2026-12-30T00:12:50+00:00",
    "rows": 13857067,
    "bytes_received": 1182712881,
-   "parquet_bytes": 198151210
+   "parquet_bytes": 198151210,
+   "sha256_received": "c3c5ed9fd0097fc9f67ddfba26a3f7acd43b164a454b9495b60573fe849a705a",
+   "sha256_parquet": "b89148db4e24fec95a8764c068f62dfaf54727f7bf5d3b5d613b5d73c9962948",
+   "date_column": "change_date",
+   "first_day": "2023-12-29",
+   "last_day": "2026-12-27"
   },
   {
    "file": "violations",
@@ -138,7 +186,12 @@
    "rows": 13675344,
    "rows_on_server": 13672508,
    "bytes_received": 1366169779,
-   "parquet_bytes": 141028954
+   "parquet_bytes": 141028954,
+   "sha256_received": "1e3eaed2b6eba89e493969b0f43b13f6c1920637be381cd600176028e41d9500",
+   "sha256_parquet": "21c877c3f64bd0160694709c37cb2f5b419efd1de20240e4c65a4b87360c940b",
+   "date_column": "change_date",
+   "first_day": "2023-12-28",
+   "last_day": "2026-12-26"
   }
  ]
 }

@@ -18,7 +18,8 @@ METHOD_FILES = ["src/tss/chosen.json", "src/tss/models.py", "src/tss/forecast.py
 
 
 def fingerprint():
-    """One SHA-256 over everything that decides a forecast or a score."""
+    """One SHA-256 over the model settings, the inputs they read, the picking rule and both scores. The code that cuts the
+    saved files down (raw.py, stage.py), runs a date (checks.py) and adds up the shares (fair_test.py) isn't in it."""
     paths = [ROOT / p for p in METHOD_FILES] + sorted((ROOT / "sql").glob("*score/*.sql"))
     h = hashlib.sha256()
     for p in paths:

@@ -1,4 +1,5 @@
 """Nothing in the repository, its history or the site can point to a company, a truck or a person."""
+import json
 import re
 import subprocess
 
@@ -54,6 +55,37 @@ def test_nothing_ever_committed_looks_like_an_identifier():
 
 def test_no_file_looks_like_it_holds_an_identifier():
     assert {p: hits for p in files_now() if not p.endswith(NOT_TEXT) and (hits := found((ROOT / p).read_text("utf-8", "replace")))} == {}
+
+
+# A company number on its own is six or seven digits with no comma. These are the ones that aren't: a year and month, a
+# date, a round number from the rules, and two made-up ones in the tests. Saved totals are counts, so they're checked by name.
+BARE = re.compile(r"(?<![\w.,#-])\d{6,8}(?![\w.,-]*\d)(?!\w)")
+COUNTS = ("results/", "docs/data_manifest.json", "RESULTS.md")
+
+
+def bare_numbers(text):
+    return {x for x in BARE.findall(text) if not re.fullmatch(r"20[0-3]\d(0[1-9]|1[0-2])([0-3]\d)?", x) and int(x) % 10_000 and x not in ("123456", "1234567")}
+
+
+def test_no_bare_number_could_be_a_company():
+    assert {name: hits for name, text in everything_ever_committed() if not name.startswith(COUNTS) and (hits := bare_numbers(text))} == {}
+    assert {p: hits for p in files_now() if not p.endswith(NOT_TEXT) and not p.startswith(COUNTS) and (hits := bare_numbers((ROOT / p).read_text("utf-8", "replace")))} == {}
+    assert bare_numbers("company = " + "76543" + "21") and not bare_numbers("on 20261229, over 160000 miles")
+
+
+def test_saved_totals_have_no_field_for_a_company():
+    def names(value):
+        if isinstance(value, dict):
+            yield from value
+            for v in value.values():
+                yield from names(v)
+        elif isinstance(value, list):
+            for v in value:
+                yield from names(v)
+
+    bad = re.compile(r"(^|_)(dot|dot_number|company|company_id|vin|plate|docket|phone|email|address|street|zip|legal_name|dba)$", re.I)
+    for path in (ROOT / "results").rglob("*.json"):
+        assert [k for k in names(json.loads(path.read_text("utf-8"))) if bad.search(k)] == [], path.name
 
 
 def test_the_only_tables_are_the_published_rules():

@@ -1,8 +1,9 @@
 {% extends "base.html" %}
 {% block title %}Can public records point truck inspectors to the right companies?{% endblock %}
-{% block description %}With the same number of trucks checked, companies my model picked had {{ n("main.trees.round") }} of later crashes. Companies the government's score picked had {{ n("main.current.round") }}. Built from public inspection and crash records.{% endblock %}
+{% block description %}With the same number of trucks checked, companies my model picked had {{ n("main.trees.round") }} of later crashes. Companies the government's score picked had {{ n("main.current.round") }}. More than half of that gap is mileage.{% endblock %}
 {% block main %}
 <h1>With the same number of trucks checked, companies my model picked had {{ n("main.trees.round") }} of later crashes. Companies the government's score picked had {{ n("main.current.round") }}.</h1>
+<p class="under">More than half of that gap is mileage. My model's picks drive {{ n("miles.trees.more") }} more miles per truck, and per mile they had fewer crashes than the government's. Among fleets that drive about the same, my model still leads, {{ n("check.same_mileage.trees.round") }} to {{ n("check.same_mileage.current.round") }}.</p>
 <p>Inspectors can only visit a small share of trucking companies, so the government scores them to decide who gets looked at. I rebuilt that score from public records, built a model from the same records, and tested both on the crashes that came after. Most companies on any of these lists had no crash at all, including {{ n("main.trees.none_round") }} of the ones the best model picked.</p>
 <figure style="margin:0">
 <figcaption><h2 style="margin-top:1.5rem">Share of later crashes at the companies each method picked</h2></figcaption>
@@ -16,15 +17,15 @@
 </figure>
 <section class="form" aria-label="In short">
 <h2>In short</h2>
-<p>Per truck, my best model leads the government's score by {{ n("main.trees.lead") }} points ({{ n("main.trees.lead_range") }}).</p>
-<p>More than half of that is mileage. My model's picks drive {{ n("miles.trees.more") }} more miles per truck. Among fleets that drive about the same, the lead is {{ n("check.same_mileage.trees.lead") }} points ({{ n("check.same_mileage.trees.lead_range") }}), and per mile driven its picks had fewer crashes than the government's.</p>
+<p>With the same trucks, my best model leads the government's score by {{ n("main.trees.lead") }} points ({{ n("main.trees.lead_range") }}). With the same trucks among fleets that drive about the same, it leads by {{ n("check.same_mileage.trees.lead") }} ({{ n("check.same_mileage.trees.lead_range") }}).</p>
+<p>Counted by miles, it doesn't lead. Its picks had {{ n("miles.trees.rate") }} crash records per million miles, and the government's had {{ n("miles.current.rate") }}. So it suits an inspector choosing which companies to visit, and it doesn't show who drives most safely.</p>
 <p>A rule simple enough for a spreadsheet, past crashes per truck pulled toward the average, gets most of that: {{ n("main.simple.share") }}.</p>
 <p>The government has approved an update to its score. In this test it shows no clear gain over the current one.</p>
 </section>
 <h2>What this doesn't show</h2>
 <ul>
 <li>A crash record doesn't say who was at fault, and a visit doesn't prevent every crash. This counts crashes at the companies picked, and nothing more.</li>
-<li>Fleet sizes are the ones on file today. Using only companies that had filed theirs before the test began, the lead is {{ n("check.filed.trees.lead") }} points.</li>
+<li>Fleet sizes and mileage are the ones companies have on file today. Using only companies that had filed theirs before the test began, the lead is {{ n("check.filed.trees.lead") }} points.</li>
 <li>I'd seen a rough version of this result on the same months before writing the plan. October 2026 was held back until every method was frozen, and then scored once. The lead that month was {{ n("october.trees.lead") }} points ({{ n("october.trees.lead_range") }}).</li>
 </ul>
 <details><summary>The same results as a table</summary><div class="scroll" tabindex="0" role="region" aria-label="Results table"><table>

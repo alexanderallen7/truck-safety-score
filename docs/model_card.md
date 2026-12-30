@@ -20,7 +20,7 @@
 
 The trees expected 72,692 crash records in the main test and 78,724 happened, so the level was off by 7.7%.
 
-**Checks.** 16 repeats of the main comparison, a look-ahead test that moved 0 forecasts, and a match of the rebuilt score with the published one. All of them are on the method page.
+**Checks.** 22 repeats of the main comparison, a look-ahead test that moved 0 forecasts, and a match of the rebuilt score with the published one. All of them are on the method page.
 
 **Limits.**
 - Crash records don't show fault.
@@ -28,6 +28,7 @@ The trees expected 72,692 crash records in the main test and 78,724 happened, so
 - Fleet sizes are self-reported and only today's are public.
 - It leads by the least among companies with one to four trucks, 5.9 points.
 - 67% of the companies it picks had no crash record in the ten months that followed.
+- The public files don't say when a crash was ruled not preventable, so some rulings may be from after the forecast date. Without any of them the lead is 15.9 points.
 - It learned from one year, so it hasn't been tested through a recession or a rule change.
 
 **Don't use it for** deciding fault, hiring or firing a carrier, setting a premium, or publishing a ranking of companies by name. It can say who to look at sooner. It can't say what an inspector will find.

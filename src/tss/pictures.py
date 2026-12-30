@@ -62,4 +62,6 @@ def share(n, path):
         d.rounded_rectangle((500, y, 500 + w, y + 66), 8, fill=COLORS[m])
         d.rectangle((500, y, 508, y + 66), fill=COLORS[m])
         d.text((500 + w + 18, y + 6), n(f"main.{m}.share"), font=font(48, 800), fill=INK)
+    d.text((60, 572), f"More than half of the gap is mileage. Among fleets that drive about the same, it's {n('check.same_mileage.current.round')} to {n('check.same_mileage.trees.round')}.",
+           font=font(25, 500), fill=SOFT)
     im.save(path, optimize=True)

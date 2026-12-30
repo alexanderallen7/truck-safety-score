@@ -40,7 +40,7 @@ The rebuilt score against the published one.
 | `key.input.hours_of_service.rate` | 100% | The same as a share |
 | `key.input.unsafe_driving.companies` | 200,063 | From the government's input, unsafe driving: companies compared |
 | `key.input.unsafe_driving.same` | 141,712 | Of those, within 0.01 |
-| `key.input.unsafe_driving.rate` | 70.83% | The same as a share |
+| `key.input.unsafe_driving.rate` | 70.8% | The same as a share |
 | `key.input.vehicle_maintenance.companies` | 392,962 | From the government's input, vehicle maintenance: companies compared |
 | `key.input.vehicle_maintenance.same` | 392,962 | Of those, within 0.01 |
 | `key.input.vehicle_maintenance.rate` | 100% | The same as a share |
@@ -1428,6 +1428,104 @@ The ways the result could be wrong.
 | `check.no_activity.trees.rate` | 3.16 | Models that can't see how often a company is inspected, boosted trees: later crash records per 100 trucks on the list |
 | `check.no_activity.trees.lead` | 15.7 | Models that can't see how often a company is inspected, boosted trees: lead over the government's score, in points |
 | `check.no_activity.trees.lead_range` | 14.1 to 17.0 | Models that can't see how often a company is inspected, boosted trees: 95% range of the lead |
+| `check.no_rulings.companies` | 266,348 | Nobody knows which crashes were ruled not preventable: companies |
+| `check.no_rulings.trucks` | 4,719,961 | Nobody knows which crashes were ruled not preventable: trucks |
+| `check.no_rulings.crashes` | 78,724 | Nobody knows which crashes were ruled not preventable: later crash records |
+| `check.no_rulings.chance` | 26.6% | Nobody knows which crashes were ruled not preventable: share a random list with the same trucks would have |
+| `check.no_rulings.chance_round` | 27% | Nobody knows which crashes were ruled not preventable: the same, rounded |
+| `check.no_rulings.picked_part` | 29% | Nobody knows which crashes were ruled not preventable: part of all trucks or miles on each list |
+| `check.no_rulings.current.share` | 40.4% | Nobody knows which crashes were ruled not preventable, the government's score: share of later crashes |
+| `check.no_rulings.current.round` | 40% | Nobody knows which crashes were ruled not preventable, the government's score: the same, rounded |
+| `check.no_rulings.current.range` | 38.4 to 42.4% | Nobody knows which crashes were ruled not preventable, the government's score: 95% range |
+| `check.no_rulings.current.companies` | 42,673 | Nobody knows which crashes were ruled not preventable, the government's score: companies on the list |
+| `check.no_rulings.current.any` | 26.4% | Nobody knows which crashes were ruled not preventable, the government's score: companies on the list with a later crash |
+| `check.no_rulings.current.none_round` | 74% | Nobody knows which crashes were ruled not preventable, the government's score: companies on the list with none, rounded |
+| `check.no_rulings.current.rate` | 2.33 | Nobody knows which crashes were ruled not preventable, the government's score: later crash records per 100 trucks on the list |
+| `check.no_rulings.approved.share` | 40.6% | Nobody knows which crashes were ruled not preventable, the approved new version: share of later crashes |
+| `check.no_rulings.approved.round` | 41% | Nobody knows which crashes were ruled not preventable, the approved new version: the same, rounded |
+| `check.no_rulings.approved.range` | 38.3 to 42.7% | Nobody knows which crashes were ruled not preventable, the approved new version: 95% range |
+| `check.no_rulings.approved.companies` | 42,703 | Nobody knows which crashes were ruled not preventable, the approved new version: companies on the list |
+| `check.no_rulings.approved.any` | 26.3% | Nobody knows which crashes were ruled not preventable, the approved new version: companies on the list with a later crash |
+| `check.no_rulings.approved.none_round` | 74% | Nobody knows which crashes were ruled not preventable, the approved new version: companies on the list with none, rounded |
+| `check.no_rulings.approved.rate` | 2.34 | Nobody knows which crashes were ruled not preventable, the approved new version: later crash records per 100 trucks on the list |
+| `check.no_rulings.approved.lead` | 0.2 | Nobody knows which crashes were ruled not preventable, the approved new version: lead over the government's score, in points |
+| `check.no_rulings.approved.lead_range` | -1.5 to 1.7 | Nobody knows which crashes were ruled not preventable, the approved new version: 95% range of the lead |
+| `check.no_rulings.simple.share` | 52.3% | Nobody knows which crashes were ruled not preventable, the simple rule: share of later crashes |
+| `check.no_rulings.simple.round` | 52% | Nobody knows which crashes were ruled not preventable, the simple rule: the same, rounded |
+| `check.no_rulings.simple.range` | 50.0 to 53.9% | Nobody knows which crashes were ruled not preventable, the simple rule: 95% range |
+| `check.no_rulings.simple.companies` | 42,727 | Nobody knows which crashes were ruled not preventable, the simple rule: companies on the list |
+| `check.no_rulings.simple.any` | 29.0% | Nobody knows which crashes were ruled not preventable, the simple rule: companies on the list with a later crash |
+| `check.no_rulings.simple.none_round` | 71% | Nobody knows which crashes were ruled not preventable, the simple rule: companies on the list with none, rounded |
+| `check.no_rulings.simple.rate` | 3.02 | Nobody knows which crashes were ruled not preventable, the simple rule: later crash records per 100 trucks on the list |
+| `check.no_rulings.simple.lead` | 11.9 | Nobody knows which crashes were ruled not preventable, the simple rule: lead over the government's score, in points |
+| `check.no_rulings.simple.lead_range` | 10.1 to 13.4 | Nobody knows which crashes were ruled not preventable, the simple rule: 95% range of the lead |
+| `check.no_rulings.glm.share` | 54.8% | Nobody knows which crashes were ruled not preventable, the GLM: share of later crashes |
+| `check.no_rulings.glm.round` | 55% | Nobody knows which crashes were ruled not preventable, the GLM: the same, rounded |
+| `check.no_rulings.glm.range` | 52.4 to 56.3% | Nobody knows which crashes were ruled not preventable, the GLM: 95% range |
+| `check.no_rulings.glm.companies` | 42,879 | Nobody knows which crashes were ruled not preventable, the GLM: companies on the list |
+| `check.no_rulings.glm.any` | 31.4% | Nobody knows which crashes were ruled not preventable, the GLM: companies on the list with a later crash |
+| `check.no_rulings.glm.none_round` | 69% | Nobody knows which crashes were ruled not preventable, the GLM: companies on the list with none, rounded |
+| `check.no_rulings.glm.rate` | 3.16 | Nobody knows which crashes were ruled not preventable, the GLM: later crash records per 100 trucks on the list |
+| `check.no_rulings.glm.lead` | 14.4 | Nobody knows which crashes were ruled not preventable, the GLM: lead over the government's score, in points |
+| `check.no_rulings.glm.lead_range` | 12.5 to 15.7 | Nobody knows which crashes were ruled not preventable, the GLM: 95% range of the lead |
+| `check.no_rulings.trees.share` | 56.3% | Nobody knows which crashes were ruled not preventable, boosted trees: share of later crashes |
+| `check.no_rulings.trees.round` | 56% | Nobody knows which crashes were ruled not preventable, boosted trees: the same, rounded |
+| `check.no_rulings.trees.range` | 54.0 to 57.8% | Nobody knows which crashes were ruled not preventable, boosted trees: 95% range |
+| `check.no_rulings.trees.companies` | 42,864 | Nobody knows which crashes were ruled not preventable, boosted trees: companies on the list |
+| `check.no_rulings.trees.any` | 32.6% | Nobody knows which crashes were ruled not preventable, boosted trees: companies on the list with a later crash |
+| `check.no_rulings.trees.none_round` | 67% | Nobody knows which crashes were ruled not preventable, boosted trees: companies on the list with none, rounded |
+| `check.no_rulings.trees.rate` | 3.25 | Nobody knows which crashes were ruled not preventable, boosted trees: later crash records per 100 trucks on the list |
+| `check.no_rulings.trees.lead` | 15.9 | Nobody knows which crashes were ruled not preventable, boosted trees: lead over the government's score, in points |
+| `check.no_rulings.trees.lead_range` | 14.1 to 17.4 | Nobody knows which crashes were ruled not preventable, boosted trees: 95% range of the lead |
+| `check.with_miles.companies` | 224,996 | Only companies with usable mileage, picked as in the main test: companies |
+| `check.with_miles.trucks` | 4,119,767 | Only companies with usable mileage, picked as in the main test: trucks |
+| `check.with_miles.crashes` | 72,383 | Only companies with usable mileage, picked as in the main test: later crash records |
+| `check.with_miles.chance` | 28.1% | Only companies with usable mileage, picked as in the main test: share a random list with the same trucks would have |
+| `check.with_miles.chance_round` | 28% | Only companies with usable mileage, picked as in the main test: the same, rounded |
+| `check.with_miles.picked_part` | 31% | Only companies with usable mileage, picked as in the main test: part of all trucks or miles on each list |
+| `check.with_miles.current.share` | 39.9% | Only companies with usable mileage, picked as in the main test, the government's score: share of later crashes |
+| `check.with_miles.current.round` | 40% | Only companies with usable mileage, picked as in the main test, the government's score: the same, rounded |
+| `check.with_miles.current.range` | 37.7 to 41.9% | Only companies with usable mileage, picked as in the main test, the government's score: 95% range |
+| `check.with_miles.current.companies` | 35,357 | Only companies with usable mileage, picked as in the main test, the government's score: companies on the list |
+| `check.with_miles.current.any` | 27.6% | Only companies with usable mileage, picked as in the main test, the government's score: companies on the list with a later crash |
+| `check.with_miles.current.none_round` | 72% | Only companies with usable mileage, picked as in the main test, the government's score: companies on the list with none, rounded |
+| `check.with_miles.current.rate` | 2.28 | Only companies with usable mileage, picked as in the main test, the government's score: later crash records per 100 trucks on the list |
+| `check.with_miles.approved.share` | 40.5% | Only companies with usable mileage, picked as in the main test, the approved new version: share of later crashes |
+| `check.with_miles.approved.round` | 41% | Only companies with usable mileage, picked as in the main test, the approved new version: the same, rounded |
+| `check.with_miles.approved.range` | 38.2 to 42.4% | Only companies with usable mileage, picked as in the main test, the approved new version: 95% range |
+| `check.with_miles.approved.companies` | 35,389 | Only companies with usable mileage, picked as in the main test, the approved new version: companies on the list |
+| `check.with_miles.approved.any` | 27.5% | Only companies with usable mileage, picked as in the main test, the approved new version: companies on the list with a later crash |
+| `check.with_miles.approved.none_round` | 72% | Only companies with usable mileage, picked as in the main test, the approved new version: companies on the list with none, rounded |
+| `check.with_miles.approved.rate` | 2.32 | Only companies with usable mileage, picked as in the main test, the approved new version: later crash records per 100 trucks on the list |
+| `check.with_miles.approved.lead` | 0.7 | Only companies with usable mileage, picked as in the main test, the approved new version: lead over the government's score, in points |
+| `check.with_miles.approved.lead_range` | -0.7 to 1.8 | Only companies with usable mileage, picked as in the main test, the approved new version: 95% range of the lead |
+| `check.with_miles.simple.share` | 52.1% | Only companies with usable mileage, picked as in the main test, the simple rule: share of later crashes |
+| `check.with_miles.simple.round` | 52% | Only companies with usable mileage, picked as in the main test, the simple rule: the same, rounded |
+| `check.with_miles.simple.range` | 49.9 to 54.0% | Only companies with usable mileage, picked as in the main test, the simple rule: 95% range |
+| `check.with_miles.simple.companies` | 35,413 | Only companies with usable mileage, picked as in the main test, the simple rule: companies on the list |
+| `check.with_miles.simple.any` | 30.5% | Only companies with usable mileage, picked as in the main test, the simple rule: companies on the list with a later crash |
+| `check.with_miles.simple.none_round` | 70% | Only companies with usable mileage, picked as in the main test, the simple rule: companies on the list with none, rounded |
+| `check.with_miles.simple.rate` | 2.99 | Only companies with usable mileage, picked as in the main test, the simple rule: later crash records per 100 trucks on the list |
+| `check.with_miles.simple.lead` | 12.3 | Only companies with usable mileage, picked as in the main test, the simple rule: lead over the government's score, in points |
+| `check.with_miles.simple.lead_range` | 10.5 to 13.8 | Only companies with usable mileage, picked as in the main test, the simple rule: 95% range of the lead |
+| `check.with_miles.glm.share` | 54.4% | Only companies with usable mileage, picked as in the main test, the GLM: share of later crashes |
+| `check.with_miles.glm.round` | 54% | Only companies with usable mileage, picked as in the main test, the GLM: the same, rounded |
+| `check.with_miles.glm.range` | 52.1 to 56.2% | Only companies with usable mileage, picked as in the main test, the GLM: 95% range |
+| `check.with_miles.glm.companies` | 35,540 | Only companies with usable mileage, picked as in the main test, the GLM: companies on the list |
+| `check.with_miles.glm.any` | 32.8% | Only companies with usable mileage, picked as in the main test, the GLM: companies on the list with a later crash |
+| `check.with_miles.glm.none_round` | 67% | Only companies with usable mileage, picked as in the main test, the GLM: companies on the list with none, rounded |
+| `check.with_miles.glm.rate` | 3.12 | Only companies with usable mileage, picked as in the main test, the GLM: later crash records per 100 trucks on the list |
+| `check.with_miles.glm.lead` | 14.6 | Only companies with usable mileage, picked as in the main test, the GLM: lead over the government's score, in points |
+| `check.with_miles.glm.lead_range` | 12.8 to 16.0 | Only companies with usable mileage, picked as in the main test, the GLM: 95% range of the lead |
+| `check.with_miles.trees.share` | 56.0% | Only companies with usable mileage, picked as in the main test, boosted trees: share of later crashes |
+| `check.with_miles.trees.round` | 56% | Only companies with usable mileage, picked as in the main test, boosted trees: the same, rounded |
+| `check.with_miles.trees.range` | 53.7 to 57.7% | Only companies with usable mileage, picked as in the main test, boosted trees: 95% range |
+| `check.with_miles.trees.companies` | 35,535 | Only companies with usable mileage, picked as in the main test, boosted trees: companies on the list |
+| `check.with_miles.trees.any` | 34.1% | Only companies with usable mileage, picked as in the main test, boosted trees: companies on the list with a later crash |
+| `check.with_miles.trees.none_round` | 66% | Only companies with usable mileage, picked as in the main test, boosted trees: companies on the list with none, rounded |
+| `check.with_miles.trees.rate` | 3.21 | Only companies with usable mileage, picked as in the main test, boosted trees: later crash records per 100 trucks on the list |
+| `check.with_miles.trees.lead` | 16.1 | Only companies with usable mileage, picked as in the main test, boosted trees: lead over the government's score, in points |
+| `check.with_miles.trees.lead_range` | 14.3 to 17.6 | Only companies with usable mileage, picked as in the main test, boosted trees: 95% range of the lead |
 | `check.same_mileage.companies` | 224,996 | The same trucks among fleets that drive about the same miles per truck: companies |
 | `check.same_mileage.trucks` | 4,119,767 | The same trucks among fleets that drive about the same miles per truck: trucks |
 | `check.same_mileage.crashes` | 72,383 | The same trucks among fleets that drive about the same miles per truck: later crash records |
@@ -1477,6 +1575,55 @@ The ways the result could be wrong.
 | `check.same_mileage.trees.rate` | 2.71 | The same trucks among fleets that drive about the same miles per truck, boosted trees: later crash records per 100 trucks on the list |
 | `check.same_mileage.trees.lead` | 7.4 | The same trucks among fleets that drive about the same miles per truck, boosted trees: lead over the government's score, in points |
 | `check.same_mileage.trees.lead_range` | 6.6 to 8.0 | The same trucks among fleets that drive about the same miles per truck, boosted trees: 95% range of the lead |
+| `check.same_mileage_filed.companies` | 95,346 | The same, with only fleet sizes and mileage filed before the forecast date: companies |
+| `check.same_mileage_filed.trucks` | 1,273,399 | The same, with only fleet sizes and mileage filed before the forecast date: trucks |
+| `check.same_mileage_filed.crashes` | 21,195 | The same, with only fleet sizes and mileage filed before the forecast date: later crash records |
+| `check.same_mileage_filed.chance` | 31.0% | The same, with only fleet sizes and mileage filed before the forecast date: share a random list with the same trucks would have |
+| `check.same_mileage_filed.chance_round` | 31% | The same, with only fleet sizes and mileage filed before the forecast date: the same, rounded |
+| `check.same_mileage_filed.picked_part` | 28% | The same, with only fleet sizes and mileage filed before the forecast date: part of all trucks or miles on each list |
+| `check.same_mileage_filed.current.share` | 37.7% | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: share of later crashes |
+| `check.same_mileage_filed.current.round` | 38% | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: the same, rounded |
+| `check.same_mileage_filed.current.range` | 33.7 to 42.6% | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: 95% range |
+| `check.same_mileage_filed.current.companies` | 14,822 | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: companies on the list |
+| `check.same_mileage_filed.current.any` | 20.9% | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: companies on the list with a later crash |
+| `check.same_mileage_filed.current.none_round` | 79% | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: companies on the list with none, rounded |
+| `check.same_mileage_filed.current.rate` | 2.25 | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: later crash records per 100 trucks on the list |
+| `check.same_mileage_filed.approved.share` | 37.5% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: share of later crashes |
+| `check.same_mileage_filed.approved.round` | 38% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: the same, rounded |
+| `check.same_mileage_filed.approved.range` | 33.6 to 42.5% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: 95% range |
+| `check.same_mileage_filed.approved.companies` | 14,839 | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: companies on the list |
+| `check.same_mileage_filed.approved.any` | 21.0% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: companies on the list with a later crash |
+| `check.same_mileage_filed.approved.none_round` | 79% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: companies on the list with none, rounded |
+| `check.same_mileage_filed.approved.rate` | 2.24 | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: later crash records per 100 trucks on the list |
+| `check.same_mileage_filed.approved.lead` | -0.2 | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: lead over the government's score, in points |
+| `check.same_mileage_filed.approved.lead_range` | -0.6 to 0.3 | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: 95% range of the lead |
+| `check.same_mileage_filed.simple.share` | 42.7% | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: share of later crashes |
+| `check.same_mileage_filed.simple.round` | 43% | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: the same, rounded |
+| `check.same_mileage_filed.simple.range` | 38.2 to 47.3% | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: 95% range |
+| `check.same_mileage_filed.simple.companies` | 14,847 | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: companies on the list |
+| `check.same_mileage_filed.simple.any` | 23.0% | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: companies on the list with a later crash |
+| `check.same_mileage_filed.simple.none_round` | 77% | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: companies on the list with none, rounded |
+| `check.same_mileage_filed.simple.rate` | 2.55 | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: later crash records per 100 trucks on the list |
+| `check.same_mileage_filed.simple.lead` | 4.9 | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: lead over the government's score, in points |
+| `check.same_mileage_filed.simple.lead_range` | 3.8 to 5.8 | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: 95% range of the lead |
+| `check.same_mileage_filed.glm.share` | 42.9% | The same, with only fleet sizes and mileage filed before the forecast date, the GLM: share of later crashes |
+| `check.same_mileage_filed.glm.round` | 43% | The same, with only fleet sizes and mileage filed before the forecast date, the GLM: the same, rounded |
+| `check.same_mileage_filed.glm.range` | 38.6 to 47.7% | The same, with only fleet sizes and mileage filed before the forecast date, the GLM: 95% range |
+| `check.same_mileage_filed.glm.companies` | 14,941 | The same, with only fleet sizes and mileage filed before the forecast date, the GLM: companies on the list |
+| `check.same_mileage_filed.glm.any` | 23.7% | The same, with only fleet sizes and mileage filed before the forecast date, the GLM: companies on the list with a later crash |
+| `check.same_mileage_filed.glm.none_round` | 76% | The same, with only fleet sizes and mileage filed before the forecast date, the GLM: companies on the list with none, rounded |
+| `check.same_mileage_filed.glm.rate` | 2.56 | The same, with only fleet sizes and mileage filed before the forecast date, the GLM: later crash records per 100 trucks on the list |
+| `check.same_mileage_filed.glm.lead` | 5.2 | The same, with only fleet sizes and mileage filed before the forecast date, the GLM: lead over the government's score, in points |
+| `check.same_mileage_filed.glm.lead_range` | 4.0 to 6.2 | The same, with only fleet sizes and mileage filed before the forecast date, the GLM: 95% range of the lead |
+| `check.same_mileage_filed.trees.share` | 45.2% | The same, with only fleet sizes and mileage filed before the forecast date, boosted trees: share of later crashes |
+| `check.same_mileage_filed.trees.round` | 45% | The same, with only fleet sizes and mileage filed before the forecast date, boosted trees: the same, rounded |
+| `check.same_mileage_filed.trees.range` | 40.7 to 49.8% | The same, with only fleet sizes and mileage filed before the forecast date, boosted trees: 95% range |
+| `check.same_mileage_filed.trees.companies` | 14,902 | The same, with only fleet sizes and mileage filed before the forecast date, boosted trees: companies on the list |
+| `check.same_mileage_filed.trees.any` | 25.1% | The same, with only fleet sizes and mileage filed before the forecast date, boosted trees: companies on the list with a later crash |
+| `check.same_mileage_filed.trees.none_round` | 75% | The same, with only fleet sizes and mileage filed before the forecast date, boosted trees: companies on the list with none, rounded |
+| `check.same_mileage_filed.trees.rate` | 2.70 | The same, with only fleet sizes and mileage filed before the forecast date, boosted trees: later crash records per 100 trucks on the list |
+| `check.same_mileage_filed.trees.lead` | 7.5 | The same, with only fleet sizes and mileage filed before the forecast date, boosted trees: lead over the government's score, in points |
+| `check.same_mileage_filed.trees.lead_range` | 6.2 to 8.4 | The same, with only fleet sizes and mileage filed before the forecast date, boosted trees: 95% range of the lead |
 | `check.miles.companies` | 224,996 | The same miles, with each list put in order of crashes per mile: companies |
 | `check.miles.trucks` | 4,119,767 | The same miles, with each list put in order of crashes per mile: trucks |
 | `check.miles.crashes` | 72,383 | The same miles, with each list put in order of crashes per mile: later crash records |
@@ -1731,8 +1878,8 @@ The ways the result could be wrong.
 | `check.put_back.added_in_the_public_company_file` | 3,387 | Check 5: put back that have closed |
 | `check.put_back.added_crashes` | 2,180 | Check 5: later crash records at those in the test |
 | `check.put_back.held_back` | 707 | Check 5: put back and missing from the public company file too |
-| `check.count` | 16 | Checks that repeat the main comparison |
-| `check.ahead_in` | 15 | Checks where boosted trees lead and the range stays above zero |
+| `check.count` | 22 | Checks that repeat the main comparison |
+| `check.ahead_in` | 21 | Checks where boosted trees lead and the range stays above zero |
 | `check.smallest_lead` | 7.4 | The smallest lead of boosted trees among those, in points |
 | `check.behind` | 2.6 | Same miles, main test's order: how far boosted trees trail, in points |
 | `check.behind_range` | 1.9 to 3.4 | 95% range |
@@ -1908,6 +2055,7 @@ The same contest with miles in place of trucks.
 | `miles.trees.range` | 0.425 to 0.450 | 95% range |
 | `miles.trees.per_truck` | 70,944 | The main test's list, boosted trees: miles per truck a year |
 | `miles.trees.more` | 49% | The main test's list, boosted trees: more miles per truck than the government's list |
+| `miles.part_of_lead` | 54% | How much of the trees' lead goes away among fleets that drive about the same, same companies |
 
 ## planner
 
@@ -1915,779 +2063,784 @@ The inspection planner.
 
 | Name | Shown as | What it is |
 |---|---|---|
-| `planner.hours` | 169,863 | Inspector hours in the starting plan |
+| `planner.hours` | 137,937 | Inspector hours in the starting plan |
 | `planner.states` | 51 | States with a limit, counting D.C. |
 | `planner.median_hours` | 16.88 | Median hours for a full visit on site, 2008-09 field test |
+| `planner.focused_hours` | 11.75 | Median hours for a focused visit on site, same test |
+| `planner.off_site_hours` | 8.50 | Median hours for an investigation done off site, same test |
 | `planner.done` | 10,063 | Investigations finished in fiscal 2026 |
-| `planner.best.visits` | 6,193 | The starting plan: visits |
-| `planner.best.expected` | 30,700 | The starting plan: crash records expected at companies visited |
-| `planner.best.crashes` | 32,632 | The starting plan: crash records that happened there |
-| `planner.best.share` | 41.5% | The starting plan: the same as a share of all later crash records |
+| `planner.done_full` | 4,212 | Of those, full visits on site |
+| `planner.done_focused` | 5,100 | Of those, focused visits on site |
+| `planner.done_off_site` | 588 | Of those, done off site |
+| `planner.best.visits` | 4,905 | The starting plan: visits |
+| `planner.best.expected` | 28,210 | The starting plan: crash records expected at companies visited |
+| `planner.best.crashes` | 29,872 | The starting plan: crash records that happened there |
+| `planner.best.share` | 37.9% | The starting plan: the same as a share of all later crash records |
 | `planner.best.against` | 0.0% | The starting plan: expected crashes against the starting plan |
-| `planner.best.s1` | 1,416 | The starting plan: visits to companies with 1 to 4 trucks |
-| `planner.best.s5` | 1,000 | The starting plan: visits to companies with 5 to 19 trucks |
-| `planner.best.s20` | 1,671 | The starting plan: visits to companies with 20 to 99 trucks |
-| `planner.best.s100` | 1,818 | The starting plan: visits to companies with 100 to 999 trucks |
-| `planner.best.s1000` | 288 | The starting plan: visits to companies with 1,000 or more trucks |
-| `planner.best.states_full` | 22 | States at their limit in the starting plan |
-| `planner.list_current.visits` | 10,248 | Down the government's list: visits |
-| `planner.list_current.expected` | 15,300 | Down the government's list: crash records expected at companies visited |
-| `planner.list_current.crashes` | 16,261 | Down the government's list: crash records that happened there |
-| `planner.list_current.share` | 20.7% | Down the government's list: the same as a share of all later crash records |
-| `planner.list_current.against` | 50.2% | Down the government's list: expected crashes against the starting plan |
-| `planner.list_current.s1` | 6,580 | Down the government's list: visits to companies with 1 to 4 trucks |
-| `planner.list_current.s5` | 2,138 | Down the government's list: visits to companies with 5 to 19 trucks |
-| `planner.list_current.s20` | 908 | Down the government's list: visits to companies with 20 to 99 trucks |
-| `planner.list_current.s100` | 425 | Down the government's list: visits to companies with 100 to 999 trucks |
-| `planner.list_current.s1000` | 197 | Down the government's list: visits to companies with 1,000 or more trucks |
-| `planner.list_current_biggest.visits` | 6,756 | Companies the government's score flags, by trucks per hour: visits |
-| `planner.list_current_biggest.expected` | 21,950 | Companies the government's score flags, by trucks per hour: crash records expected at companies visited |
-| `planner.list_current_biggest.crashes` | 23,602 | Companies the government's score flags, by trucks per hour: crash records that happened there |
-| `planner.list_current_biggest.share` | 30.0% | Companies the government's score flags, by trucks per hour: the same as a share of all later crash records |
-| `planner.list_current_biggest.against` | 28.5% | Companies the government's score flags, by trucks per hour: expected crashes against the starting plan |
-| `planner.list_current_biggest.s1` | 1,417 | Companies the government's score flags, by trucks per hour: visits to companies with 1 to 4 trucks |
-| `planner.list_current_biggest.s5` | 1,000 | Companies the government's score flags, by trucks per hour: visits to companies with 5 to 19 trucks |
-| `planner.list_current_biggest.s20` | 2,849 | Companies the government's score flags, by trucks per hour: visits to companies with 20 to 99 trucks |
-| `planner.list_current_biggest.s100` | 1,293 | Companies the government's score flags, by trucks per hour: visits to companies with 100 to 999 trucks |
-| `planner.list_current_biggest.s1000` | 197 | Companies the government's score flags, by trucks per hour: visits to companies with 1,000 or more trucks |
-| `planner.list_biggest.visits` | 5,844 | The biggest fleets, by trucks per hour, with no score: visits |
-| `planner.list_biggest.expected` | 23,726 | The biggest fleets, by trucks per hour, with no score: crash records expected at companies visited |
-| `planner.list_biggest.crashes` | 25,307 | The biggest fleets, by trucks per hour, with no score: crash records that happened there |
-| `planner.list_biggest.share` | 32.1% | The biggest fleets, by trucks per hour, with no score: the same as a share of all later crash records |
-| `planner.list_biggest.against` | 22.7% | The biggest fleets, by trucks per hour, with no score: expected crashes against the starting plan |
-| `planner.list_biggest.s1` | 1,417 | The biggest fleets, by trucks per hour, with no score: visits to companies with 1 to 4 trucks |
-| `planner.list_biggest.s5` | 1,000 | The biggest fleets, by trucks per hour, with no score: visits to companies with 5 to 19 trucks |
-| `planner.list_biggest.s20` | 969 | The biggest fleets, by trucks per hour, with no score: visits to companies with 20 to 99 trucks |
-| `planner.list_biggest.s100` | 2,101 | The biggest fleets, by trucks per hour, with no score: visits to companies with 100 to 999 trucks |
-| `planner.list_biggest.s1000` | 357 | The biggest fleets, by trucks per hour, with no score: visits to companies with 1,000 or more trucks |
-| `planner.list_approved.visits` | 10,340 | Down the approved version's list: visits |
-| `planner.list_approved.expected` | 14,327 | Down the approved version's list: crash records expected at companies visited |
-| `planner.list_approved.crashes` | 15,093 | Down the approved version's list: crash records that happened there |
-| `planner.list_approved.share` | 19.2% | Down the approved version's list: the same as a share of all later crash records |
-| `planner.list_approved.against` | 53.3% | Down the approved version's list: expected crashes against the starting plan |
-| `planner.list_approved.s1` | 6,844 | Down the approved version's list: visits to companies with 1 to 4 trucks |
-| `planner.list_approved.s5` | 2,001 | Down the approved version's list: visits to companies with 5 to 19 trucks |
-| `planner.list_approved.s20` | 873 | Down the approved version's list: visits to companies with 20 to 99 trucks |
-| `planner.list_approved.s100` | 425 | Down the approved version's list: visits to companies with 100 to 999 trucks |
-| `planner.list_approved.s1000` | 197 | Down the approved version's list: visits to companies with 1,000 or more trucks |
-| `planner.list_simple.visits` | 6,304 | Down the simple rule's list, by crashes per hour: visits |
-| `planner.list_simple.expected` | 28,749 | Down the simple rule's list, by crashes per hour: crash records expected at companies visited |
-| `planner.list_simple.crashes` | 30,993 | Down the simple rule's list, by crashes per hour: crash records that happened there |
-| `planner.list_simple.share` | 39.4% | Down the simple rule's list, by crashes per hour: the same as a share of all later crash records |
-| `planner.list_simple.against` | 6.4% | Down the simple rule's list, by crashes per hour: expected crashes against the starting plan |
-| `planner.list_simple.s1` | 1,416 | Down the simple rule's list, by crashes per hour: visits to companies with 1 to 4 trucks |
-| `planner.list_simple.s5` | 1,000 | Down the simple rule's list, by crashes per hour: visits to companies with 5 to 19 trucks |
-| `planner.list_simple.s20` | 1,911 | Down the simple rule's list, by crashes per hour: visits to companies with 20 to 99 trucks |
-| `planner.list_simple.s100` | 1,704 | Down the simple rule's list, by crashes per hour: visits to companies with 100 to 999 trucks |
-| `planner.list_simple.s1000` | 273 | Down the simple rule's list, by crashes per hour: visits to companies with 1,000 or more trucks |
-| `planner.list_trees_rate.visits` | 10,908 | Down the model's list, by crashes per truck: visits |
-| `planner.list_trees_rate.expected` | 18,657 | Down the model's list, by crashes per truck: crash records expected at companies visited |
-| `planner.list_trees_rate.crashes` | 19,434 | Down the model's list, by crashes per truck: crash records that happened there |
-| `planner.list_trees_rate.share` | 24.7% | Down the model's list, by crashes per truck: the same as a share of all later crash records |
-| `planner.list_trees_rate.against` | 39.2% | Down the model's list, by crashes per truck: expected crashes against the starting plan |
-| `planner.list_trees_rate.s1` | 8,545 | Down the model's list, by crashes per truck: visits to companies with 1 to 4 trucks |
-| `planner.list_trees_rate.s5` | 1,033 | Down the model's list, by crashes per truck: visits to companies with 5 to 19 trucks |
-| `planner.list_trees_rate.s20` | 708 | Down the model's list, by crashes per truck: visits to companies with 20 to 99 trucks |
-| `planner.list_trees_rate.s100` | 425 | Down the model's list, by crashes per truck: visits to companies with 100 to 999 trucks |
-| `planner.list_trees_rate.s1000` | 197 | Down the model's list, by crashes per truck: visits to companies with 1,000 or more trucks |
-| `planner.list_trees_total.visits` | 5,986 | Down the model's list, by crashes per company: visits |
-| `planner.list_trees_total.expected` | 29,927 | Down the model's list, by crashes per company: crash records expected at companies visited |
-| `planner.list_trees_total.crashes` | 31,664 | Down the model's list, by crashes per company: crash records that happened there |
-| `planner.list_trees_total.share` | 40.2% | Down the model's list, by crashes per company: the same as a share of all later crash records |
-| `planner.list_trees_total.against` | 2.5% | Down the model's list, by crashes per company: expected crashes against the starting plan |
-| `planner.list_trees_total.s1` | 1,416 | Down the model's list, by crashes per company: visits to companies with 1 to 4 trucks |
-| `planner.list_trees_total.s5` | 1,000 | Down the model's list, by crashes per company: visits to companies with 5 to 19 trucks |
-| `planner.list_trees_total.s20` | 1,256 | Down the model's list, by crashes per company: visits to companies with 20 to 99 trucks |
-| `planner.list_trees_total.s100` | 1,985 | Down the model's list, by crashes per company: visits to companies with 100 to 999 trucks |
-| `planner.list_trees_total.s1000` | 329 | Down the model's list, by crashes per company: visits to companies with 1,000 or more trucks |
-| `planner.list_trees_per_hour.visits` | 6,292 | Down the model's list, by crashes per hour: visits |
-| `planner.list_trees_per_hour.expected` | 30,207 | Down the model's list, by crashes per hour: crash records expected at companies visited |
-| `planner.list_trees_per_hour.crashes` | 32,006 | Down the model's list, by crashes per hour: crash records that happened there |
-| `planner.list_trees_per_hour.share` | 40.7% | Down the model's list, by crashes per hour: the same as a share of all later crash records |
-| `planner.list_trees_per_hour.against` | 1.6% | Down the model's list, by crashes per hour: expected crashes against the starting plan |
-| `planner.list_trees_per_hour.s1` | 1,416 | Down the model's list, by crashes per hour: visits to companies with 1 to 4 trucks |
-| `planner.list_trees_per_hour.s5` | 1,001 | Down the model's list, by crashes per hour: visits to companies with 5 to 19 trucks |
-| `planner.list_trees_per_hour.s20` | 1,897 | Down the model's list, by crashes per hour: visits to companies with 20 to 99 trucks |
-| `planner.list_trees_per_hour.s100` | 1,698 | Down the model's list, by crashes per hour: visits to companies with 100 to 999 trucks |
-| `planner.list_trees_per_hour.s1000` | 280 | Down the model's list, by crashes per hour: visits to companies with 1,000 or more trucks |
-| `planner.without_states.visits` | 6,162 | With no state limits: visits |
-| `planner.without_states.expected` | 31,906 | With no state limits: crash records expected at companies visited |
-| `planner.without_states.crashes` | 34,091 | With no state limits: crash records that happened there |
-| `planner.without_states.share` | 43.3% | With no state limits: the same as a share of all later crash records |
-| `planner.without_states.against` | 3.9% | With no state limits: expected crashes against the starting plan |
-| `planner.without_states.s1` | 1,416 | With no state limits: visits to companies with 1 to 4 trucks |
-| `planner.without_states.s5` | 1,000 | With no state limits: visits to companies with 5 to 19 trucks |
-| `planner.without_states.s20` | 1,588 | With no state limits: visits to companies with 20 to 99 trucks |
-| `planner.without_states.s100` | 1,873 | With no state limits: visits to companies with 100 to 999 trucks |
-| `planner.without_states.s1000` | 285 | With no state limits: visits to companies with 1,000 or more trucks |
-| `planner.without_floor.visits` | 5,255 | With no fleet-size floor: visits |
-| `planner.without_floor.expected` | 31,211 | With no fleet-size floor: crash records expected at companies visited |
-| `planner.without_floor.crashes` | 33,231 | With no fleet-size floor: crash records that happened there |
-| `planner.without_floor.share` | 42.2% | With no fleet-size floor: the same as a share of all later crash records |
-| `planner.without_floor.against` | 1.7% | With no fleet-size floor: expected crashes against the starting plan |
-| `planner.without_floor.s1` | 229 | With no fleet-size floor: visits to companies with 1 to 4 trucks |
-| `planner.without_floor.s5` | 355 | With no fleet-size floor: visits to companies with 5 to 19 trucks |
-| `planner.without_floor.s20` | 2,355 | With no fleet-size floor: visits to companies with 20 to 99 trucks |
-| `planner.without_floor.s100` | 2,018 | With no fleet-size floor: visits to companies with 100 to 999 trucks |
-| `planner.without_floor.s1000` | 298 | With no fleet-size floor: visits to companies with 1,000 or more trucks |
-| `planner.without_either.visits` | 5,079 | With neither limit: visits |
-| `planner.without_either.expected` | 32,783 | With neither limit: crash records expected at companies visited |
-| `planner.without_either.crashes` | 35,292 | With neither limit: crash records that happened there |
-| `planner.without_either.share` | 44.8% | With neither limit: the same as a share of all later crash records |
-| `planner.without_either.against` | 6.8% | With neither limit: expected crashes against the starting plan |
-| `planner.without_either.s1` | 188 | With neither limit: visits to companies with 1 to 4 trucks |
-| `planner.without_either.s5` | 160 | With neither limit: visits to companies with 5 to 19 trucks |
-| `planner.without_either.s20` | 2,281 | With neither limit: visits to companies with 20 to 99 trucks |
-| `planner.without_either.s100` | 2,147 | With neither limit: visits to companies with 100 to 999 trucks |
-| `planner.without_either.s1000` | 303 | With neither limit: visits to companies with 1,000 or more trucks |
-| `planner.grid0.crashes` | 28,966 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
-| `planner.grid0.share` | 36.8% | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: as a share of all of them |
-| `planner.grid0.visits` | 3,783 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits |
-| `planner.grid0.s1` | 142 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid0.s5` | 259 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid0.s20` | 1,558 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid0.s100` | 1,554 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid0.s1000` | 270 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid1.crashes` | 28,487 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
-| `planner.grid1.share` | 36.2% | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: as a share of all of them |
-| `planner.grid1.visits` | 4,516 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits |
-| `planner.grid1.s1` | 1,063 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid1.s5` | 750 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid1.s20` | 1,052 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid1.s100` | 1,388 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid1.s1000` | 263 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid2.crashes` | 27,907 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
-| `planner.grid2.share` | 35.4% | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: as a share of all of them |
-| `planner.grid2.visits` | 5,011 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits |
-| `planner.grid2.s1` | 1,593 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid2.s5` | 1,125 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid2.s20` | 797 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid2.s100` | 1,243 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid2.s1000` | 253 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid3.crashes` | 30,048 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
-| `planner.grid3.share` | 38.2% | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: as a share of all of them |
-| `planner.grid3.visits` | 3,674 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits |
-| `planner.grid3.s1` | 136 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid3.s5` | 141 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid3.s20` | 1,477 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid3.s100` | 1,642 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid3.s1000` | 278 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid4.crashes` | 29,208 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
-| `planner.grid4.share` | 37.1% | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: as a share of all of them |
-| `planner.grid4.visits` | 4,479 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits |
-| `planner.grid4.s1` | 1,062 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid4.s5` | 750 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid4.s20` | 969 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid4.s100` | 1,430 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid4.s1000` | 268 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid5.crashes` | 28,533 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
-| `planner.grid5.share` | 36.2% | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: as a share of all of them |
-| `planner.grid5.visits` | 5,011 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits |
-| `planner.grid5.s1` | 1,593 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid5.s5` | 1,125 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid5.s20` | 798 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid5.s100` | 1,240 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid5.s1000` | 255 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid6.crashes` | 31,829 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: crash records that happened at companies visited |
-| `planner.grid6.share` | 40.4% | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: as a share of all of them |
-| `planner.grid6.visits` | 3,583 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits |
-| `planner.grid6.s1` | 134 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid6.s5` | 77 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid6.s20` | 1,335 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid6.s100` | 1,763 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid6.s1000` | 274 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid7.crashes` | 30,569 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: crash records that happened at companies visited |
-| `planner.grid7.share` | 38.8% | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: as a share of all of them |
-| `planner.grid7.visits` | 4,464 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits |
-| `planner.grid7.s1` | 1,062 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid7.s5` | 750 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid7.s20` | 910 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid7.s100` | 1,483 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid7.s1000` | 259 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid8.crashes` | 29,534 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: crash records that happened at companies visited |
-| `planner.grid8.share` | 37.5% | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: as a share of all of them |
-| `planner.grid8.visits` | 5,024 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits |
-| `planner.grid8.s1` | 1,593 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid8.s5` | 1,125 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid8.s20` | 803 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid8.s100` | 1,259 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid8.s1000` | 244 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid9.crashes` | 32,120 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
-| `planner.grid9.share` | 40.8% | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: as a share of all of them |
-| `planner.grid9.visits` | 5,417 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits |
-| `planner.grid9.s1` | 255 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid9.s5` | 577 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid9.s20` | 2,371 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid9.s100` | 1,928 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid9.s1000` | 286 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid10.crashes` | 31,761 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
-| `planner.grid10.share` | 40.3% | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: as a share of all of them |
-| `planner.grid10.visits` | 6,234 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits |
-| `planner.grid10.s1` | 1,416 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid10.s5` | 1,000 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid10.s20` | 1,771 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid10.s100` | 1,762 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid10.s1000` | 285 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid11.crashes` | 31,183 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
-| `planner.grid11.share` | 39.6% | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: as a share of all of them |
-| `planner.grid11.visits` | 6,853 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits |
-| `planner.grid11.s1` | 2,124 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid11.s5` | 1,499 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid11.s20` | 1,340 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid11.s100` | 1,614 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid11.s1000` | 276 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid12.crashes` | 33,231 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
-| `planner.grid12.share` | 42.2% | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: as a share of all of them |
-| `planner.grid12.visits` | 5,255 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits |
-| `planner.grid12.s1` | 229 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid12.s5` | 355 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid12.s20` | 2,355 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid12.s100` | 2,018 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid12.s1000` | 298 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid13.crashes` | 32,632 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
-| `planner.grid13.share` | 41.5% | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: as a share of all of them |
-| `planner.grid13.visits` | 6,193 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits |
-| `planner.grid13.s1` | 1,416 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid13.s5` | 1,000 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid13.s20` | 1,671 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid13.s100` | 1,818 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid13.s1000` | 288 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid14.crashes` | 31,909 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
-| `planner.grid14.share` | 40.5% | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: as a share of all of them |
-| `planner.grid14.visits` | 6,827 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits |
-| `planner.grid14.s1` | 2,124 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid14.s5` | 1,499 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid14.s20` | 1,277 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid14.s100` | 1,648 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid14.s1000` | 279 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid15.crashes` | 35,292 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: crash records that happened at companies visited |
-| `planner.grid15.share` | 44.8% | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: as a share of all of them |
-| `planner.grid15.visits` | 5,079 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits |
-| `planner.grid15.s1` | 188 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid15.s5` | 160 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid15.s20` | 2,281 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid15.s100` | 2,147 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid15.s1000` | 303 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid16.crashes` | 34,091 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: crash records that happened at companies visited |
-| `planner.grid16.share` | 43.3% | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: as a share of all of them |
-| `planner.grid16.visits` | 6,162 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits |
-| `planner.grid16.s1` | 1,416 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid16.s5` | 1,000 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid16.s20` | 1,588 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid16.s100` | 1,873 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid16.s1000` | 285 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid17.crashes` | 33,048 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: crash records that happened at companies visited |
-| `planner.grid17.share` | 42.0% | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: as a share of all of them |
-| `planner.grid17.visits` | 6,813 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits |
-| `planner.grid17.s1` | 2,124 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid17.s5` | 1,499 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid17.s20` | 1,228 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid17.s100` | 1,689 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid17.s1000` | 273 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid18.crashes` | 34,819 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
-| `planner.grid18.share` | 44.2% | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: as a share of all of them |
-| `planner.grid18.visits` | 7,117 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits |
-| `planner.grid18.s1` | 373 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid18.s5` | 989 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid18.s20` | 3,211 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid18.s100` | 2,241 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid18.s1000` | 303 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid19.crashes` | 34,449 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
-| `planner.grid19.share` | 43.8% | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: as a share of all of them |
-| `planner.grid19.visits` | 8,005 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits |
-| `planner.grid19.s1` | 1,770 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid19.s5` | 1,249 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid19.s20` | 2,598 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid19.s100` | 2,091 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid19.s1000` | 297 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid20.crashes` | 34,020 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
-| `planner.grid20.share` | 43.2% | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: as a share of all of them |
-| `planner.grid20.visits` | 8,756 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits |
-| `planner.grid20.s1` | 2,655 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid20.s5` | 1,874 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid20.s20` | 2,018 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid20.s100` | 1,916 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid20.s1000` | 293 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid21.crashes` | 35,935 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
-| `planner.grid21.share` | 45.6% | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: as a share of all of them |
-| `planner.grid21.visits` | 6,911 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits |
-| `planner.grid21.s1` | 325 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid21.s5` | 677 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid21.s20` | 3,255 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid21.s100` | 2,338 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid21.s1000` | 316 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid22.crashes` | 35,373 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
-| `planner.grid22.share` | 44.9% | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: as a share of all of them |
-| `planner.grid22.visits` | 7,968 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits |
-| `planner.grid22.s1` | 1,770 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid22.s5` | 1,249 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid22.s20` | 2,524 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid22.s100` | 2,118 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid22.s1000` | 307 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid23.crashes` | 34,777 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
-| `planner.grid23.share` | 44.2% | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: as a share of all of them |
-| `planner.grid23.visits` | 8,722 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits |
-| `planner.grid23.s1` | 2,655 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid23.s5` | 1,874 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid23.s20` | 1,937 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid23.s100` | 1,959 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid23.s1000` | 297 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid24.crashes` | 38,221 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: crash records that happened at companies visited |
-| `planner.grid24.share` | 48.6% | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: as a share of all of them |
-| `planner.grid24.visits` | 6,672 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits |
-| `planner.grid24.s1` | 265 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid24.s5` | 324 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid24.s20` | 3,290 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid24.s100` | 2,469 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid24.s1000` | 324 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid25.crashes` | 37,009 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: crash records that happened at companies visited |
-| `planner.grid25.share` | 47.0% | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: as a share of all of them |
-| `planner.grid25.visits` | 7,919 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits |
-| `planner.grid25.s1` | 1,770 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid25.s5` | 1,249 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid25.s20` | 2,399 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid25.s100` | 2,195 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid25.s1000` | 306 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid26.crashes` | 36,048 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: crash records that happened at companies visited |
-| `planner.grid26.share` | 45.8% | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: as a share of all of them |
-| `planner.grid26.visits` | 8,706 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits |
-| `planner.grid26.s1` | 2,655 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid26.s5` | 1,874 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid26.s20` | 1,887 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid26.s100` | 1,997 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid26.s1000` | 293 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid27.crashes` | 37,304 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
-| `planner.grid27.share` | 47.4% | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: as a share of all of them |
-| `planner.grid27.visits` | 7,531 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits |
-| `planner.grid27.s1` | 80 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid27.s5` | 375 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid27.s20` | 3,514 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid27.s100` | 3,187 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid27.s1000` | 375 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid28.crashes` | 36,742 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
-| `planner.grid28.share` | 46.7% | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: as a share of all of them |
-| `planner.grid28.visits` | 7,531 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits |
-| `planner.grid28.s1` | 755 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid28.s5` | 755 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid28.s20` | 2,624 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid28.s100` | 3,023 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid28.s1000` | 374 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid29.crashes` | 36,145 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
-| `planner.grid29.share` | 45.9% | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: as a share of all of them |
-| `planner.grid29.visits` | 7,531 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits |
-| `planner.grid29.s1` | 1,133 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid29.s5` | 1,133 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid29.s20` | 2,029 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid29.s100` | 2,865 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid29.s1000` | 371 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid30.crashes` | 38,247 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
-| `planner.grid30.share` | 48.6% | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: as a share of all of them |
-| `planner.grid30.visits` | 7,547 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits |
-| `planner.grid30.s1` | 83 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid30.s5` | 203 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid30.s20` | 3,566 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid30.s100` | 3,318 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid30.s1000` | 377 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid31.crashes` | 37,372 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
-| `planner.grid31.share` | 47.5% | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: as a share of all of them |
-| `planner.grid31.visits` | 7,547 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits |
-| `planner.grid31.s1` | 755 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid31.s5` | 755 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid31.s20` | 2,585 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid31.s100` | 3,077 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid31.s1000` | 375 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid32.crashes` | 36,721 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
-| `planner.grid32.share` | 46.6% | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: as a share of all of them |
-| `planner.grid32.visits` | 7,547 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits |
-| `planner.grid32.s1` | 1,133 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid32.s5` | 1,133 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid32.s20` | 1,988 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid32.s100` | 2,920 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid32.s1000` | 373 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid33.crashes` | 40,127 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: crash records that happened at companies visited |
-| `planner.grid33.share` | 51.0% | Visit time the same for everyone, 75% of the hours, room any, floor 0%: as a share of all of them |
-| `planner.grid33.visits` | 7,547 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits |
-| `planner.grid33.s1` | 84 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid33.s5` | 106 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid33.s20` | 3,550 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid33.s100` | 3,426 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid33.s1000` | 381 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid34.crashes` | 38,893 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: crash records that happened at companies visited |
-| `planner.grid34.share` | 49.4% | Visit time the same for everyone, 75% of the hours, room any, floor 10%: as a share of all of them |
-| `planner.grid34.visits` | 7,547 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits |
-| `planner.grid34.s1` | 755 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid34.s5` | 755 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid34.s20` | 2,520 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid34.s100` | 3,143 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid34.s1000` | 374 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid35.crashes` | 37,894 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: crash records that happened at companies visited |
-| `planner.grid35.share` | 48.1% | Visit time the same for everyone, 75% of the hours, room any, floor 15%: as a share of all of them |
-| `planner.grid35.visits` | 7,547 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits |
-| `planner.grid35.s1` | 1,133 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid35.s5` | 1,133 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid35.s20` | 1,969 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid35.s100` | 2,940 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid35.s1000` | 372 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid36.crashes` | 40,350 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
-| `planner.grid36.share` | 51.3% | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: as a share of all of them |
-| `planner.grid36.visits` | 10,063 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits |
-| `planner.grid36.s1` | 152 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid36.s5` | 903 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid36.s20` | 5,044 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid36.s100` | 3,582 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid36.s1000` | 382 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid37.crashes` | 39,951 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
-| `planner.grid37.share` | 50.7% | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: as a share of all of them |
-| `planner.grid37.visits` | 10,063 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits |
-| `planner.grid37.s1` | 1,007 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid37.s5` | 1,007 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid37.s20` | 4,206 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid37.s100` | 3,462 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid37.s1000` | 381 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid38.crashes` | 39,370 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
-| `planner.grid38.share` | 50.0% | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: as a share of all of them |
-| `planner.grid38.visits` | 10,063 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits |
-| `planner.grid38.s1` | 1,510 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid38.s5` | 1,510 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid38.s20` | 3,368 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid38.s100` | 3,296 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid38.s1000` | 379 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid39.crashes` | 41,406 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
-| `planner.grid39.share` | 52.6% | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: as a share of all of them |
-| `planner.grid39.visits` | 10,063 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits |
-| `planner.grid39.s1` | 127 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid39.s5` | 576 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid39.s20` | 5,269 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid39.s100` | 3,709 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid39.s1000` | 382 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid40.crashes` | 40,666 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
-| `planner.grid40.share` | 51.7% | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: as a share of all of them |
-| `planner.grid40.visits` | 10,063 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits |
-| `planner.grid40.s1` | 1,007 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid40.s5` | 1,007 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid40.s20` | 4,158 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid40.s100` | 3,512 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid40.s1000` | 379 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid41.crashes` | 39,970 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
-| `planner.grid41.share` | 50.8% | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: as a share of all of them |
-| `planner.grid41.visits` | 10,063 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits |
-| `planner.grid41.s1` | 1,510 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid41.s5` | 1,510 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid41.s20` | 3,325 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid41.s100` | 3,339 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid41.s1000` | 379 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid42.crashes` | 43,312 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: crash records that happened at companies visited |
-| `planner.grid42.share` | 55.0% | Visit time the same for everyone, 100% of the hours, room any, floor 0%: as a share of all of them |
-| `planner.grid42.visits` | 10,063 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits |
-| `planner.grid42.s1` | 135 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid42.s5` | 272 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid42.s20` | 5,454 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid42.s100` | 3,818 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid42.s1000` | 384 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid43.crashes` | 42,172 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: crash records that happened at companies visited |
-| `planner.grid43.share` | 53.6% | Visit time the same for everyone, 100% of the hours, room any, floor 10%: as a share of all of them |
-| `planner.grid43.visits` | 10,063 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits |
-| `planner.grid43.s1` | 1,007 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid43.s5` | 1,007 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid43.s20` | 4,108 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid43.s100` | 3,560 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid43.s1000` | 381 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid44.crashes` | 41,264 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: crash records that happened at companies visited |
-| `planner.grid44.share` | 52.4% | Visit time the same for everyone, 100% of the hours, room any, floor 15%: as a share of all of them |
-| `planner.grid44.visits` | 10,063 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits |
-| `planner.grid44.s1` | 1,510 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid44.s5` | 1,510 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid44.s20` | 3,297 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid44.s100` | 3,366 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid44.s1000` | 380 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid45.crashes` | 42,821 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
-| `planner.grid45.share` | 54.4% | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: as a share of all of them |
-| `planner.grid45.visits` | 12,560 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits |
-| `planner.grid45.s1` | 238 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid45.s5` | 1,601 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid45.s20` | 6,471 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid45.s100` | 3,867 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid45.s1000` | 383 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid46.crashes` | 42,539 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
-| `planner.grid46.share` | 54.0% | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: as a share of all of them |
-| `planner.grid46.visits` | 12,560 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits |
-| `planner.grid46.s1` | 1,258 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid46.s5` | 1,258 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid46.s20` | 5,869 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid46.s100` | 3,793 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid46.s1000` | 382 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid47.crashes` | 42,103 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
-| `planner.grid47.share` | 53.5% | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: as a share of all of them |
-| `planner.grid47.visits` | 12,560 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits |
-| `planner.grid47.s1` | 1,887 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid47.s5` | 1,887 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid47.s20` | 4,779 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid47.s100` | 3,625 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid47.s1000` | 382 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid48.crashes` | 43,886 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
-| `planner.grid48.share` | 55.7% | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: as a share of all of them |
-| `planner.grid48.visits` | 12,578 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits |
-| `planner.grid48.s1` | 214 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid48.s5` | 1,151 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid48.s20` | 6,824 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid48.s100` | 4,003 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid48.s1000` | 386 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid49.crashes` | 43,362 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
-| `planner.grid49.share` | 55.1% | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: as a share of all of them |
-| `planner.grid49.visits` | 12,578 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits |
-| `planner.grid49.s1` | 1,258 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid49.s5` | 1,258 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid49.s20` | 5,825 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid49.s100` | 3,852 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid49.s1000` | 385 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid50.crashes` | 42,755 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
-| `planner.grid50.share` | 54.3% | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: as a share of all of them |
-| `planner.grid50.visits` | 12,578 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits |
-| `planner.grid50.s1` | 1,887 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid50.s5` | 1,887 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid50.s20` | 4,752 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid50.s100` | 3,668 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid50.s1000` | 384 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid51.crashes` | 45,838 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: crash records that happened at companies visited |
-| `planner.grid51.share` | 58.2% | Visit time the same for everyone, 125% of the hours, room any, floor 0%: as a share of all of them |
-| `planner.grid51.visits` | 12,578 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits |
-| `planner.grid51.s1` | 186 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid51.s5` | 623 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid51.s20` | 7,271 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid51.s100` | 4,109 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid51.s1000` | 389 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid52.crashes` | 44,919 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: crash records that happened at companies visited |
-| `planner.grid52.share` | 57.1% | Visit time the same for everyone, 125% of the hours, room any, floor 10%: as a share of all of them |
-| `planner.grid52.visits` | 12,578 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits |
-| `planner.grid52.s1` | 1,258 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid52.s5` | 1,258 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid52.s20` | 5,792 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid52.s100` | 3,886 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid52.s1000` | 384 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid53.crashes` | 44,052 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: crash records that happened at companies visited |
-| `planner.grid53.share` | 56.0% | Visit time the same for everyone, 125% of the hours, room any, floor 15%: as a share of all of them |
-| `planner.grid53.visits` | 12,578 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits |
-| `planner.grid53.s1` | 1,887 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid53.s5` | 1,887 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid53.s20` | 4,728 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid53.s100` | 3,692 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid53.s1000` | 384 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid54.crashes` | 21,486 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
-| `planner.grid54.share` | 27.3% | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: as a share of all of them |
-| `planner.grid54.visits` | 1,968 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits |
-| `planner.grid54.s1` | 220 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid54.s5` | 174 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid54.s20` | 645 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid54.s100` | 757 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid54.s1000` | 172 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid55.crashes` | 21,075 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
-| `planner.grid55.share` | 26.8% | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: as a share of all of them |
-| `planner.grid55.visits` | 2,870 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits |
-| `planner.grid55.s1` | 1,062 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid55.s5` | 581 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid55.s20` | 408 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid55.s100` | 653 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid55.s1000` | 166 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid56.crashes` | 20,629 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
-| `planner.grid56.share` | 26.2% | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: as a share of all of them |
-| `planner.grid56.visits` | 3,583 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits |
-| `planner.grid56.s1` | 1,594 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid56.s5` | 869 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid56.s20` | 478 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid56.s100` | 487 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid56.s1000` | 155 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid57.crashes` | 22,395 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
-| `planner.grid57.share` | 28.4% | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: as a share of all of them |
-| `planner.grid57.visits` | 1,829 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits |
-| `planner.grid57.s1` | 196 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid57.s5` | 102 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid57.s20` | 538 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid57.s100` | 811 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid57.s1000` | 182 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid58.crashes` | 21,856 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
-| `planner.grid58.share` | 27.8% | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: as a share of all of them |
-| `planner.grid58.visits` | 2,830 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits |
-| `planner.grid58.s1` | 1,063 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid58.s5` | 580 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid58.s20` | 355 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid58.s100` | 656 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid58.s1000` | 176 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid59.crashes` | 21,199 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
-| `planner.grid59.share` | 26.9% | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: as a share of all of them |
-| `planner.grid59.visits` | 3,582 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits |
-| `planner.grid59.s1` | 1,593 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid59.s5` | 869 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid59.s20` | 479 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid59.s100` | 485 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid59.s1000` | 156 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid60.crashes` | 24,211 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: crash records that happened at companies visited |
-| `planner.grid60.share` | 30.8% | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: as a share of all of them |
-| `planner.grid60.visits` | 1,707 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits |
-| `planner.grid60.s1` | 169 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid60.s5` | 56 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid60.s20` | 452 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid60.s100` | 833 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid60.s1000` | 197 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid61.crashes` | 23,227 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: crash records that happened at companies visited |
-| `planner.grid61.share` | 29.5% | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: as a share of all of them |
-| `planner.grid61.visits` | 2,802 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits |
-| `planner.grid61.s1` | 1,063 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid61.s5` | 580 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid61.s20` | 320 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid61.s100` | 656 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid61.s1000` | 183 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid62.crashes` | 22,307 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: crash records that happened at companies visited |
-| `planner.grid62.share` | 28.3% | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: as a share of all of them |
-| `planner.grid62.visits` | 3,565 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits |
-| `planner.grid62.s1` | 1,593 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid62.s5` | 869 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid62.s20` | 478 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid62.s100` | 458 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid62.s1000` | 167 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid63.crashes` | 24,383 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
-| `planner.grid63.share` | 31.0% | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: as a share of all of them |
-| `planner.grid63.visits` | 2,807 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits |
-| `planner.grid63.s1` | 306 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid63.s5` | 309 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid63.s20` | 1,001 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid63.s100` | 992 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid63.s1000` | 199 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid64.crashes` | 24,012 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
-| `planner.grid64.share` | 30.5% | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: as a share of all of them |
-| `planner.grid64.visits` | 3,949 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits |
-| `planner.grid64.s1` | 1,417 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid64.s5` | 773 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid64.s20` | 695 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid64.s100` | 874 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid64.s1000` | 190 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid65.crashes` | 23,517 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
-| `planner.grid65.share` | 29.9% | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: as a share of all of them |
-| `planner.grid65.visits` | 4,814 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits |
-| `planner.grid65.s1` | 2,124 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid65.s5` | 1,160 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid65.s20` | 637 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid65.s100` | 711 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid65.s1000` | 182 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid66.crashes` | 25,480 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
-| `planner.grid66.share` | 32.4% | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: as a share of all of them |
-| `planner.grid66.visits` | 2,655 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits |
-| `planner.grid66.s1` | 294 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid66.s5` | 197 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid66.s20` | 908 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid66.s100` | 1,046 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid66.s1000` | 210 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid67.crashes` | 24,859 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
-| `planner.grid67.share` | 31.6% | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: as a share of all of them |
-| `planner.grid67.visits` | 3,885 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits |
-| `planner.grid67.s1` | 1,416 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid67.s5` | 774 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid67.s20` | 597 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid67.s100` | 897 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid67.s1000` | 201 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid68.crashes` | 24,311 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
-| `planner.grid68.share` | 30.9% | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: as a share of all of them |
-| `planner.grid68.visits` | 4,807 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits |
-| `planner.grid68.s1` | 2,125 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid68.s5` | 1,160 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid68.s20` | 637 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid68.s100` | 697 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid68.s1000` | 188 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid69.crashes` | 27,235 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: crash records that happened at companies visited |
-| `planner.grid69.share` | 34.6% | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: as a share of all of them |
-| `planner.grid69.visits` | 2,487 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits |
-| `planner.grid69.s1` | 231 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid69.s5` | 102 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid69.s20` | 838 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid69.s100` | 1,099 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid69.s1000` | 217 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid70.crashes` | 26,189 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: crash records that happened at companies visited |
-| `planner.grid70.share` | 33.3% | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: as a share of all of them |
-| `planner.grid70.visits` | 3,854 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits |
-| `planner.grid70.s1` | 1,416 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid70.s5` | 773 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid70.s20` | 552 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid70.s100` | 907 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid70.s1000` | 206 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid71.crashes` | 25,268 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: crash records that happened at companies visited |
-| `planner.grid71.share` | 32.1% | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: as a share of all of them |
-| `planner.grid71.visits` | 4,810 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits |
-| `planner.grid71.s1` | 2,125 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid71.s5` | 1,160 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid71.s20` | 637 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid71.s100` | 702 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid71.s1000` | 186 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid72.crashes` | 26,920 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
-| `planner.grid72.share` | 34.2% | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: as a share of all of them |
-| `planner.grid72.visits` | 3,759 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits |
-| `planner.grid72.s1` | 442 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid72.s5` | 502 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid72.s20` | 1,388 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid72.s100` | 1,209 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid72.s1000` | 218 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid73.crashes` | 26,597 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
-| `planner.grid73.share` | 33.8% | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: as a share of all of them |
-| `planner.grid73.visits` | 5,046 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits |
-| `planner.grid73.s1` | 1,770 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid73.s5` | 966 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid73.s20` | 1,016 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid73.s100` | 1,081 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid73.s1000` | 213 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid74.crashes` | 26,061 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
-| `planner.grid74.share` | 33.1% | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: as a share of all of them |
-| `planner.grid74.visits` | 6,053 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits |
-| `planner.grid74.s1` | 2,656 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid74.s5` | 1,448 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid74.s20` | 798 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid74.s100` | 947 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid74.s1000` | 204 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid75.crashes` | 27,977 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
-| `planner.grid75.share` | 35.5% | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: as a share of all of them |
-| `planner.grid75.visits` | 3,548 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits |
-| `planner.grid75.s1` | 378 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid75.s5` | 336 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid75.s20` | 1,330 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid75.s100` | 1,280 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid75.s1000` | 224 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid76.crashes` | 27,393 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
-| `planner.grid76.share` | 34.8% | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: as a share of all of them |
-| `planner.grid76.visits` | 5,007 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits |
-| `planner.grid76.s1` | 1,771 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid76.s5` | 967 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid76.s20` | 941 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid76.s100` | 1,112 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid76.s1000` | 216 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid77.crashes` | 26,777 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
-| `planner.grid77.share` | 34.0% | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: as a share of all of them |
-| `planner.grid77.visits` | 6,048 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits |
-| `planner.grid77.s1` | 2,656 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid77.s5` | 1,448 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid77.s20` | 797 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid77.s100` | 939 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid77.s1000` | 208 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
-| `planner.grid78.crashes` | 29,778 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: crash records that happened at companies visited |
-| `planner.grid78.share` | 37.8% | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: as a share of all of them |
-| `planner.grid78.visits` | 3,321 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits |
-| `planner.grid78.s1` | 313 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
-| `planner.grid78.s5` | 171 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
-| `planner.grid78.s20` | 1,250 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
-| `planner.grid78.s100` | 1,355 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
-| `planner.grid78.s1000` | 232 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
-| `planner.grid79.crashes` | 28,721 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: crash records that happened at companies visited |
-| `planner.grid79.share` | 36.5% | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: as a share of all of them |
-| `planner.grid79.visits` | 4,967 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits |
-| `planner.grid79.s1` | 1,770 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
-| `planner.grid79.s5` | 966 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
-| `planner.grid79.s20` | 874 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
-| `planner.grid79.s100` | 1,138 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
-| `planner.grid79.s1000` | 219 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
-| `planner.grid80.crashes` | 27,901 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: crash records that happened at companies visited |
-| `planner.grid80.share` | 35.4% | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: as a share of all of them |
-| `planner.grid80.visits` | 6,047 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits |
-| `planner.grid80.s1` | 2,655 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
-| `planner.grid80.s5` | 1,448 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
-| `planner.grid80.s20` | 797 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
-| `planner.grid80.s100` | 939 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
-| `planner.grid80.s1000` | 208 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.best.s1` | 1,150 | The starting plan: visits to companies with 1 to 4 trucks |
+| `planner.best.s5` | 812 | The starting plan: visits to companies with 5 to 19 trucks |
+| `planner.best.s20` | 1,152 | The starting plan: visits to companies with 20 to 99 trucks |
+| `planner.best.s100` | 1,515 | The starting plan: visits to companies with 100 to 999 trucks |
+| `planner.best.s1000` | 276 | The starting plan: visits to companies with 1,000 or more trucks |
+| `planner.best.states_full` | 26 | States at their limit in the starting plan |
+| `planner.list_current.visits` | 8,300 | Down the government's list: visits |
+| `planner.list_current.expected` | 13,266 | Down the government's list: crash records expected at companies visited |
+| `planner.list_current.crashes` | 13,956 | Down the government's list: crash records that happened there |
+| `planner.list_current.share` | 17.7% | Down the government's list: the same as a share of all later crash records |
+| `planner.list_current.against` | 53.0% | Down the government's list: expected crashes against the starting plan |
+| `planner.list_current.s1` | 5,407 | Down the government's list: visits to companies with 1 to 4 trucks |
+| `planner.list_current.s5` | 1,657 | Down the government's list: visits to companies with 5 to 19 trucks |
+| `planner.list_current.s20` | 718 | Down the government's list: visits to companies with 20 to 99 trucks |
+| `planner.list_current.s100` | 345 | Down the government's list: visits to companies with 100 to 999 trucks |
+| `planner.list_current.s1000` | 173 | Down the government's list: visits to companies with 1,000 or more trucks |
+| `planner.list_current_biggest.visits` | 5,383 | Companies the government's score flags, by trucks per hour: visits |
+| `planner.list_current_biggest.expected` | 19,208 | Companies the government's score flags, by trucks per hour: crash records expected at companies visited |
+| `planner.list_current_biggest.crashes` | 20,664 | Companies the government's score flags, by trucks per hour: crash records that happened there |
+| `planner.list_current_biggest.share` | 26.2% | Companies the government's score flags, by trucks per hour: the same as a share of all later crash records |
+| `planner.list_current_biggest.against` | 31.9% | Companies the government's score flags, by trucks per hour: expected crashes against the starting plan |
+| `planner.list_current_biggest.s1` | 1,150 | Companies the government's score flags, by trucks per hour: visits to companies with 1 to 4 trucks |
+| `planner.list_current_biggest.s5` | 813 | Companies the government's score flags, by trucks per hour: visits to companies with 5 to 19 trucks |
+| `planner.list_current_biggest.s20` | 2,088 | Companies the government's score flags, by trucks per hour: visits to companies with 20 to 99 trucks |
+| `planner.list_current_biggest.s100` | 1,159 | Companies the government's score flags, by trucks per hour: visits to companies with 100 to 999 trucks |
+| `planner.list_current_biggest.s1000` | 173 | Companies the government's score flags, by trucks per hour: visits to companies with 1,000 or more trucks |
+| `planner.list_biggest.visits` | 4,667 | The biggest fleets, by trucks per hour, with no score: visits |
+| `planner.list_biggest.expected` | 21,223 | The biggest fleets, by trucks per hour, with no score: crash records expected at companies visited |
+| `planner.list_biggest.crashes` | 22,691 | The biggest fleets, by trucks per hour, with no score: crash records that happened there |
+| `planner.list_biggest.share` | 28.8% | The biggest fleets, by trucks per hour, with no score: the same as a share of all later crash records |
+| `planner.list_biggest.against` | 24.8% | The biggest fleets, by trucks per hour, with no score: expected crashes against the starting plan |
+| `planner.list_biggest.s1` | 1,150 | The biggest fleets, by trucks per hour, with no score: visits to companies with 1 to 4 trucks |
+| `planner.list_biggest.s5` | 812 | The biggest fleets, by trucks per hour, with no score: visits to companies with 5 to 19 trucks |
+| `planner.list_biggest.s20` | 692 | The biggest fleets, by trucks per hour, with no score: visits to companies with 20 to 99 trucks |
+| `planner.list_biggest.s100` | 1,683 | The biggest fleets, by trucks per hour, with no score: visits to companies with 100 to 999 trucks |
+| `planner.list_biggest.s1000` | 330 | The biggest fleets, by trucks per hour, with no score: visits to companies with 1,000 or more trucks |
+| `planner.list_approved.visits` | 8,369 | Down the approved version's list: visits |
+| `planner.list_approved.expected` | 12,371 | Down the approved version's list: crash records expected at companies visited |
+| `planner.list_approved.crashes` | 12,887 | Down the approved version's list: crash records that happened there |
+| `planner.list_approved.share` | 16.4% | Down the approved version's list: the same as a share of all later crash records |
+| `planner.list_approved.against` | 56.1% | Down the approved version's list: expected crashes against the starting plan |
+| `planner.list_approved.s1` | 5,608 | Down the approved version's list: visits to companies with 1 to 4 trucks |
+| `planner.list_approved.s5` | 1,548 | Down the approved version's list: visits to companies with 5 to 19 trucks |
+| `planner.list_approved.s20` | 695 | Down the approved version's list: visits to companies with 20 to 99 trucks |
+| `planner.list_approved.s100` | 345 | Down the approved version's list: visits to companies with 100 to 999 trucks |
+| `planner.list_approved.s1000` | 173 | Down the approved version's list: visits to companies with 1,000 or more trucks |
+| `planner.list_simple.visits` | 5,040 | Down the simple rule's list, by crashes per hour: visits |
+| `planner.list_simple.expected` | 26,270 | Down the simple rule's list, by crashes per hour: crash records expected at companies visited |
+| `planner.list_simple.crashes` | 28,355 | Down the simple rule's list, by crashes per hour: crash records that happened there |
+| `planner.list_simple.share` | 36.0% | Down the simple rule's list, by crashes per hour: the same as a share of all later crash records |
+| `planner.list_simple.against` | 6.9% | Down the simple rule's list, by crashes per hour: expected crashes against the starting plan |
+| `planner.list_simple.s1` | 1,150 | Down the simple rule's list, by crashes per hour: visits to companies with 1 to 4 trucks |
+| `planner.list_simple.s5` | 813 | Down the simple rule's list, by crashes per hour: visits to companies with 5 to 19 trucks |
+| `planner.list_simple.s20` | 1,428 | Down the simple rule's list, by crashes per hour: visits to companies with 20 to 99 trucks |
+| `planner.list_simple.s100` | 1,397 | Down the simple rule's list, by crashes per hour: visits to companies with 100 to 999 trucks |
+| `planner.list_simple.s1000` | 252 | Down the simple rule's list, by crashes per hour: visits to companies with 1,000 or more trucks |
+| `planner.list_trees_rate.visits` | 8,783 | Down the model's list, by crashes per truck: visits |
+| `planner.list_trees_rate.expected` | 16,729 | Down the model's list, by crashes per truck: crash records expected at companies visited |
+| `planner.list_trees_rate.crashes` | 17,471 | Down the model's list, by crashes per truck: crash records that happened there |
+| `planner.list_trees_rate.share` | 22.2% | Down the model's list, by crashes per truck: the same as a share of all later crash records |
+| `planner.list_trees_rate.against` | 40.7% | Down the model's list, by crashes per truck: expected crashes against the starting plan |
+| `planner.list_trees_rate.s1` | 6,849 | Down the model's list, by crashes per truck: visits to companies with 1 to 4 trucks |
+| `planner.list_trees_rate.s5` | 841 | Down the model's list, by crashes per truck: visits to companies with 5 to 19 trucks |
+| `planner.list_trees_rate.s20` | 575 | Down the model's list, by crashes per truck: visits to companies with 20 to 99 trucks |
+| `planner.list_trees_rate.s100` | 345 | Down the model's list, by crashes per truck: visits to companies with 100 to 999 trucks |
+| `planner.list_trees_rate.s1000` | 173 | Down the model's list, by crashes per truck: visits to companies with 1,000 or more trucks |
+| `planner.list_trees_total.visits` | 4,766 | Down the model's list, by crashes per company: visits |
+| `planner.list_trees_total.expected` | 27,409 | Down the model's list, by crashes per company: crash records expected at companies visited |
+| `planner.list_trees_total.crashes` | 28,918 | Down the model's list, by crashes per company: crash records that happened there |
+| `planner.list_trees_total.share` | 36.7% | Down the model's list, by crashes per company: the same as a share of all later crash records |
+| `planner.list_trees_total.against` | 2.8% | Down the model's list, by crashes per company: expected crashes against the starting plan |
+| `planner.list_trees_total.s1` | 1,151 | Down the model's list, by crashes per company: visits to companies with 1 to 4 trucks |
+| `planner.list_trees_total.s5` | 812 | Down the model's list, by crashes per company: visits to companies with 5 to 19 trucks |
+| `planner.list_trees_total.s20` | 870 | Down the model's list, by crashes per company: visits to companies with 20 to 99 trucks |
+| `planner.list_trees_total.s100` | 1,630 | Down the model's list, by crashes per company: visits to companies with 100 to 999 trucks |
+| `planner.list_trees_total.s1000` | 303 | Down the model's list, by crashes per company: visits to companies with 1,000 or more trucks |
+| `planner.list_trees_per_hour.visits` | 5,019 | Down the model's list, by crashes per hour: visits |
+| `planner.list_trees_per_hour.expected` | 27,659 | Down the model's list, by crashes per hour: crash records expected at companies visited |
+| `planner.list_trees_per_hour.crashes` | 29,381 | Down the model's list, by crashes per hour: crash records that happened there |
+| `planner.list_trees_per_hour.share` | 37.3% | Down the model's list, by crashes per hour: the same as a share of all later crash records |
+| `planner.list_trees_per_hour.against` | 2.0% | Down the model's list, by crashes per hour: expected crashes against the starting plan |
+| `planner.list_trees_per_hour.s1` | 1,151 | Down the model's list, by crashes per hour: visits to companies with 1 to 4 trucks |
+| `planner.list_trees_per_hour.s5` | 812 | Down the model's list, by crashes per hour: visits to companies with 5 to 19 trucks |
+| `planner.list_trees_per_hour.s20` | 1,380 | Down the model's list, by crashes per hour: visits to companies with 20 to 99 trucks |
+| `planner.list_trees_per_hour.s100` | 1,422 | Down the model's list, by crashes per hour: visits to companies with 100 to 999 trucks |
+| `planner.list_trees_per_hour.s1000` | 254 | Down the model's list, by crashes per hour: visits to companies with 1,000 or more trucks |
+| `planner.without_states.visits` | 4,878 | With no state limits: visits |
+| `planner.without_states.expected` | 29,540 | With no state limits: crash records expected at companies visited |
+| `planner.without_states.crashes` | 31,459 | With no state limits: crash records that happened there |
+| `planner.without_states.share` | 40.0% | With no state limits: the same as a share of all later crash records |
+| `planner.without_states.against` | 4.7% | With no state limits: expected crashes against the starting plan |
+| `planner.without_states.s1` | 1,150 | With no state limits: visits to companies with 1 to 4 trucks |
+| `planner.without_states.s5` | 812 | With no state limits: visits to companies with 5 to 19 trucks |
+| `planner.without_states.s20` | 1,058 | With no state limits: visits to companies with 20 to 99 trucks |
+| `planner.without_states.s100` | 1,593 | With no state limits: visits to companies with 100 to 999 trucks |
+| `planner.without_states.s1000` | 265 | With no state limits: visits to companies with 1,000 or more trucks |
+| `planner.without_floor.visits` | 4,090 | With no fleet-size floor: visits |
+| `planner.without_floor.expected` | 28,740 | With no fleet-size floor: crash records expected at companies visited |
+| `planner.without_floor.crashes` | 30,579 | With no fleet-size floor: crash records that happened there |
+| `planner.without_floor.share` | 38.8% | With no fleet-size floor: the same as a share of all later crash records |
+| `planner.without_floor.against` | 1.9% | With no fleet-size floor: expected crashes against the starting plan |
+| `planner.without_floor.s1` | 165 | With no fleet-size floor: visits to companies with 1 to 4 trucks |
+| `planner.without_floor.s5` | 211 | With no fleet-size floor: visits to companies with 5 to 19 trucks |
+| `planner.without_floor.s20` | 1,727 | With no fleet-size floor: visits to companies with 20 to 99 trucks |
+| `planner.without_floor.s100` | 1,701 | With no fleet-size floor: visits to companies with 100 to 999 trucks |
+| `planner.without_floor.s1000` | 286 | With no fleet-size floor: visits to companies with 1,000 or more trucks |
+| `planner.without_either.visits` | 3,950 | With neither limit: visits |
+| `planner.without_either.expected` | 30,463 | With neither limit: crash records expected at companies visited |
+| `planner.without_either.crashes` | 32,801 | With neither limit: crash records that happened there |
+| `planner.without_either.share` | 41.7% | With neither limit: the same as a share of all later crash records |
+| `planner.without_either.against` | 8.0% | With neither limit: expected crashes against the starting plan |
+| `planner.without_either.s1` | 148 | With neither limit: visits to companies with 1 to 4 trucks |
+| `planner.without_either.s5` | 96 | With neither limit: visits to companies with 5 to 19 trucks |
+| `planner.without_either.s20` | 1,565 | With neither limit: visits to companies with 20 to 99 trucks |
+| `planner.without_either.s100` | 1,858 | With neither limit: visits to companies with 100 to 999 trucks |
+| `planner.without_either.s1000` | 283 | With neither limit: visits to companies with 1,000 or more trucks |
+| `planner.grid0.crashes` | 26,461 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
+| `planner.grid0.share` | 33.6% | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: as a share of all of them |
+| `planner.grid0.visits` | 2,981 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits |
+| `planner.grid0.s1` | 115 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid0.s5` | 169 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid0.s20` | 1,162 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid0.s100` | 1,290 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid0.s1000` | 245 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid1.crashes` | 25,969 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
+| `planner.grid1.share` | 33.0% | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: as a share of all of them |
+| `planner.grid1.visits` | 3,607 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits |
+| `planner.grid1.s1` | 863 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid1.s5` | 609 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid1.s20` | 760 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid1.s100` | 1,140 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid1.s1000` | 235 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid2.crashes` | 25,347 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
+| `planner.grid2.share` | 32.2% | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: as a share of all of them |
+| `planner.grid2.visits` | 4,049 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits |
+| `planner.grid2.s1` | 1,294 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid2.s5` | 913 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid2.s20` | 647 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid2.s100` | 970 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid2.s1000` | 225 | Visit time grows with fleet size, 75% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid3.crashes` | 27,535 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
+| `planner.grid3.share` | 35.0% | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: as a share of all of them |
+| `planner.grid3.visits` | 2,877 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits |
+| `planner.grid3.s1` | 107 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid3.s5` | 90 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid3.s20` | 1,056 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid3.s100` | 1,366 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid3.s1000` | 258 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid4.crashes` | 26,730 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
+| `planner.grid4.share` | 34.0% | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: as a share of all of them |
+| `planner.grid4.visits` | 3,554 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits |
+| `planner.grid4.s1` | 863 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid4.s5` | 609 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid4.s20` | 654 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid4.s100` | 1,180 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid4.s1000` | 248 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid5.crashes` | 26,000 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
+| `planner.grid5.share` | 33.0% | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: as a share of all of them |
+| `planner.grid5.visits` | 4,044 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits |
+| `planner.grid5.s1` | 1,294 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid5.s5` | 913 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid5.s20` | 648 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid5.s100` | 957 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid5.s1000` | 232 | Visit time grows with fleet size, 75% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid6.crashes` | 29,507 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: crash records that happened at companies visited |
+| `planner.grid6.share` | 37.5% | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: as a share of all of them |
+| `planner.grid6.visits` | 2,789 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits |
+| `planner.grid6.s1` | 104 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid6.s5` | 50 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid6.s20` | 901 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid6.s100` | 1,475 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid6.s1000` | 259 | Visit time grows with fleet size, 75% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid7.crashes` | 28,162 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: crash records that happened at companies visited |
+| `planner.grid7.share` | 35.8% | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: as a share of all of them |
+| `planner.grid7.visits` | 3,536 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits |
+| `planner.grid7.s1` | 863 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid7.s5` | 609 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid7.s20` | 594 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid7.s100` | 1,228 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid7.s1000` | 242 | Visit time grows with fleet size, 75% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid8.crashes` | 27,161 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: crash records that happened at companies visited |
+| `planner.grid8.share` | 34.5% | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: as a share of all of them |
+| `planner.grid8.visits` | 4,045 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits |
+| `planner.grid8.s1` | 1,294 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid8.s5` | 913 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid8.s20` | 648 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid8.s100` | 959 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid8.s1000` | 231 | Visit time grows with fleet size, 75% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid9.crashes` | 29,492 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
+| `planner.grid9.share` | 37.5% | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: as a share of all of them |
+| `planner.grid9.visits` | 4,241 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits |
+| `planner.grid9.s1` | 188 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid9.s5` | 354 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid9.s20` | 1,828 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid9.s100` | 1,600 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid9.s1000` | 271 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid10.crashes` | 29,137 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
+| `planner.grid10.share` | 37.0% | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: as a share of all of them |
+| `planner.grid10.visits` | 4,962 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits |
+| `planner.grid10.s1` | 1,150 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid10.s5` | 812 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid10.s20` | 1,275 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid10.s100` | 1,459 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid10.s1000` | 266 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid11.crashes` | 28,548 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
+| `planner.grid11.share` | 36.3% | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: as a share of all of them |
+| `planner.grid11.visits` | 5,469 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits |
+| `planner.grid11.s1` | 1,725 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid11.s5` | 1,218 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid11.s20` | 930 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid11.s100` | 1,339 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid11.s1000` | 257 | Visit time grows with fleet size, 100% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid12.crashes` | 30,579 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
+| `planner.grid12.share` | 38.8% | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: as a share of all of them |
+| `planner.grid12.visits` | 4,090 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits |
+| `planner.grid12.s1` | 165 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid12.s5` | 211 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid12.s20` | 1,727 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid12.s100` | 1,701 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid12.s1000` | 286 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid13.crashes` | 29,872 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
+| `planner.grid13.share` | 37.9% | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: as a share of all of them |
+| `planner.grid13.visits` | 4,905 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits |
+| `planner.grid13.s1` | 1,150 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid13.s5` | 812 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid13.s20` | 1,152 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid13.s100` | 1,515 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid13.s1000` | 276 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid14.crashes` | 29,224 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
+| `planner.grid14.share` | 37.1% | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: as a share of all of them |
+| `planner.grid14.visits` | 5,441 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits |
+| `planner.grid14.s1` | 1,725 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid14.s5` | 1,219 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid14.s20` | 863 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid14.s100` | 1,373 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid14.s1000` | 261 | Visit time grows with fleet size, 100% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid15.crashes` | 32,801 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: crash records that happened at companies visited |
+| `planner.grid15.share` | 41.7% | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: as a share of all of them |
+| `planner.grid15.visits` | 3,950 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits |
+| `planner.grid15.s1` | 148 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid15.s5` | 96 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid15.s20` | 1,565 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid15.s100` | 1,858 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid15.s1000` | 283 | Visit time grows with fleet size, 100% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid16.crashes` | 31,459 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: crash records that happened at companies visited |
+| `planner.grid16.share` | 40.0% | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: as a share of all of them |
+| `planner.grid16.visits` | 4,878 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits |
+| `planner.grid16.s1` | 1,150 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid16.s5` | 812 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid16.s20` | 1,058 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid16.s100` | 1,593 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid16.s1000` | 265 | Visit time grows with fleet size, 100% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid17.crashes` | 30,445 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: crash records that happened at companies visited |
+| `planner.grid17.share` | 38.7% | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: as a share of all of them |
+| `planner.grid17.visits` | 5,446 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits |
+| `planner.grid17.s1` | 1,725 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid17.s5` | 1,218 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid17.s20` | 863 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid17.s100` | 1,385 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid17.s1000` | 255 | Visit time grows with fleet size, 100% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid18.crashes` | 31,917 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
+| `planner.grid18.share` | 40.5% | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: as a share of all of them |
+| `planner.grid18.visits` | 5,569 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits |
+| `planner.grid18.s1` | 283 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid18.s5` | 661 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid18.s20` | 2,433 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid18.s100` | 1,902 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid18.s1000` | 290 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid19.crashes` | 31,544 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
+| `planner.grid19.share` | 40.1% | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: as a share of all of them |
+| `planner.grid19.visits` | 6,375 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits |
+| `planner.grid19.s1` | 1,437 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid19.s5` | 1,015 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid19.s20` | 1,900 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid19.s100` | 1,740 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid19.s1000` | 283 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid20.crashes` | 31,100 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
+| `planner.grid20.share` | 39.5% | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: as a share of all of them |
+| `planner.grid20.visits` | 6,977 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits |
+| `planner.grid20.s1` | 2,157 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid20.s5` | 1,522 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid20.s20` | 1,406 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid20.s100` | 1,613 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid20.s1000` | 279 | Visit time grows with fleet size, 125% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid21.crashes` | 33,022 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
+| `planner.grid21.share` | 41.9% | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: as a share of all of them |
+| `planner.grid21.visits` | 5,402 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits |
+| `planner.grid21.s1` | 246 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid21.s5` | 421 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid21.s20` | 2,433 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid21.s100` | 2,006 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid21.s1000` | 296 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid22.crashes` | 32,479 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
+| `planner.grid22.share` | 41.3% | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: as a share of all of them |
+| `planner.grid22.visits` | 6,312 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits |
+| `planner.grid22.s1` | 1,437 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid22.s5` | 1,015 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid22.s20` | 1,755 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid22.s100` | 1,815 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid22.s1000` | 290 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid23.crashes` | 31,835 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
+| `planner.grid23.share` | 40.4% | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: as a share of all of them |
+| `planner.grid23.visits` | 6,946 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits |
+| `planner.grid23.s1` | 2,156 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid23.s5` | 1,522 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid23.s20` | 1,333 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid23.s100` | 1,653 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid23.s1000` | 282 | Visit time grows with fleet size, 125% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid24.crashes` | 35,495 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: crash records that happened at companies visited |
+| `planner.grid24.share` | 45.1% | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: as a share of all of them |
+| `planner.grid24.visits` | 5,169 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits |
+| `planner.grid24.s1` | 189 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid24.s5` | 170 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid24.s20` | 2,332 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid24.s100` | 2,174 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid24.s1000` | 304 | Visit time grows with fleet size, 125% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid25.crashes` | 34,267 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: crash records that happened at companies visited |
+| `planner.grid25.share` | 43.5% | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: as a share of all of them |
+| `planner.grid25.visits` | 6,267 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits |
+| `planner.grid25.s1` | 1,437 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid25.s5` | 1,015 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid25.s20` | 1,635 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid25.s100` | 1,893 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid25.s1000` | 287 | Visit time grows with fleet size, 125% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid26.crashes` | 33,269 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: crash records that happened at companies visited |
+| `planner.grid26.share` | 42.3% | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: as a share of all of them |
+| `planner.grid26.visits` | 6,926 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits |
+| `planner.grid26.s1` | 2,156 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid26.s5` | 1,522 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid26.s20` | 1,263 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid26.s100` | 1,711 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid26.s1000` | 274 | Visit time grows with fleet size, 125% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid27.crashes` | 34,755 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
+| `planner.grid27.share` | 44.1% | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: as a share of all of them |
+| `planner.grid27.visits` | 6,099 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits |
+| `planner.grid27.s1` | 61 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid27.s5` | 230 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid27.s20` | 2,611 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid27.s100` | 2,830 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid27.s1000` | 367 | Visit time the same for everyone, 75% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid28.crashes` | 34,246 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
+| `planner.grid28.share` | 43.5% | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: as a share of all of them |
+| `planner.grid28.visits` | 6,099 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits |
+| `planner.grid28.s1` | 613 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid28.s5` | 613 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid28.s20` | 1,840 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid28.s100` | 2,669 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid28.s1000` | 364 | Visit time the same for everyone, 75% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid29.crashes` | 33,683 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
+| `planner.grid29.share` | 42.8% | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: as a share of all of them |
+| `planner.grid29.visits` | 6,099 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits |
+| `planner.grid29.s1` | 920 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid29.s5` | 920 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid29.s20` | 1,389 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid29.s100` | 2,509 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid29.s1000` | 361 | Visit time the same for everyone, 75% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid30.crashes` | 35,784 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
+| `planner.grid30.share` | 45.5% | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: as a share of all of them |
+| `planner.grid30.visits` | 6,128 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits |
+| `planner.grid30.s1` | 59 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid30.s5` | 115 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid30.s20` | 2,598 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid30.s100` | 2,982 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid30.s1000` | 374 | Visit time the same for everyone, 75% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid31.crashes` | 35,026 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
+| `planner.grid31.share` | 44.5% | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: as a share of all of them |
+| `planner.grid31.visits` | 6,128 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits |
+| `planner.grid31.s1` | 613 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid31.s5` | 613 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid31.s20` | 1,776 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid31.s100` | 2,756 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid31.s1000` | 370 | Visit time the same for everyone, 75% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid32.crashes` | 34,312 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
+| `planner.grid32.share` | 43.6% | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: as a share of all of them |
+| `planner.grid32.visits` | 6,128 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits |
+| `planner.grid32.s1` | 920 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid32.s5` | 920 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid32.s20` | 1,342 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid32.s100` | 2,581 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid32.s1000` | 365 | Visit time the same for everyone, 75% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid33.crashes` | 37,885 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: crash records that happened at companies visited |
+| `planner.grid33.share` | 48.1% | Visit time the same for everyone, 75% of the hours, room any, floor 0%: as a share of all of them |
+| `planner.grid33.visits` | 6,128 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits |
+| `planner.grid33.s1` | 63 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid33.s5` | 57 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid33.s20` | 2,498 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid33.s100` | 3,136 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid33.s1000` | 374 | Visit time the same for everyone, 75% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid34.crashes` | 36,587 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: crash records that happened at companies visited |
+| `planner.grid34.share` | 46.5% | Visit time the same for everyone, 75% of the hours, room any, floor 10%: as a share of all of them |
+| `planner.grid34.visits` | 6,128 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits |
+| `planner.grid34.s1` | 613 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid34.s5` | 613 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid34.s20` | 1,703 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid34.s100` | 2,831 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid34.s1000` | 368 | Visit time the same for everyone, 75% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid35.crashes` | 35,666 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: crash records that happened at companies visited |
+| `planner.grid35.share` | 45.3% | Visit time the same for everyone, 75% of the hours, room any, floor 15%: as a share of all of them |
+| `planner.grid35.visits` | 6,128 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits |
+| `planner.grid35.s1` | 920 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid35.s5` | 920 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid35.s20` | 1,297 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid35.s100` | 2,628 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid35.s1000` | 363 | Visit time the same for everyone, 75% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid36.crashes` | 37,721 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
+| `planner.grid36.share` | 47.9% | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: as a share of all of them |
+| `planner.grid36.visits` | 8,145 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits |
+| `planner.grid36.s1` | 103 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid36.s5` | 585 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid36.s20` | 3,845 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid36.s100` | 3,237 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid36.s1000` | 375 | Visit time the same for everyone, 100% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid37.crashes` | 37,273 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
+| `planner.grid37.share` | 47.3% | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: as a share of all of them |
+| `planner.grid37.visits` | 8,145 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits |
+| `planner.grid37.s1` | 818 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid37.s5` | 818 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid37.s20` | 3,030 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid37.s100` | 3,105 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid37.s1000` | 374 | Visit time the same for everyone, 100% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid38.crashes` | 36,689 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
+| `planner.grid38.share` | 46.6% | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: as a share of all of them |
+| `planner.grid38.visits` | 8,145 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits |
+| `planner.grid38.s1` | 1,226 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid38.s5` | 1,226 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid38.s20` | 2,372 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid38.s100` | 2,948 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid38.s1000` | 373 | Visit time the same for everyone, 100% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid39.crashes` | 38,792 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
+| `planner.grid39.share` | 49.3% | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: as a share of all of them |
+| `planner.grid39.visits` | 8,171 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits |
+| `planner.grid39.s1` | 93 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid39.s5` | 308 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid39.s20` | 4,001 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid39.s100` | 3,389 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid39.s1000` | 380 | Visit time the same for everyone, 100% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid40.crashes` | 38,019 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
+| `planner.grid40.share` | 48.3% | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: as a share of all of them |
+| `planner.grid40.visits` | 8,171 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits |
+| `planner.grid40.s1` | 818 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid40.s5` | 818 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid40.s20` | 2,986 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid40.s100` | 3,172 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid40.s1000` | 377 | Visit time the same for everyone, 100% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid41.crashes` | 37,392 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
+| `planner.grid41.share` | 47.5% | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: as a share of all of them |
+| `planner.grid41.visits` | 8,171 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits |
+| `planner.grid41.s1` | 1,226 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid41.s5` | 1,226 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid41.s20` | 2,336 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid41.s100` | 3,008 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid41.s1000` | 375 | Visit time the same for everyone, 100% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid42.crashes` | 40,967 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: crash records that happened at companies visited |
+| `planner.grid42.share` | 52.0% | Visit time the same for everyone, 100% of the hours, room any, floor 0%: as a share of all of them |
+| `planner.grid42.visits` | 8,171 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits |
+| `planner.grid42.s1` | 95 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid42.s5` | 134 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid42.s20` | 4,030 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid42.s100` | 3,531 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid42.s1000` | 381 | Visit time the same for everyone, 100% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid43.crashes` | 39,753 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: crash records that happened at companies visited |
+| `planner.grid43.share` | 50.5% | Visit time the same for everyone, 100% of the hours, room any, floor 10%: as a share of all of them |
+| `planner.grid43.visits` | 8,171 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits |
+| `planner.grid43.s1` | 818 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid43.s5` | 818 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid43.s20` | 2,883 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid43.s100` | 3,273 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid43.s1000` | 379 | Visit time the same for everyone, 100% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid44.crashes` | 38,774 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: crash records that happened at companies visited |
+| `planner.grid44.share` | 49.3% | Visit time the same for everyone, 100% of the hours, room any, floor 15%: as a share of all of them |
+| `planner.grid44.visits` | 8,171 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits |
+| `planner.grid44.s1` | 1,226 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid44.s5` | 1,226 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid44.s20` | 2,287 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid44.s100` | 3,059 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid44.s1000` | 373 | Visit time the same for everyone, 100% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid45.crashes` | 40,096 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
+| `planner.grid45.share` | 50.9% | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: as a share of all of them |
+| `planner.grid45.visits` | 10,190 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits |
+| `planner.grid45.s1` | 174 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid45.s5` | 1,052 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid45.s20` | 5,051 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid45.s100` | 3,532 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid45.s1000` | 381 | Visit time the same for everyone, 125% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid46.crashes` | 39,775 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
+| `planner.grid46.share` | 50.5% | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: as a share of all of them |
+| `planner.grid46.visits` | 10,190 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits |
+| `planner.grid46.s1` | 1,022 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid46.s5` | 1,022 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid46.s20` | 4,327 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid46.s100` | 3,440 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid46.s1000` | 379 | Visit time the same for everyone, 125% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid47.crashes` | 39,214 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
+| `planner.grid47.share` | 49.8% | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: as a share of all of them |
+| `planner.grid47.visits` | 10,190 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits |
+| `planner.grid47.s1` | 1,533 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid47.s5` | 1,533 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid47.s20` | 3,462 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid47.s100` | 3,285 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid47.s1000` | 377 | Visit time the same for everyone, 125% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid48.crashes` | 41,187 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
+| `planner.grid48.share` | 52.3% | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: as a share of all of them |
+| `planner.grid48.visits` | 10,214 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits |
+| `planner.grid48.s1` | 144 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid48.s5` | 683 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid48.s20` | 5,321 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid48.s100` | 3,684 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid48.s1000` | 382 | Visit time the same for everyone, 125% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid49.crashes` | 40,596 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
+| `planner.grid49.share` | 51.6% | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: as a share of all of them |
+| `planner.grid49.visits` | 10,214 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits |
+| `planner.grid49.s1` | 1,022 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid49.s5` | 1,022 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid49.s20` | 4,282 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid49.s100` | 3,507 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid49.s1000` | 381 | Visit time the same for everyone, 125% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid50.crashes` | 39,926 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
+| `planner.grid50.share` | 50.7% | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: as a share of all of them |
+| `planner.grid50.visits` | 10,214 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits |
+| `planner.grid50.s1` | 1,533 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid50.s5` | 1,533 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid50.s20` | 3,438 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid50.s100` | 3,331 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid50.s1000` | 379 | Visit time the same for everyone, 125% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid51.crashes` | 43,494 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: crash records that happened at companies visited |
+| `planner.grid51.share` | 55.2% | Visit time the same for everyone, 125% of the hours, room any, floor 0%: as a share of all of them |
+| `planner.grid51.visits` | 10,214 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits |
+| `planner.grid51.s1` | 138 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid51.s5` | 282 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid51.s20` | 5,564 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid51.s100` | 3,846 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid51.s1000` | 384 | Visit time the same for everyone, 125% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid52.crashes` | 42,356 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: crash records that happened at companies visited |
+| `planner.grid52.share` | 53.8% | Visit time the same for everyone, 125% of the hours, room any, floor 10%: as a share of all of them |
+| `planner.grid52.visits` | 10,214 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits |
+| `planner.grid52.s1` | 1,022 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid52.s5` | 1,022 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid52.s20` | 4,213 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid52.s100` | 3,576 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid52.s1000` | 381 | Visit time the same for everyone, 125% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid53.crashes` | 41,433 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: crash records that happened at companies visited |
+| `planner.grid53.share` | 52.6% | Visit time the same for everyone, 125% of the hours, room any, floor 15%: as a share of all of them |
+| `planner.grid53.visits` | 10,214 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits |
+| `planner.grid53.s1` | 1,533 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid53.s5` | 1,533 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid53.s20` | 3,387 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid53.s100` | 3,381 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid53.s1000` | 380 | Visit time the same for everyone, 125% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid54.crashes` | 19,179 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
+| `planner.grid54.share` | 24.4% | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: as a share of all of them |
+| `planner.grid54.visits` | 1,537 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits |
+| `planner.grid54.s1` | 171 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid54.s5` | 121 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid54.s20` | 485 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid54.s100` | 607 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid54.s1000` | 153 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid55.crashes` | 18,929 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
+| `planner.grid55.share` | 24.0% | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: as a share of all of them |
+| `planner.grid55.visits` | 2,290 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits |
+| `planner.grid55.s1` | 863 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid55.s5` | 471 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid55.s20` | 295 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid55.s100` | 512 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid55.s1000` | 149 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid56.crashes` | 18,404 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
+| `planner.grid56.share` | 23.4% | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: as a share of all of them |
+| `planner.grid56.visits` | 2,891 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits |
+| `planner.grid56.s1` | 1,294 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid56.s5` | 706 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid56.s20` | 389 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid56.s100` | 364 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid56.s1000` | 138 | Visit time grows twice as fast, 75% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid57.crashes` | 20,197 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
+| `planner.grid57.share` | 25.7% | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: as a share of all of them |
+| `planner.grid57.visits` | 1,437 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits |
+| `planner.grid57.s1` | 166 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid57.s5` | 70 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid57.s20` | 405 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid57.s100` | 629 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid57.s1000` | 167 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid58.crashes` | 19,636 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
+| `planner.grid58.share` | 24.9% | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: as a share of all of them |
+| `planner.grid58.visits` | 2,266 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits |
+| `planner.grid58.s1` | 864 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid58.s5` | 471 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid58.s20` | 259 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid58.s100` | 517 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid58.s1000` | 155 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid59.crashes` | 18,983 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
+| `planner.grid59.share` | 24.1% | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: as a share of all of them |
+| `planner.grid59.visits` | 2,885 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits |
+| `planner.grid59.s1` | 1,294 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid59.s5` | 707 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid59.s20` | 388 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid59.s100` | 353 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid59.s1000` | 143 | Visit time grows twice as fast, 75% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid60.crashes` | 22,297 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: crash records that happened at companies visited |
+| `planner.grid60.share` | 28.3% | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: as a share of all of them |
+| `planner.grid60.visits` | 1,308 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits |
+| `planner.grid60.s1` | 138 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid60.s5` | 43 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid60.s20` | 282 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid60.s100` | 662 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid60.s1000` | 183 | Visit time grows twice as fast, 75% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid61.crashes` | 21,309 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: crash records that happened at companies visited |
+| `planner.grid61.share` | 27.1% | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: as a share of all of them |
+| `planner.grid61.visits` | 2,245 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits |
+| `planner.grid61.s1` | 864 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid61.s5` | 471 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid61.s20` | 259 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid61.s100` | 482 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid61.s1000` | 169 | Visit time grows twice as fast, 75% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid62.crashes` | 20,293 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: crash records that happened at companies visited |
+| `planner.grid62.share` | 25.8% | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: as a share of all of them |
+| `planner.grid62.visits` | 2,873 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits |
+| `planner.grid62.s1` | 1,294 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid62.s5` | 707 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid62.s20` | 388 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid62.s100` | 333 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid62.s1000` | 151 | Visit time grows twice as fast, 75% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid63.crashes` | 21,959 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
+| `planner.grid63.share` | 27.9% | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: as a share of all of them |
+| `planner.grid63.visits` | 2,213 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits |
+| `planner.grid63.s1` | 255 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid63.s5` | 211 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid63.s20` | 771 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid63.s100` | 800 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid63.s1000` | 176 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid64.crashes` | 21,697 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
+| `planner.grid64.share` | 27.6% | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: as a share of all of them |
+| `planner.grid64.visits` | 3,145 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits |
+| `planner.grid64.s1` | 1,150 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid64.s5` | 627 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid64.s20` | 497 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid64.s100` | 699 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid64.s1000` | 172 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid65.crashes` | 21,120 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
+| `planner.grid65.share` | 26.8% | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: as a share of all of them |
+| `planner.grid65.visits` | 3,890 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits |
+| `planner.grid65.s1` | 1,725 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid65.s5` | 941 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid65.s20` | 518 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid65.s100` | 546 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid65.s1000` | 160 | Visit time grows twice as fast, 100% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid66.crashes` | 22,927 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
+| `planner.grid66.share` | 29.1% | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: as a share of all of them |
+| `planner.grid66.visits` | 2,061 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits |
+| `planner.grid66.s1` | 233 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid66.s5` | 130 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid66.s20` | 656 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid66.s100` | 853 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid66.s1000` | 189 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid67.crashes` | 22,438 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
+| `planner.grid67.share` | 28.5% | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: as a share of all of them |
+| `planner.grid67.visits` | 3,095 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits |
+| `planner.grid67.s1` | 1,150 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid67.s5` | 628 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid67.s20` | 416 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid67.s100` | 721 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid67.s1000` | 180 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid68.crashes` | 21,927 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
+| `planner.grid68.share` | 27.9% | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: as a share of all of them |
+| `planner.grid68.visits` | 3,890 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits |
+| `planner.grid68.s1` | 1,726 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid68.s5` | 941 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid68.s20` | 519 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid68.s100` | 542 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid68.s1000` | 162 | Visit time grows twice as fast, 100% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid69.crashes` | 25,044 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: crash records that happened at companies visited |
+| `planner.grid69.share` | 31.8% | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: as a share of all of them |
+| `planner.grid69.visits` | 1,888 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits |
+| `planner.grid69.s1` | 181 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid69.s5` | 62 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid69.s20` | 542 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid69.s100` | 899 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid69.s1000` | 204 | Visit time grows twice as fast, 100% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid70.crashes` | 23,984 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: crash records that happened at companies visited |
+| `planner.grid70.share` | 30.5% | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: as a share of all of them |
+| `planner.grid70.visits` | 3,045 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits |
+| `planner.grid70.s1` | 1,150 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid70.s5` | 628 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid70.s20` | 346 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid70.s100` | 731 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid70.s1000` | 190 | Visit time grows twice as fast, 100% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid71.crashes` | 23,201 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: crash records that happened at companies visited |
+| `planner.grid71.share` | 29.5% | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: as a share of all of them |
+| `planner.grid71.visits` | 3,873 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits |
+| `planner.grid71.s1` | 1,726 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid71.s5` | 941 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid71.s20` | 518 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid71.s100` | 515 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid71.s1000` | 173 | Visit time grows twice as fast, 100% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid72.crashes` | 24,208 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: crash records that happened at companies visited |
+| `planner.grid72.share` | 30.8% | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: as a share of all of them |
+| `planner.grid72.visits` | 2,938 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits |
+| `planner.grid72.s1` | 341 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid72.s5` | 357 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid72.s20` | 1,060 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid72.s100` | 984 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid72.s1000` | 196 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid73.crashes` | 23,899 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: crash records that happened at companies visited |
+| `planner.grid73.share` | 30.4% | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: as a share of all of them |
+| `planner.grid73.visits` | 4,033 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits |
+| `planner.grid73.s1` | 1,437 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid73.s5` | 785 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid73.s20` | 744 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid73.s100` | 878 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid73.s1000` | 189 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid74.crashes` | 23,462 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: crash records that happened at companies visited |
+| `planner.grid74.share` | 29.8% | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: as a share of all of them |
+| `planner.grid74.visits` | 4,895 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits |
+| `planner.grid74.s1` | 2,156 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid74.s5` | 1,177 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid74.s20` | 647 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid74.s100` | 736 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid74.s1000` | 179 | Visit time grows twice as fast, 125% of the hours, room 0%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid75.crashes` | 25,366 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: crash records that happened at companies visited |
+| `planner.grid75.share` | 32.2% | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: as a share of all of them |
+| `planner.grid75.visits` | 2,752 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits |
+| `planner.grid75.s1` | 309 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid75.s5` | 225 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid75.s20` | 960 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid75.s100` | 1,052 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid75.s1000` | 206 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid76.crashes` | 24,785 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: crash records that happened at companies visited |
+| `planner.grid76.share` | 31.5% | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: as a share of all of them |
+| `planner.grid76.visits` | 3,962 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits |
+| `planner.grid76.s1` | 1,437 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid76.s5` | 784 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid76.s20` | 628 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid76.s100` | 915 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid76.s1000` | 198 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid77.crashes` | 24,205 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: crash records that happened at companies visited |
+| `planner.grid77.share` | 30.7% | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: as a share of all of them |
+| `planner.grid77.visits` | 4,884 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits |
+| `planner.grid77.s1` | 2,157 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid77.s5` | 1,177 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid77.s20` | 648 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid77.s100` | 714 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid77.s1000` | 188 | Visit time grows twice as fast, 125% of the hours, room 25%, floor 15%: visits to companies with 1,000 or more trucks |
+| `planner.grid78.crashes` | 27,391 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: crash records that happened at companies visited |
+| `planner.grid78.share` | 34.8% | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: as a share of all of them |
+| `planner.grid78.visits` | 2,533 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits |
+| `planner.grid78.s1` | 238 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 1 to 4 trucks |
+| `planner.grid78.s5` | 104 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 5 to 19 trucks |
+| `planner.grid78.s20` | 855 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 20 to 99 trucks |
+| `planner.grid78.s100` | 1,118 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 100 to 999 trucks |
+| `planner.grid78.s1000` | 218 | Visit time grows twice as fast, 125% of the hours, room any, floor 0%: visits to companies with 1,000 or more trucks |
+| `planner.grid79.crashes` | 26,349 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: crash records that happened at companies visited |
+| `planner.grid79.share` | 33.5% | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: as a share of all of them |
+| `planner.grid79.visits` | 3,920 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits |
+| `planner.grid79.s1` | 1,437 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 1 to 4 trucks |
+| `planner.grid79.s5` | 784 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 5 to 19 trucks |
+| `planner.grid79.s20` | 571 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 20 to 99 trucks |
+| `planner.grid79.s100` | 921 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 100 to 999 trucks |
+| `planner.grid79.s1000` | 207 | Visit time grows twice as fast, 125% of the hours, room any, floor 10%: visits to companies with 1,000 or more trucks |
+| `planner.grid80.crashes` | 25,432 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: crash records that happened at companies visited |
+| `planner.grid80.share` | 32.3% | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: as a share of all of them |
+| `planner.grid80.visits` | 4,882 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits |
+| `planner.grid80.s1` | 2,157 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 1 to 4 trucks |
+| `planner.grid80.s5` | 1,177 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 5 to 19 trucks |
+| `planner.grid80.s20` | 647 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 20 to 99 trucks |
+| `planner.grid80.s100` | 712 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 100 to 999 trucks |
+| `planner.grid80.s1000` | 189 | Visit time grows twice as fast, 125% of the hours, room any, floor 15%: visits to companies with 1,000 or more trucks |
 | `planner.settings` | 81 | Settings the planner page can show |
 | `planner.worst_gap` | 0.40% | The most any plan could still be improved, as proved by the solver |
 

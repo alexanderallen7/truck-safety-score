@@ -37,7 +37,7 @@
 
 <h2>Where the limits come from</h2>
 <ul>
-<li><b>Published:</b> {{ n("planner.done") }} investigations finished in fiscal 2026, by state, and a median of {{ n("planner.median_hours") }} hours for a full visit on site, from a field test in 2008 and 2009. Those two give the total hours.</li>
+<li><b>Published:</b> {{ n("planner.done") }} investigations finished in fiscal 2026, by state and kind. A field test in 2008 and 2009 had a median of {{ n("planner.median_hours") }} hours for a full visit on site, {{ n("planner.focused_hours") }} for a focused one and {{ n("planner.off_site_hours") }} for one done off site. Only {{ n("planner.done_full") }} were full visits. Those give the total hours, and the planner spends them all on full visits.</li>
 <li><b>My assumptions:</b> how visit time grows with fleet size, how far a state can go over last year, and the minimum for each fleet size. I didn't find published figures for any of them, so change them above and see what moves.</li>
 </ul>
 {% endblock %}

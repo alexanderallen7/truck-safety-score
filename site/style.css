@@ -20,6 +20,7 @@ a{color:inherit;text-underline-offset:.18em}
 h1{font-weight:800;font-size:clamp(1.65rem,1.1rem + 2vw,2.55rem);line-height:1.15;letter-spacing:-.012em;margin:2rem 0 1rem;max-width:23em;text-wrap:balance}
 h2{font-weight:750;font-size:1.45rem;line-height:1.25;margin:3rem 0 .6rem}
 p,li{max-width:40em}
+.under{font-size:1.2rem;font-weight:500;line-height:1.5}
 .note{color:var(--soft);font-size:.95rem}
 .standin{background:var(--approved);color:#17211b;padding:.5rem 1.25rem;font-weight:700}
 /* boxes on an inspection form share their edges */

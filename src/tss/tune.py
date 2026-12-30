@@ -137,7 +137,9 @@ def write(rows, chosen):
     for r in rows:
         gain = "starting point" if r["gain"] is None else f"{r['gain'] * 100:+.2f} ({r['low'] * 100:+.2f} to {r['high'] * 100:+.2f})"
         lines.append(f"| {r['method']} | {r['tried']} | {r['share']:.1%} | {gain} | {'yes' if r['kept'] else 'no'} |")
-    lines += ["", "What was chosen is in `src/tss/chosen.json`."]
+    lines += ["", "What was chosen is in `src/tss/chosen.json`.", "",
+              "The same list was run a second time after the main test, once two sums were rounded, and it kept a different input for",
+              "the trees. Those settings weren't used. [That run](tried_again.md) has its own page, and entry 16 of the plan says why."]
     (ROOT / "docs" / "tried.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     (ROOT / "src" / "tss" / "chosen.json").write_text(json.dumps(chosen, indent=1) + "\n", encoding="utf-8", newline="\n")
 

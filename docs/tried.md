@@ -38,3 +38,6 @@ compared with the best version of the same method so far.
 | trees | a penalty on large steps | 50.7% | +0.02 (-0.13 to +0.15) | no |
 
 What was chosen is in `src/tss/chosen.json`.
+
+The same list was run a second time after the main test, once two sums were rounded, and it kept a different input for
+the trees. Those settings weren't used. [That run](tried_again.md) has its own page, and entry 16 of the plan says why.

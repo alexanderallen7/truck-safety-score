@@ -2,6 +2,8 @@
 
 **With the same number of trucks checked, companies my model picked had 57% of later crashes. Companies the government's score picked had 40%.**
 
+More than half of that gap is mileage. My model's picks drive 49% more miles per truck, and per mile they had fewer crashes than the government's. Among fleets that drive about the same, my model still leads, 47% to 40%.
+
 ![Share of later crashes at the companies each method picked](docs/finding.svg)
 
 The U.S. government scores trucking companies from roadside inspections and crash reports, and uses the score to decide which ones to look at. I rebuilt that score in SQL from the public records and checked it against the government's own numbers. Then I tested it on the crashes that came after, next to a simple rule and two models built from the same records.
@@ -23,12 +25,12 @@ Forecasts made December 1, 2025, and crashes counted from then to September 30, 
 - A random list would have 27.0%.
 - The approved new version of the score, which isn't in use yet, does about the same as the current one.
 - October 2026 was held back until every method was frozen and then scored once: 54.8% for the trees and 39.9% for the government's score, a lead of 14.8 points (12.9 to 16.4).
-- **More than half of the lead is mileage.** The trees' picks drive 49% more miles per truck than the government's. Among fleets that drive about the same, the lead is 7.4 points (6.6 to 8.0). Per million miles, the trees' picks had 0.438 crash records and the government's had 0.479.
-- The trees lead in 15 of 16 checks, by at least 7.4 points. With the same miles and the lists in the same order, they trail by 2.6.
+- Among fleets that drive about the same, the lead is 7.4 points (6.6 to 8.0). Per million miles, the trees' picks had 0.438 crash records and the government's had 0.479.
+- The trees lead in 21 of 22 checks, by at least 7.4 points. With the same miles and the lists in the same order, they trail by 2.6.
 
 ## Does the rebuilt score match?
 
-From the government's own input files, 698,987 of 698,987 published measures match within 0.01 in four categories. From the public inspection files, which past dates need, 90% to 97% match, and the method page counts the differences by cause.
+From the government's own input files, 698,987 of 698,987 published measures match within 0.01 in four categories. From the public inspection files, which past dates need, 90% to 97% match, and the method page counts the differences by cause. The government doesn't publish its measures for crash history or Hazardous Materials, so I couldn't check those two.
 
 ## The main limits
 
@@ -56,6 +58,6 @@ python -m pytest
 python -m tss site
 ```
 
-The tests use made-up companies and the pages build from saved totals, so neither needs a download. To rebuild everything, `python -m tss.download 2026-12-29` saves the files and `python -m tss build` does the rest. The government drops its oldest inspections as new ones arrive, so a later download won't give exactly these numbers. The rebuild took 14 minutes and up to 5.8 GB of memory on my laptop.
+The tests use made-up companies and the pages build from saved totals, so neither needs a download. To rebuild everything, `python -m tss.download 2026-12-29` saves the files and `python -m tss build` makes every table and page. The test that scrambles the future is on its own, `python -m tss.look_ahead`, because it needs more memory and time than the rest. The government drops its oldest inspections as new ones arrive, so a later download won't give exactly these numbers. The rebuild took 14 minutes and up to 5.8 GB of memory on my laptop.
 
 No company is named anywhere here. The files with company numbers aren't in the repository, and a test looks for any that slip in.

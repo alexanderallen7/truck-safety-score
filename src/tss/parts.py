@@ -27,28 +27,29 @@ def enough(companies, crashes):
 
 # ------------------------------------------------------------------ each category on its own
 
-def against_same_size(size, crashes, flagged, cells):
-    """Crashes per truck at flagged companies, over what companies of the same sizes had."""
+def against_same_size(size, crashes, flags, cells):
+    """Crashes per truck at flagged companies, over what companies of the same sizes had. One answer for each row of flags."""
     k = cells.max() + 1
     rate = np.bincount(cells, crashes, k) / np.maximum(np.bincount(cells, size, k), 1e-9)
-    return (crashes * flagged).sum() / (rate[cells] * size * flagged).sum()
+    usual = rate[cells] * size
+    return np.array([crashes[f].sum() / usual[f].sum() for f in flags])
 
 
 def categories(f, draws=1000, seed=11):
     size, crashes, cells = f.trucks.to_numpy(float), f.later.to_numpy(float), band(f.trucks)
     everyone = crashes.sum() / size.sum()
+    flags = {c: f["flagged" if c == "any" else f"flagged_{c}"].to_numpy(bool) for c in [*score.CATEGORIES, "any"]}
+    flags = {c: np.flatnonzero(x) for c, x in flags.items() if enough(x.sum(), crashes[x].sum())}
+    ratios = []
+    for i in range(draws):
+        w = np.bincount(np.random.default_rng([seed, i]).integers(0, len(f), len(f)), minlength=len(f))
+        ratios.append(against_same_size(size * w, crashes * w, flags.values(), cells))
+    itself = against_same_size(size, crashes, flags.values(), cells)
     rows = []
-    for c in [*score.CATEGORIES, "any"]:
-        flag = f["flagged" if c == "any" else f"flagged_{c}"].to_numpy(bool)
-        if not enough(flag.sum(), crashes[flag].sum()):
-            continue
-        ratios = []
-        for i in range(draws):
-            w = np.bincount(np.random.default_rng([seed, i]).integers(0, len(f), len(f)), minlength=len(f))
-            ratios.append(against_same_size(size * w, crashes * w, flag, cells))
-        rows.append({"category": c, "companies": int(flag.sum()), "trucks": float(size[flag].sum()), "crashes": float(crashes[flag].sum()),
+    for j, (c, flag) in enumerate(flags.items()):
+        rows.append({"category": c, "companies": len(flag), "trucks": float(size[flag].sum()), "crashes": float(crashes[flag].sum()),
                      "rate": float(crashes[flag].sum() / size[flag].sum()), "share_with_a_crash": float((crashes[flag] > 0).mean()),
-                     "against_same_size": float(against_same_size(size, crashes, flag, cells)), "range": interval(ratios)})
+                     "against_same_size": float(itself[j]), "range": interval(np.array(ratios)[:, j])})
     own = f.new_flagged.to_numpy(bool)
     return {"everyone": float(everyone), "rows": rows,
             "approved_own_list": {"companies": int(own.sum()), "trucks": float(size[own].sum()), "crashes": float(crashes[own].sum()),

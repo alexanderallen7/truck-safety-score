@@ -2,7 +2,6 @@
 
     python -m tss.register
 """
-import csv
 import json
 
 from tss import planner, score
@@ -11,7 +10,7 @@ from tss.fair_test import DATES, SIZES, TOTALS
 from tss.october import FREEZE
 from tss.parts import GRID
 from tss.results import Registry, millions, number, percent, points, whole
-from tss.stage import INPUTS, ROOT
+from tss.stage import ROOT
 
 SLUG = {"1 to 4": "s1", "5 to 19": "s5", "20 to 99": "s20", "100 to 999": "s100", "1,000 or more": "s1000", "1 truck": "one", "2 to 4": "s2"}
 WHO = {"current": "the government's score", "approved": "the approved new version", "simple": "the simple rule", "glm": "the GLM", "trees": "boosted trees"}
@@ -71,7 +70,10 @@ CHECKS = {
     "put_back": "Closed and missing companies put back", "big_entries": "The three entries over 60,000 trucks put back",
     "preventable": "Crashes ruled not preventable taken out", "hurt": "Only crashes with an injury or a death",
     "same_state": "The same trucks in each state too", "no_activity": "Models that can't see how often a company is inspected",
+    "no_rulings": "Nobody knows which crashes were ruled not preventable",
+    "with_miles": "Only companies with usable mileage, picked as in the main test",
     "same_mileage": "The same trucks among fleets that drive about the same miles per truck",
+    "same_mileage_filed": "The same, with only fleet sizes and mileage filed before the forecast date",
     "miles": "The same miles, with each list put in order of crashes per mile", "miles_same_order": "The same miles, with each list in the main test's order",
 }
 
@@ -110,11 +112,14 @@ def contests(r):
     r.add("check.put_back.held_back", added["companies"] - added["in_the_public_company_file"], whole(added["companies"] - added["in_the_public_company_file"]),
           "Check 5: put back and missing from the public company file too")
     leads = [res["methods"]["trees"] for k, res in c.items() if k in CHECKS] + [res["methods"]["trees"] for res in c["parts"].values()]
+    leads += [totals("dates")[when]["methods"]["trees"] for when in ("march", "june")] + ([totals("october")["all"]["methods"]["trees"]] if FREEZE.exists() else [])
     ahead = [m for m in leads if m["lead_range"][0] > 0]
     low = min(ahead, key=lambda m: m["lead"])
     r.add("check.count", len(leads), whole(len(leads)), "Checks that repeat the main comparison")
     r.add("check.ahead_in", len(ahead), whole(len(ahead)), "Checks where boosted trees lead and the range stays above zero")
     r.add("check.smallest_lead", low["lead"], points(low["lead"]), "The smallest lead of boosted trees among those, in points")
+    gone = 1 - c["same_mileage"]["methods"]["trees"]["lead"] / c["with_miles"]["methods"]["trees"]["lead"]
+    r.add("miles.part_of_lead", gone, percent(gone, 0), "How much of the trees' lead goes away among fleets that drive about the same, same companies")
     behind = c["miles_same_order"]["methods"]["trees"]
     r.add("check.behind", -behind["lead"], points(-behind["lead"]), "Same miles, main test's order: how far boosted trees trail, in points")
     r.add("check.behind_range", behind["lead_range"], f"{points(-behind['lead_range'][1])} to {points(-behind['lead_range'][0])}", "95% range")
@@ -141,7 +146,7 @@ def answer_key(r):
         k = f"key.input.{x['category']}"
         r.add(f"{k}.companies", x["companies"], whole(x["companies"]), f"From the government's input, {names[x['category']]}: companies compared")
         r.add(f"{k}.same", x["same"], whole(x["same"]), "Of those, within 0.01")
-        r.add(f"{k}.rate", x["rate"], percent(x["rate"], 2 if x["rate"] < 1 else 0), "The same as a share")
+        r.add(f"{k}.rate", x["rate"], percent(x["rate"], 1 if x["rate"] < 0.999 else 0), "The same as a share")
     r.add("key.input.compared", sum(x["companies"] for x in ratio), whole(sum(x["companies"] for x in ratio)), "Published measures compared in the four categories")
     r.add("key.input.matched", sum(x["same"] for x in ratio), whole(sum(x["same"] for x in ratio)), "Of those, within 0.01")
     r.add("key.input.matched_rate", 1.0, percent(sum(x["same"] for x in ratio) / sum(x["companies"] for x in ratio), 0), "The same as a share")
@@ -260,9 +265,12 @@ def plan_rows(r):
     r.add("planner.hours", p["total_hours"], whole(p["total_hours"]), "Inspector hours in the starting plan")
     r.add("planner.states", p["states"], whole(p["states"]), "States with a limit, counting D.C.")
     r.add("planner.median_hours", planner.MEDIAN_HOURS, str(planner.MEDIAN_HOURS), "Median hours for a full visit on site, 2008-09 field test")
-    with open(INPUTS / "investigations_by_state.csv", encoding="utf-8") as f:
-        done = sum(int(x["investigations"]) for x in csv.DictReader(f))
-    r.add("planner.done", done, whole(done), "Investigations finished in fiscal 2026")
+    r.add("planner.focused_hours", planner.BY_KIND["focused_on_site"], number(planner.BY_KIND["focused_on_site"]), "Median hours for a focused visit on site, same test")
+    r.add("planner.off_site_hours", planner.BY_KIND["off_site"], number(planner.BY_KIND["off_site"]), "Median hours for an investigation done off site, same test")
+    states = planner.last_year().values()
+    for k, column, what in (("done", "investigations", "Investigations finished in fiscal 2026"), ("done_full", "full_on_site", "Of those, full visits on site"),
+                            ("done_focused", "focused_on_site", "Of those, focused visits on site"), ("done_off_site", "off_site", "Of those, done off site")):
+        r.add(f"planner.{k}", sum(x[column] for x in states), whole(sum(x[column] for x in states)), what)
 
     def one(k, d, what):
         r.add(f"planner.{k}.visits", d["visits"], whole(d["visits"]), f"{what}: visits")

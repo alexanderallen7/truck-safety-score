@@ -3,6 +3,7 @@
 Everything is saved as totals in data/work/results. Nothing about a single company leaves this module.
 """
 import json
+import os
 import sys
 import time
 from datetime import date
@@ -10,7 +11,7 @@ from datetime import date
 import numpy as np
 import pandas as pd
 
-from tss import fair_test, forecast, history, models, put_back
+from tss import fair_test, forecast, history, models, put_back, stage
 from tss.contest import DRAWS, SEED, band, interval
 from tss.fair_test import DATES, SIZES, main_group, result, show
 from tss.stage import ROOT, WORK, connect
@@ -38,10 +39,20 @@ def builders(chosen=None, without_activity=False):
             "trees": lambda x: models.Trees(columns(x), **t)}
 
 
+def known(db, start, folder, last={}):
+    """What was on file and what both scores said. Several checks need the same one, so the last is kept."""
+    if (start, folder) not in last:
+        last.clear()
+        last[start, folder] = history.snapshot(db, start, folder)
+        for (name,) in db.execute("select table_name from duckdb_tables() where temporary").fetchall():
+            db.execute(f'drop table "{name}"')          # they hold two years of records, and memory is short
+    return last[start, folder].copy()
+
+
 def snapshot(db, when, folder=WORK, filed_only=False, without_activity=False, methods=None):
     """Forecasts, both scores and what happened afterward, one row per company."""
     start, end = DATES[when]
-    f = history.snapshot(db, start, folder)
+    f = known(db, start, folder)
     if filed_only:
         f = f[f.filed_before].reset_index(drop=True)
     made = forecast.make(db, start, builders(methods, without_activity), folder, filed_only)
@@ -66,6 +77,21 @@ def mileage_group(f):
     """For the test per mile: reported miles that a truck could drive."""
     per = f.miles / f.trucks
     return f[per.between(1_000, 200_000)]
+
+
+def without_rulings(db):
+    """The public files say a crash was ruled not preventable and don't say when. The score leaves those crashes out, so
+    some rulings may have come after the forecast date. This is a copy where nobody knows about any of them."""
+    folder = WORK / "no_rulings"
+    folder.mkdir(exist_ok=True)
+    for name in history.SOURCES:
+        to = folder / f"{name}.parquet"
+        to.unlink(missing_ok=True)
+        if name == "crashes":
+            db.execute(f"copy (select * replace (false as not_preventable) from {stage.work(name)}) to '{to.as_posix()}' (format parquet, compression zstd)")
+        else:
+            os.link(WORK / f"{name}.parquet", to)
+    return folder
 
 
 def shares_only(r):
@@ -102,13 +128,15 @@ def same_mileage(k):
     return b * 10 + fifth.to_numpy(int)
 
 
-def mileage(g, keep):
+def mileage(g, s, keep):
     """How much of the lead is how far trucks drive. The first is the plan's second measure. The other three were added
-    after a review found that the main lists turn around per mile (plan entry 21)."""
+    after a review found that the main lists turn around per mile (plan entry 21). s is the group whose fleet sizes were filed before the date."""
     m = mileage_group(g)
+    keep("with_miles", result(m, METHODS))
     keep("miles", result(m, METHODS, size="miles"))
     keep("miles_same_order", result(m, METHODS, size="miles", reorder=False))
     keep("same_mileage", result(m, METHODS, cells=same_mileage))
+    keep("same_mileage_filed", result(mileage_group(s), METHODS, cells=same_mileage))
     fair_test.save("lists_per_mile", lists_per_mile(g))
 
 
@@ -172,12 +200,15 @@ def all_checks(db):
     keep("hurt", result(g, METHODS, outcome="later_hurt"))
     states = pd.factorize(g.state.fillna("none"))[0]
     keep("same_state", result(g, METHODS, cells=lambda k: band(k.trucks) * 1000 + states[g.index.get_indexer(k.index)], hold=True))
-    mileage(g, keep)
+    mileage(g, s, keep)
     keep("sizes", by_size(g))
     keep("sizes_filed", by_size(s))
 
     quiet = snapshot(db, "main", without_activity=True)
     keep("no_activity", result(main_group(quiet), METHODS))
+
+    unruled = main_group(snapshot(db, "main", folder=without_rulings(db)))
+    keep("no_rulings", result(unruled, METHODS))
 
     counts = put_back.build(db)
     back = snapshot(db, "main", folder=put_back.FOLDER)
@@ -208,7 +239,7 @@ def mileage_only():
         out[name] = r
         say(name, r)
 
-    mileage(main_group(pd.read_parquet(WORK / "snap_main.parquet")).copy(), keep)
+    mileage(*(main_group(pd.read_parquet(WORK / f"snap_{n}.parquet")).copy() for n in ("main", "strict")), keep)
     fair_test.save("checks", out)
 
 

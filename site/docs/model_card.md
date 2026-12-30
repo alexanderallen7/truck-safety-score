@@ -28,6 +28,7 @@ The trees expected {{ n("model.trees.expected") }} crash records in the main tes
 - Fleet sizes are self-reported and only today's are public.
 - It leads by the least among companies with one to four trucks, {{ n("size.s1.trees.lead") }} points.
 - {{ n("main.trees.none_round") }} of the companies it picks had no crash record in the ten months that followed.
+- The public files don't say when a crash was ruled not preventable, so some rulings may be from after the forecast date. Without any of them the lead is {{ n("check.no_rulings.trees.lead") }} points.
 - It learned from one year, so it hasn't been tested through a recession or a rule change.
 
 **Don't use it for** deciding fault, hiring or firing a carrier, setting a premium, or publishing a ranking of companies by name. It can say who to look at sooner. It can't say what an inspector will find.
