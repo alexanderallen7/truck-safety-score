@@ -9,11 +9,12 @@ from tss.stage import ROOT
 LOOKS_LIKE = {
     "a company number": re.compile(r"\b(?:US)?DOT(?:[ _]?(?:number|no\.?|#))?[ :=#\"']{1,4}\d{4,8}\b", re.I),
     "a docket number": re.compile(r"\b(?:MC|MX|FF)[- #]{1,2}\d{5,7}\b"),
-    "a VIN": re.compile(r"\b(?=[A-HJ-NPR-Z0-9]*\d)(?=[A-HJ-NPR-Z0-9]*[A-HJ-NPR-Z])[A-HJ-NPR-Z0-9]{17}\b"),
+    # 17 characters, the ninth a check digit (0 to 9 or X) and the last four digits. Without those two rules, some of the
+    # violation codes in inputs/ match, since they can be 17 characters too.
+    "a VIN": re.compile(r"\b(?=[A-Z0-9]*[A-Z])[A-HJ-NPR-Z0-9]{8}[0-9X][A-HJ-NPR-Z0-9]{4}\d{4}\b"),
     "a phone number": re.compile(r"(?<![\d.])(?:\(\d{3}\) ?|\d{3}[-. ])\d{3}[-. ]\d{4}(?![\d.])"),
     "an email address": re.compile(r"\b[\w.+-]+@[\w-]+\.[a-z]{2,}\b", re.I),
 }
-VIOLATION_CODES = {"172203D10HMRAMSPS"}      # section 172.203(d)(10) of the hazmat rules, which happens to be as long as a VIN
 TABLES = (".parquet", ".csv", ".db", ".duckdb", ".xlsx", ".feather", ".pkl", ".gz", ".zip")
 ALLOWED_TABLES = {"inputs/approved_violation_groups.csv", "inputs/investigations_by_state.csv", "inputs/violation_weights.csv"}
 NOT_TEXT = (".woff2", ".png", ".jpg", ".ico")
@@ -24,7 +25,7 @@ def git(*words, text=None):
 
 
 def found(text):
-    hits = {what: {m.group() for m in pattern.finditer(text)} - VIOLATION_CODES for what, pattern in LOOKS_LIKE.items()}
+    hits = {what: {m.group() for m in pattern.finditer(text)} for what, pattern in LOOKS_LIKE.items()}
     return {what: sorted(h)[:5] for what, h in hits.items() if h}
 
 
