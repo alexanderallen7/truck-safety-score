@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from tss import forecast, history, made_up, models, raw, stage
+from tss import forecast, history, look_ahead, made_up, models, raw, stage
 from tss.contest import Contest, band
 
 AS_OF = date(2025, 12, 1)
@@ -44,6 +44,15 @@ def test_scrambling_the_past_does_move_them(world, db, tmp_path):
     both = before.merge(after, on="company", suffixes=("", "_after"))
     for name in BUILDERS:
         assert (both[name] != both[f"{name}_after"]).mean() > 0.5
+
+
+def test_the_check_run_on_the_real_records_works_on_made_up_ones(world):
+    folder, _ = world
+    records, fleets, early = (look_ahead.stage(s, folder, builders=BUILDERS) for s in look_ahead.STAGES)
+    zero = [records["forecasts_moved"], records["scores_moved"], fleets["filed_forecasts_moved"]]
+    assert all(v == 0 for part in zero for k, v in part.items() if k != "companies")
+    assert early["moved_when_the_past_is_scrambled"]["trees"] > 100
+    assert not (folder / "scrambled").exists()
 
 
 def test_fleet_sizes_filed_later_dont_reach_the_strict_forecast(world, db, tmp_path):

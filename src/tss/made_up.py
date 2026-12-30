@@ -153,6 +153,7 @@ def scramble(source, target, as_of, seed=2, companies_filed_later=False):
         ) to {file(target, 'companies')} (format parquet, compression zstd)""")
     else:
         db.execute(f"copy (from {file(source, 'companies')}) to {file(target, 'companies')} (format parquet, compression zstd)")
+    db.close()
     return changed
 
 
