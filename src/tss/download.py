@@ -129,7 +129,9 @@ def fetch(name, folder):
         if waiting:
             out.write_table(pa.Table.from_batches(waiting))
     after = server_count(url)
-    if not min(before, after) <= rows <= max(before, after):
+    # The export can hold a few thousand more rows than the counter, because the two
+    # aren't refreshed together. Fewer would mean the download was cut off.
+    if rows < min(before, after):
         raise RuntimeError(f"{name}: read {rows:,} rows, the server has {before:,}")
     part.replace(path)
     digest = hashlib.sha256()
