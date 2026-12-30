@@ -3,8 +3,11 @@
     python -m tss.download 2026-12-29 inspections violations
 
 Each file is read once and written as it arrives, so the CSV never touches the
-disk. The manifest records the row count, the date range, and the SHA-256 of
-both the bytes received and the Parquet file.
+disk. The big ones come in pieces, a month or so at a time, because the server
+drops long downloads without saying so. Every piece is checked against the
+server's own count, and a piece that's already saved isn't fetched again. The
+manifest records the row count, the date range, and the SHA-256 of both the
+bytes received and the Parquet file.
 """
 import hashlib
 import json
@@ -82,73 +85,137 @@ def get(url, params, stream=False, tries=12):
     raise RuntimeError(f"gave up on {url}")
 
 
-def server_count(url):
-    return int(get(url, {"$select": "count(*) as n"}).text.split()[1].strip('"'))
+def server_count(url, only=None):
+    return int(get(url, {"$select": "count(*) as n", **(only or {})}).text.split()[1].strip('"'))
+
+
+def months(first, last):
+    """'202312', '202401', ... up to and including last."""
+    y, m = divmod(first, 100)
+    while y * 100 + m <= last:
+        yield f"{y}{m:02d}"
+        y, m = (y, m + 1) if m < 12 else (y + 1, 1)
+
+
+def pieces(name, day):
+    """The filters that split a big file into pieces, or [None] to read it whole."""
+    last = int(day[:4] + day[5:7])
+    names = "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()
+    column = {"inspections": "insp_date", "violations": "change_date", "crashes": "report_date"}.get(name)
+    if column:
+        # Crashes from before 2018 are left on the server. Nothing here looks back that far.
+        first = 201801 if name == "crashes" else 202312
+        starts = list(months(first, last + 1 if last % 100 < 12 else last + 89))
+        return [f"{column} >= '{a}' and {column} < '{b}'" for a, b in zip(starts, starts[1:])]
+    if name == "companies":
+        years = ["0", *(str(y) for y in range(1990, int(day[:4]) + 2))]
+        return [f"add_date >= '{a}' and add_date < '{b}'" for a, b in zip(years, years[1:])] + ["add_date is null"]
+    if name in ("sms_violations", "sms_inspections"):
+        return [f"insp_date like '%-{names[int(m[4:]) - 1]}-{m[2:4]}'" for m in months(202411, last - 1)]
+    return [None]
+
+
+def read_piece(name, where, path):
+    """One request, written to Parquet and checked against the server's count. Returns what went by."""
+    url = files.BASE.format(id=files.dataset_id(name))
+    cols = files.columns(name)
+    only = {"$where": where} if where else {}
+    # The server answers from two copies, one a day behind the other, so either one's count will do.
+    counts = {server_count(url, only) for _ in range(4)}
+    expected = max(counts)
+    response = get(url, {"$select": ",".join(cols), "$limit": LIMIT, **only}, stream=True)
+    body = HashedStream(response)
+    types = {c: pa.int64() if c in files.WHOLE_NUMBERS else pa.string() for c in cols}
+    schema = pa.schema(list(types.items()))
+    date_col = files.DATE_COLUMN.get(name)
+    rows, first, last = 0, None, None
+    part = path.with_suffix(".part")
+    with pq.ParquetWriter(part, schema, compression="zstd", compression_level=6) as out:
+        if expected:
+            reader = pacsv.open_csv(
+                pa.PythonFile(body, mode="r"),
+                read_options=pacsv.ReadOptions(block_size=16 << 20),
+                parse_options=pacsv.ParseOptions(newlines_in_values=True),
+                convert_options=pacsv.ConvertOptions(
+                    column_types=types, null_values=[""], strings_can_be_null=True, quoted_strings_can_be_null=True))
+            waiting, size = [], 0
+            for batch in reader:
+                rows += batch.num_rows
+                if date_col and batch.num_rows:
+                    seen = pc.min_max(batch.column(date_col)).as_py()
+                    if seen["min"] is not None:
+                        first, last = min(first or "~", seen["min"]), max(last or "", seen["max"])
+                waiting.append(batch)
+                size += batch.num_rows
+                if size >= 500_000:
+                    out.write_table(pa.Table.from_batches(waiting))
+                    waiting, size = [], 0
+            if waiting:
+                out.write_table(pa.Table.from_batches(waiting))
+    # An export can hold a few more rows than the counter. Fewer means the download was cut off.
+    if rows < expected and rows not in counts:
+        raise RuntimeError(f"read {rows:,} rows, the server has {' or '.join(f'{c:,}' for c in sorted(counts))}")
+    part.replace(path)
+    seen = {"where": where, "rows": rows, "expected": expected, "first": first, "last": last,
+            "bytes": body.bytes, "sha256": body.sha.hexdigest()}
+    path.with_suffix(".json").write_text(json.dumps(seen))
+    return seen
 
 
 def fetch(name, folder):
     """Download one file. Returns its manifest entry."""
-    url = files.BASE.format(id=files.dataset_id(name))
-    cols = files.columns(name)
-    before = server_count(url)
-    say(name, f"{before:,} rows on the server")
     started = time.time()
-    response = get(url, {"$select": ",".join(cols), "$limit": LIMIT}, stream=True)
-    body = HashedStream(response)
-    types = {c: pa.int64() if c in files.WHOLE_NUMBERS else pa.string() for c in cols}
-    reader = pacsv.open_csv(
-        pa.PythonFile(body, mode="r"),
-        read_options=pacsv.ReadOptions(block_size=16 << 20),
-        parse_options=pacsv.ParseOptions(newlines_in_values=True),
-        convert_options=pacsv.ConvertOptions(
-            column_types=types, null_values=[""], strings_can_be_null=True,
-            quoted_strings_can_be_null=True),
-    )
+    url = files.BASE.format(id=files.dataset_id(name))
+    on_server = server_count(url)
+    todo = pieces(name, folder.name)
+    say(name, f"{on_server:,} rows on the server, reading {len(todo)} piece(s)")
+    parts = folder / "pieces" / name
+    parts.mkdir(parents=True, exist_ok=True)
+    got = []
+    for i, where in enumerate(todo):
+        path = parts / f"{i:03d}.parquet"
+        if path.exists():
+            got.append(json.loads(path.with_suffix(".json").read_text()))
+            continue
+        for attempt in range(8):
+            try:
+                got.append(read_piece(name, where, path))
+                break
+            except (requests.RequestException, pa.ArrowInvalid, OSError, RuntimeError) as e:
+                say(name, f"piece {i} failed:", type(e).__name__, str(e)[:150])
+                time.sleep(20)
+        else:
+            raise SystemExit(f"{name} piece {i} could not be saved")
+        if len(todo) > 1:
+            say(name, f"piece {i + 1} of {len(todo)}, {sum(g['rows'] for g in got):,} rows so far")
     path = folder / f"{name}.parquet"
-    part = folder / f"{name}.part"
-    rows, first, last, told = 0, None, None, time.time()
-    date_col = files.DATE_COLUMN.get(name)
-    with pq.ParquetWriter(part, pa.schema(list(types.items())), compression="zstd",
-                          compression_level=6) as out:
-        waiting, size = [], 0
-        for batch in reader:
-            rows += batch.num_rows
-            if date_col and batch.num_rows:
-                low_high = pc.min_max(batch.column(date_col)).as_py()
-                if low_high["min"] is not None:
-                    first = min(first or "~", low_high["min"])
-                    last = max(last or "", low_high["max"])
-            waiting.append(batch)
-            size += batch.num_rows
-            if size >= 500_000:
-                out.write_table(pa.Table.from_batches(waiting))
-                waiting, size = [], 0
-            if time.time() - told > 30:
-                told = time.time()
-                say(name, f"{rows:,} rows, {body.bytes / 1e6:,.0f} MB")
-        if waiting:
-            out.write_table(pa.Table.from_batches(waiting))
-    after = server_count(url)
-    # The export can hold a few thousand more rows than the counter, because the two
-    # aren't refreshed together. Fewer would mean the download was cut off.
-    if rows < min(before, after):
-        raise RuntimeError(f"{name}: read {rows:,} rows, the server has {before:,}")
-    part.replace(path)
+    with pq.ParquetWriter(path, pq.read_schema(parts / "000.parquet"), compression="zstd", compression_level=6) as out:
+        for i in range(len(todo)):
+            for batch in pq.ParquetFile(parts / f"{i:03d}.parquet").iter_batches(500_000):
+                out.write_batch(batch)
     digest = hashlib.sha256()
     with open(path, "rb") as f:
         while block := f.read(1 << 20):
             digest.update(block)
+    dates = [g for g in got if g["first"]]
     entry = {
         "file": name, "dataset": files.dataset_id(name),
         "fetched_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "rows": rows, "rows_on_server_before": before, "rows_on_server_after": after,
-        "date_column": date_col, "first_date": first, "last_date": last,
-        "bytes_received": body.bytes, "sha256_received": body.sha.hexdigest(),
+        "rows": sum(g["rows"] for g in got), "rows_on_server": on_server, "pieces": len(todo),
+        "date_column": files.DATE_COLUMN.get(name),
+        "first_date": min((g["first"] for g in dates), default=None),
+        "last_date": max((g["last"] for g in dates), default=None),
+        "bytes_received": sum(g["bytes"] for g in got),
+        "sha256_received": got[0]["sha256"] if len(got) == 1
+            else hashlib.sha256("".join(g["sha256"] for g in got).encode()).hexdigest(),
         "parquet_bytes": path.stat().st_size, "sha256_parquet": digest.hexdigest(),
-        "columns": cols, "seconds": round(time.time() - started),
+        "columns": files.columns(name), "seconds": round(time.time() - started),
     }
     (folder / f"{name}.json").write_text(json.dumps(entry, indent=1))
-    say(name, f"done: {rows:,} rows, {first} to {last}, "
+    for p in parts.iterdir():
+        p.unlink()
+    parts.rmdir()
+    say(name, f"done: {entry['rows']:,} rows, {entry['first_date']} to {entry['last_date']}, "
               f"{entry['parquet_bytes'] / 1e6:,.0f} MB in {entry['seconds']} s")
     return entry
 
@@ -166,15 +233,7 @@ def main(day, names):
         if (folder / f"{name}.json").exists():
             say(name, "is already saved")
             continue
-        for attempt in range(5):
-            try:
-                fetch(name, folder)
-                break
-            except (requests.RequestException, pa.ArrowInvalid, OSError, RuntimeError) as e:
-                say(name, "failed:", type(e).__name__, str(e)[:200])
-                time.sleep(20)
-        else:
-            raise SystemExit(f"{name} could not be saved")
+        fetch(name, folder)
         write_manifest(folder)
 
 
