@@ -107,7 +107,7 @@ def scramble(source, target, as_of, seed=2, companies_filed_later=False):
     import duckdb
     target.mkdir(parents=True, exist_ok=True)
     db = duckdb.connect()
-    db.execute("set memory_limit = '4GB'; set threads = 8; set preserve_insertion_order = false")
+    db.execute("set memory_limit = '2GB'; set threads = 4; set preserve_insertion_order = false")
     db.execute(f"select setseed({1 / (seed + 1)})")
     file = lambda folder, name: f"'{(folder / (name + '.parquet')).as_posix()}'"
     late = f"(day >= date '{as_of}' or known >= date '{as_of}')"

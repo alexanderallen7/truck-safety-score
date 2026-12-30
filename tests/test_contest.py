@@ -95,3 +95,18 @@ def test_chance_is_what_random_lists_get_on_average():
     for i in range(60):
         c.order(str(i), rng.random(n))
     assert np.mean([c.share(str(i)) for i in range(60)]) == pytest.approx(c.by_chance(), abs=0.01)
+
+
+def test_small_cells_need_the_picks_held():
+    """Four companies to a cell: remade picks sit below the lead, held picks surround it."""
+    rng = np.random.default_rng(3)
+    n = 12_000
+    size = np.ceil(rng.lognormal(1.5, 1.3, n))
+    risk = rng.lognormal(0, 0.8, n) * 0.03
+    poor = risk * rng.lognormal(0, 1.5, n)
+    c = Contest(size, rng.poisson(size * risk), poor > np.quantile(poor, 0.8), rng.integers(0, n // 4, n))
+    c.order("good", risk * rng.lognormal(0, 0.4, n))
+    lead = c.share("good") - c.share("current")
+    remade, held = (np.diff(f(["current", "good"], 200), axis=1).mean() for f in (c.draws, c.draws_with_picks_held))
+    assert abs(held - lead) < 0.002
+    assert remade < lead - 0.005

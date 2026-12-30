@@ -194,7 +194,7 @@ class GLM:
 # ------------------------------------------------------------------ boosted trees
 
 LGB = dict(objective="poisson", learning_rate=0.07, num_leaves=31, min_data_in_leaf=300, feature_fraction=0.7,
-           bagging_fraction=0.7, bagging_freq=1, lambda_l2=0.0, verbosity=-1, num_threads=8, seed=7,
+           bagging_fraction=0.7, bagging_freq=1, lambda_l2=0.0, verbosity=-1, num_threads=4, seed=7,
            deterministic=True, force_row_wise=True)
 
 
@@ -214,4 +214,4 @@ class Trees:
 
     def predict(self, x):
         """Expected crashes per truck."""
-        return np.exp(self.model.predict(x[self.columns], raw_score=True, num_threads=8) + self.start)
+        return np.exp(self.model.predict(x[self.columns], raw_score=True, num_threads=4) + self.start)

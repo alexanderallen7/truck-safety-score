@@ -46,11 +46,11 @@ def contest(f, methods, outcome="later", size="trucks", cells=None):
     return c, keep
 
 
-def result(f, methods, draws=DRAWS, lead_over="current", **kw):
+def result(f, methods, draws=DRAWS, lead_over="current", hold=False, **kw):
     """The table for one group: each method's share with its range, and its lead over the current score."""
     c, keep = contest(f, methods, **kw)
     names = ["current", *methods]
-    d = c.draws(names, draws) if draws else None
+    d = (c.draws_with_picks_held if hold else c.draws)(names, draws) if draws else None
     out = {"companies": int(c.n), "trucks": float(keep.trucks.sum()), "crashes": float(c.crashes.sum()),
            "picked_size": float((c.size * c.flagged).sum()), "size": float(c.size.sum()), "by_chance": c.by_chance(), "methods": {}}
     base = c.share("current")

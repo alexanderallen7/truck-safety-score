@@ -23,7 +23,7 @@ BASICS = {
 }
 
 
-def connect(memory="5GB", threads=8):
+def connect(memory="3GB", threads=4):
     db = duckdb.connect()
     db.execute(f"set memory_limit = '{memory}'; set threads = {threads}; set preserve_insertion_order = false")
     db.execute(f"set temp_directory = '{(WORK / 'spill').as_posix()}'")

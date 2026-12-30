@@ -127,7 +127,7 @@ def all_checks(db):
     keep("preventable", result(g, METHODS, outcome="later_preventable"))
     keep("hurt", result(g, METHODS, outcome="later_hurt"))
     states = pd.factorize(g.state.fillna("none"))[0]
-    keep("same_state", result(g, METHODS, cells=lambda k: band(k.trucks) * 1000 + states[g.index.get_indexer(k.index)]))
+    keep("same_state", result(g, METHODS, cells=lambda k: band(k.trucks) * 1000 + states[g.index.get_indexer(k.index)], hold=True))
     keep("miles", result(mileage_group(g), METHODS, size="miles"))
     keep("sizes", by_size(g))
     keep("sizes_filed", by_size(s))

@@ -11,7 +11,7 @@ BAND_ENDS = [1, 2, 3, 5, 8, 12, 20, 35, 60, 100, 200, 500, 1000, 2500]
 BIG_ENTRY = 60_000      # entries reporting more trucks than this are left out of the main result
 DRAWS = 1000
 SEED = 20261229
-THREADS = 8
+THREADS = 4
 
 
 def band(trucks):
@@ -119,6 +119,19 @@ class Contest:
 
         with ThreadPoolExecutor(THREADS) as pool:
             return np.array(list(pool.map(one, range(draws))))
+
+    def draws_with_picks_held(self, names, draws=DRAWS, seed=SEED):
+        """The same resamples with each method's picks left as they are.
+
+        For cells with only a few companies. Remaking the picks there pulls every list toward the same companies, so
+        the resamples sit below the lead they're meant to surround.
+        """
+        got = np.array([self.part(name) * self.crashes for name in names])
+        out = []
+        for i in range(draws):
+            w = np.bincount(np.random.default_rng([seed, i]).integers(0, self.n, self.n), minlength=self.n)
+            out.append(got @ w / (w @ self.crashes))
+        return np.array(out)
 
 
 def interval(values):
