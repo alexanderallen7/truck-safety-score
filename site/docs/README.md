@@ -21,7 +21,8 @@ Forecasts made December 1, 2025, and crashes counted from then to September 30, 
 - A random list would have {{ n("main.chance") }}.
 - The approved new version of the score, which isn't in use yet, does about the same as the current one.
 - October 2026 was held back until every method was frozen and then scored once: {{ n("october.trees.share") }} for the trees and {{ n("october.current.share") }} for the government's score, a lead of {{ n("october.trees.lead") }} points ({{ n("october.trees.lead_range") }}).
-- In {{ n("check.count") }} checks on the main result, the smallest lead was {{ n("check.smallest_lead") }} points.
+- **More than half of the lead is mileage.** The trees' picks drive {{ n("miles.trees.more") }} more miles per truck than the government's. Among fleets that drive about the same, the lead is {{ n("check.same_mileage.trees.lead") }} points ({{ n("check.same_mileage.trees.lead_range") }}). Per million miles, the trees' picks had {{ n("miles.trees.rate") }} crash records and the government's had {{ n("miles.current.rate") }}.
+- The trees lead in {{ n("check.ahead_in") }} of {{ n("check.count") }} checks, by at least {{ n("check.smallest_lead") }} points. With the same miles and the lists in the same order, they trail by {{ n("check.behind") }}.
 
 ## Does the rebuilt score match?
 

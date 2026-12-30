@@ -2,12 +2,12 @@
 {% from "parts.html" import contest_table %}
 {% block description %}How the government's trucking score was rebuilt and matched, how the test works, every check on the result, and what it can't show.{% endblock %}
 {% block main %}
-<h1>The rebuilt score matches the government's own numbers, and the lead holds in every check I ran.</h1>
-<p>The smallest lead in any of the {{ n("check.count") }} checks is {{ n("check.smallest_lead") }} points. This page has all of them, with the parts that are weak.</p>
+<h1>The rebuilt score matches the government's own numbers. The lead holds per truck, and it turns around per mile.</h1>
+<p>My best model leads in {{ n("check.ahead_in") }} of {{ n("check.count") }} checks, by at least {{ n("check.smallest_lead") }} points. In the other one it trails by {{ n("check.behind") }}. This page has all of them, with the parts that are weak.</p>
 
 <h2>How the test works</h2>
 <ol>
-<li>Take the records that had arrived by December 1, 2025, and nothing later.</li>
+<li>Take the inspections, violations and crash records that had arrived by December 1, 2025. Fleet sizes and mileage are the exception, because only today's are public.</li>
 <li>Rebuild the government's score from them and see which companies it flags.</li>
 <li>Let each other method pick companies until it has the same number of trucks, in each of 15 fleet-size bands.</li>
 <li>Count the crashes from December 2025 to September 2026 at the companies on each list.</li>
@@ -30,10 +30,11 @@
 <p>Each row runs the main comparison again.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Checks"><table>
 <thead><tr><th>Check</th><th>Government's score</th><th>Simple rule</th><th>Boosted trees</th><th>Lead, points</th><th>95% range</th></tr></thead><tbody>
-{% for k, name in [("main", "Main test"), ("check.filed", "Fleet size filed before the test"), ("check.fits", "Fleet size fits the trucks seen"), ("check.filed_and_fits", "Both of those"), ("check.corrected", "Fleet size corrected from trucks seen"), ("check.put_back", "Closed companies put back"), ("check.big_entries", "Three odd entries over 60,000 trucks put back"), ("check.preventable", "Crashes ruled not preventable taken out"), ("check.hurt", "Only crashes with an injury or a death"), ("check.same_state", "Same trucks in each state too"), ("check.no_activity", "Models can't see how often a company is inspected"), ("check.miles", "Same miles in place of the same trucks"), ("check.part1", "December 2025 to February 2026"), ("check.part2", "March to May 2026"), ("check.part3", "June to September 2026"), ("dates.march", "Forecast made March 1, 2026"), ("dates.june", "Forecast made June 1, 2026"), ("october", "October 2026, held back")] %}
+{% for k, name in [("main", "Main test"), ("check.filed", "Fleet size filed before the test"), ("check.fits", "Fleet size fits the trucks seen"), ("check.filed_and_fits", "Both of those"), ("check.corrected", "Fleet size corrected from trucks seen"), ("check.put_back", "Closed companies put back"), ("check.big_entries", "Three odd entries over 60,000 trucks put back"), ("check.preventable", "Crashes ruled not preventable taken out"), ("check.hurt", "Only crashes with an injury or a death"), ("check.same_state", "Same trucks in each state too"), ("check.no_activity", "Models can't see how often a company is inspected"), ("check.same_mileage", "Fleets that drive about the same miles per truck"), ("check.miles", "Same miles, lists reordered by crashes per mile"), ("check.miles_same_order", "Same miles, lists in the main test's order"), ("check.part1", "December 2025 to February 2026"), ("check.part2", "March to May 2026"), ("check.part3", "June to September 2026"), ("dates.march", "Forecast made March 1, 2026"), ("dates.june", "Forecast made June 1, 2026"), ("october", "October 2026, held back")] %}
 <tr><td>{{ name }}</td><td>{{ n(k ~ ".current.share") }}</td><td>{{ n(k ~ ".simple.share") }}</td><td>{{ n(k ~ ".trees.share") }}</td><td>{{ n(k ~ ".trees.lead") }}</td><td>{{ n(k ~ ".trees.lead_range") }}</td></tr>
 {% endfor %}</tbody></table></div>
-<p><b>Looking ahead by accident.</b> I scrambled {{ n("check.ahead.inspections") }} inspections and {{ n("check.ahead.crashes") }} crash records dated after the forecast date and ran everything again. {{ n("check.ahead.moved") }} forecasts or scores moved. When I scrambled the six months before the date too, {{ n("check.ahead.past") }} of {{ n("check.ahead.past_of") }} forecasts moved, so the test can fail.</p>
+<p><b>Miles.</b> Trucks that drive more have more crashes, and my model leans toward them. Its picks drive {{ n("miles.trees.per_truck") }} miles per truck a year, and the government's picks drive {{ n("miles.current.per_truck") }}. Per million miles, its picks had {{ n("miles.trees.rate") }} crash records, against {{ n("miles.current.rate") }} for the government's and {{ n("miles.everyone") }} for everyone. The government's score adjusts two of its categories for mileage on purpose, so counting by truck works against it. Among fleets that drive about the same miles per truck, my model still leads by {{ n("check.same_mileage.trees.lead") }} points. Companies report their own mileage, and {{ n("miles.companies") }} of the {{ n("main.companies") }} have a usable number.</p>
+<p><b>Looking ahead by accident.</b> I scrambled {{ n("check.ahead.inspections") }} inspections and {{ n("check.ahead.crashes") }} crash records dated after the forecast date and ran everything again. {{ n("check.ahead.moved") }} forecasts or scores moved. The company file stayed as it is, except in the check on sizes filed before the test, where later filings were scrambled too. When I scrambled the six months before the date too, {{ n("check.ahead.past") }} of {{ n("check.ahead.past_of") }} forecasts moved, so the test can fail.</p>
 <p><b>Closed companies.</b> The public inspection file drops a company when it closes. The government's scoring input still had {{ n("check.put_back.added_companies") }} of the missing ones, so I put them back.</p>
 
 <h2>By fleet size</h2>
@@ -45,7 +46,7 @@
 <li><b>I'd seen these months before.</b> A rough version of this test, on the same crashes, came before the plan. Then the main test ran a second time after I fixed a rounding problem, and I kept the settings from before the first run. October 2026 is the only month nobody had looked at.</li>
 <li><b>Fleet sizes are today's.</b> Companies report their own, and the public file only keeps the latest. The check on sizes filed before the test covers {{ n("check.filed.companies") }} companies.</li>
 <li><b>The score I rebuilt isn't quite the one inspectors saw.</b> Results of past investigations aren't public, so they're left out.</li>
-<li><b>A crash record doesn't say who was at fault,</b> and more miles mean more of everything. The same comparison per mile is in the table above.</li>
+<li><b>A crash record doesn't say who was at fault,</b> and more miles mean more crashes. The section on miles above has how much that matters here.</li>
 <li><b>Nothing here shows that a visit prevents a crash.</b> It counts crashes at the companies picked.</li>
 </ul>
 

@@ -2376,5 +2376,205 @@
    "trucks": 131279.0,
    "crashes": 2180.0
   }
+ },
+ "miles_same_order": {
+  "companies": 224996,
+  "trucks": 4119767.0,
+  "crashes": 72383.0,
+  "picked_size": 60174232800.0,
+  "size": 160935400000.0,
+  "by_chance": 0.357713377,
+  "methods": {
+   "current": {
+    "share": 0.398574251,
+    "crashes": 28850.0,
+    "size": 60174232800.0,
+    "rate": 4.79441094e-07,
+    "companies": 35357.0,
+    "companies_touched": 35357,
+    "with_a_crash": 0.276211217,
+    "share_range": [
+     0.377489373,
+     0.419158876
+    ],
+    "lead": 0.0,
+    "lead_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "approved": {
+    "share": 0.400266558,
+    "crashes": 28972.4943,
+    "size": 60174232800.0,
+    "rate": 4.81476754e-07,
+    "companies": 35218.4588,
+    "companies_touched": 35227,
+    "with_a_crash": 0.276450195,
+    "share_range": [
+     0.379295413,
+     0.419923486
+    ],
+    "lead": 0.00169230736,
+    "lead_range": [
+     -0.00292187951,
+     0.00561520915
+    ]
+   },
+   "simple": {
+    "share": 0.395275753,
+    "crashes": 28611.2448,
+    "size": 60174232800.0,
+    "rate": 4.75473362e-07,
+    "companies": 32702.4224,
+    "companies_touched": 32709,
+    "with_a_crash": 0.284066705,
+    "share_range": [
+     0.374394872,
+     0.416632215
+    ],
+    "lead": -0.00329849806,
+    "lead_range": [
+     -0.0113713666,
+     0.00518438665
+    ]
+   },
+   "glm": {
+    "share": 0.376500394,
+    "crashes": 27252.228,
+    "size": 60174232800.0,
+    "rate": 4.52888666e-07,
+    "companies": 27570.9128,
+    "companies_touched": 27580,
+    "with_a_crash": 0.310817048,
+    "share_range": [
+     0.353892315,
+     0.397598888
+    ],
+    "lead": -0.022073857,
+    "lead_range": [
+     -0.0324084678,
+     -0.0144820718
+    ]
+   },
+   "trees": {
+    "share": 0.372757383,
+    "crashes": 26981.2977,
+    "size": 60174232800.0,
+    "rate": 4.48386234e-07,
+    "companies": 23065.075,
+    "companies_touched": 23073,
+    "with_a_crash": 0.350259903,
+    "share_range": [
+     0.352247251,
+     0.393362414
+    ],
+    "lead": -0.0258168677,
+    "lead_range": [
+     -0.0340508792,
+     -0.0185143941
+    ]
+   }
+  }
+ },
+ "same_mileage": {
+  "companies": 224996,
+  "trucks": 4119767.0,
+  "crashes": 72383.0,
+  "picked_size": 1263789.0,
+  "size": 4119767.0,
+  "by_chance": 0.328544568,
+  "methods": {
+   "current": {
+    "share": 0.398574251,
+    "crashes": 28850.0,
+    "size": 1263789.0,
+    "rate": 0.0228281778,
+    "companies": 35357.0,
+    "companies_touched": 35357,
+    "with_a_crash": 0.276211217,
+    "share_range": [
+     0.377489373,
+     0.419158876
+    ],
+    "lead": 0.0,
+    "lead_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "approved": {
+    "share": 0.399504955,
+    "crashes": 28917.3671,
+    "size": 1263789.0,
+    "rate": 0.0228814835,
+    "companies": 35386.9581,
+    "companies_touched": 35414,
+    "with_a_crash": 0.275592524,
+    "share_range": [
+     0.377920526,
+     0.419274591
+    ],
+    "lead": 0.000930703787,
+    "lead_range": [
+     -0.0038702706,
+     0.00397813607
+    ]
+   },
+   "simple": {
+    "share": 0.442816061,
+    "crashes": 32052.3549,
+    "size": 1263789.0,
+    "rate": 0.0253621094,
+    "companies": 35424.7497,
+    "companies_touched": 35450,
+    "with_a_crash": 0.293089863,
+    "share_range": [
+     0.419703314,
+     0.461592302
+    ],
+    "lead": 0.0442418098,
+    "lead_range": [
+     0.0359250367,
+     0.0489893119
+    ]
+   },
+   "glm": {
+    "share": 0.452787272,
+    "crashes": 32774.1011,
+    "size": 1263789.0,
+    "rate": 0.0259332065,
+    "companies": 35596.2445,
+    "companies_touched": 35623,
+    "with_a_crash": 0.307740839,
+    "share_range": [
+     0.431098671,
+     0.472409095
+    ],
+    "lead": 0.0542130209,
+    "lead_range": [
+     0.0463216212,
+     0.0595381611
+    ]
+   },
+   "trees": {
+    "share": 0.472876084,
+    "crashes": 34228.1896,
+    "size": 1263789.0,
+    "rate": 0.027083785,
+    "companies": 35609.1046,
+    "companies_touched": 35639,
+    "with_a_crash": 0.323107904,
+    "share_range": [
+     0.450319517,
+     0.49177542
+    ],
+    "lead": 0.0743018329,
+    "lead_range": [
+     0.066403962,
+     0.079556794
+    ]
+   }
+  }
  }
 }

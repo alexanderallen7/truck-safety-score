@@ -2212,7 +2212,7 @@
    0.02
   ],
   "text": "-1.2 to 2.0",
-  "note": "The three entries over 60,000 trucks put back, the approved new version: 95% range of the lead"
+  "note": "95% range of the lead"
  },
  "check.big_entries.simple.share": {
   "value": 0.524,
@@ -2230,7 +2230,7 @@
    0.134
   ],
   "text": "9.7 to 13.4",
-  "note": "The three entries over 60,000 trucks put back, the simple rule: 95% range of the lead"
+  "note": "95% range of the lead"
  },
  "check.big_entries.glm.share": {
   "value": 0.549,
@@ -2248,7 +2248,7 @@
    0.157
   ],
   "text": "12.2 to 15.7",
-  "note": "The three entries over 60,000 trucks put back, the GLM: 95% range of the lead"
+  "note": "95% range of the lead"
  },
  "check.big_entries.trees.share": {
   "value": 0.564,
@@ -2266,7 +2266,7 @@
    0.173
   ],
   "text": "13.8 to 17.3",
-  "note": "The three entries over 60,000 trucks put back, boosted trees: 95% range of the lead"
+  "note": "95% range of the lead"
  },
  "check.preventable.companies": {
   "value": 266348,
@@ -3356,45 +3356,317 @@
   "text": "14.1 to 17.0",
   "note": "Models that can't see how often a company is inspected, boosted trees: 95% range of the lead"
  },
+ "check.same_mileage.companies": {
+  "value": 224996,
+  "text": "224,996",
+  "note": "The same trucks among fleets that drive about the same miles per truck: companies"
+ },
+ "check.same_mileage.trucks": {
+  "value": 4119767.0,
+  "text": "4,119,767",
+  "note": "The same trucks among fleets that drive about the same miles per truck: trucks"
+ },
+ "check.same_mileage.crashes": {
+  "value": 72383.0,
+  "text": "72,383",
+  "note": "The same trucks among fleets that drive about the same miles per truck: later crash records"
+ },
+ "check.same_mileage.chance": {
+  "value": 0.328544568,
+  "text": "32.9%",
+  "note": "The same trucks among fleets that drive about the same miles per truck: share a random list with the same trucks would have"
+ },
+ "check.same_mileage.chance_round": {
+  "value": 0.328544568,
+  "text": "33%",
+  "note": "The same trucks among fleets that drive about the same miles per truck: the same, rounded"
+ },
+ "check.same_mileage.picked_part": {
+  "value": 0.3067622513603318,
+  "text": "31%",
+  "note": "The same trucks among fleets that drive about the same miles per truck: part of all trucks or miles on each list"
+ },
+ "check.same_mileage.current.share": {
+  "value": 0.398574251,
+  "text": "39.9%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the government's score: share of later crashes"
+ },
+ "check.same_mileage.current.round": {
+  "value": 0.398574251,
+  "text": "40%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the government's score: the same, rounded"
+ },
+ "check.same_mileage.current.range": {
+  "value": [
+   0.377489373,
+   0.419158876
+  ],
+  "text": "37.7 to 41.9%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the government's score: 95% range"
+ },
+ "check.same_mileage.current.companies": {
+  "value": 35357.0,
+  "text": "35,357",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the government's score: companies on the list"
+ },
+ "check.same_mileage.current.any": {
+  "value": 0.276211217,
+  "text": "27.6%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the government's score: companies on the list with a later crash"
+ },
+ "check.same_mileage.current.none_round": {
+  "value": 0.723788783,
+  "text": "72%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the government's score: companies on the list with none, rounded"
+ },
+ "check.same_mileage.current.rate": {
+  "value": 2.28281778,
+  "text": "2.28",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the government's score: later crash records per 100 trucks on the list"
+ },
+ "check.same_mileage.approved.share": {
+  "value": 0.399504955,
+  "text": "40.0%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: share of later crashes"
+ },
+ "check.same_mileage.approved.round": {
+  "value": 0.399504955,
+  "text": "40%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: the same, rounded"
+ },
+ "check.same_mileage.approved.range": {
+  "value": [
+   0.377920526,
+   0.419274591
+  ],
+  "text": "37.8 to 41.9%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: 95% range"
+ },
+ "check.same_mileage.approved.companies": {
+  "value": 35386.9581,
+  "text": "35,387",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list"
+ },
+ "check.same_mileage.approved.any": {
+  "value": 0.275592524,
+  "text": "27.6%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list with a later crash"
+ },
+ "check.same_mileage.approved.none_round": {
+  "value": 0.724407476,
+  "text": "72%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list with none, rounded"
+ },
+ "check.same_mileage.approved.rate": {
+  "value": 2.28814835,
+  "text": "2.29",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: later crash records per 100 trucks on the list"
+ },
+ "check.same_mileage.approved.lead": {
+  "value": 0.000930703787,
+  "text": "0.1",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: lead over the government's score, in points"
+ },
+ "check.same_mileage.approved.lead_range": {
+  "value": [
+   -0.0038702706,
+   0.00397813607
+  ],
+  "text": "-0.4 to 0.4",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: 95% range of the lead"
+ },
+ "check.same_mileage.simple.share": {
+  "value": 0.442816061,
+  "text": "44.3%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the simple rule: share of later crashes"
+ },
+ "check.same_mileage.simple.round": {
+  "value": 0.442816061,
+  "text": "44%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the simple rule: the same, rounded"
+ },
+ "check.same_mileage.simple.range": {
+  "value": [
+   0.419703314,
+   0.461592302
+  ],
+  "text": "42.0 to 46.2%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the simple rule: 95% range"
+ },
+ "check.same_mileage.simple.companies": {
+  "value": 35424.7497,
+  "text": "35,425",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the simple rule: companies on the list"
+ },
+ "check.same_mileage.simple.any": {
+  "value": 0.293089863,
+  "text": "29.3%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the simple rule: companies on the list with a later crash"
+ },
+ "check.same_mileage.simple.none_round": {
+  "value": 0.7069101369999999,
+  "text": "71%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the simple rule: companies on the list with none, rounded"
+ },
+ "check.same_mileage.simple.rate": {
+  "value": 2.53621094,
+  "text": "2.54",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the simple rule: later crash records per 100 trucks on the list"
+ },
+ "check.same_mileage.simple.lead": {
+  "value": 0.0442418098,
+  "text": "4.4",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the simple rule: lead over the government's score, in points"
+ },
+ "check.same_mileage.simple.lead_range": {
+  "value": [
+   0.0359250367,
+   0.0489893119
+  ],
+  "text": "3.6 to 4.9",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the simple rule: 95% range of the lead"
+ },
+ "check.same_mileage.glm.share": {
+  "value": 0.452787272,
+  "text": "45.3%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the GLM: share of later crashes"
+ },
+ "check.same_mileage.glm.round": {
+  "value": 0.452787272,
+  "text": "45%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the GLM: the same, rounded"
+ },
+ "check.same_mileage.glm.range": {
+  "value": [
+   0.431098671,
+   0.472409095
+  ],
+  "text": "43.1 to 47.2%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the GLM: 95% range"
+ },
+ "check.same_mileage.glm.companies": {
+  "value": 35596.2445,
+  "text": "35,596",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the GLM: companies on the list"
+ },
+ "check.same_mileage.glm.any": {
+  "value": 0.307740839,
+  "text": "30.8%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the GLM: companies on the list with a later crash"
+ },
+ "check.same_mileage.glm.none_round": {
+  "value": 0.692259161,
+  "text": "69%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the GLM: companies on the list with none, rounded"
+ },
+ "check.same_mileage.glm.rate": {
+  "value": 2.59332065,
+  "text": "2.59",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the GLM: later crash records per 100 trucks on the list"
+ },
+ "check.same_mileage.glm.lead": {
+  "value": 0.0542130209,
+  "text": "5.4",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the GLM: lead over the government's score, in points"
+ },
+ "check.same_mileage.glm.lead_range": {
+  "value": [
+   0.0463216212,
+   0.0595381611
+  ],
+  "text": "4.6 to 6.0",
+  "note": "The same trucks among fleets that drive about the same miles per truck, the GLM: 95% range of the lead"
+ },
+ "check.same_mileage.trees.share": {
+  "value": 0.472876084,
+  "text": "47.3%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, boosted trees: share of later crashes"
+ },
+ "check.same_mileage.trees.round": {
+  "value": 0.472876084,
+  "text": "47%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, boosted trees: the same, rounded"
+ },
+ "check.same_mileage.trees.range": {
+  "value": [
+   0.450319517,
+   0.49177542
+  ],
+  "text": "45.0 to 49.2%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, boosted trees: 95% range"
+ },
+ "check.same_mileage.trees.companies": {
+  "value": 35609.1046,
+  "text": "35,609",
+  "note": "The same trucks among fleets that drive about the same miles per truck, boosted trees: companies on the list"
+ },
+ "check.same_mileage.trees.any": {
+  "value": 0.323107904,
+  "text": "32.3%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, boosted trees: companies on the list with a later crash"
+ },
+ "check.same_mileage.trees.none_round": {
+  "value": 0.676892096,
+  "text": "68%",
+  "note": "The same trucks among fleets that drive about the same miles per truck, boosted trees: companies on the list with none, rounded"
+ },
+ "check.same_mileage.trees.rate": {
+  "value": 2.7083785,
+  "text": "2.71",
+  "note": "The same trucks among fleets that drive about the same miles per truck, boosted trees: later crash records per 100 trucks on the list"
+ },
+ "check.same_mileage.trees.lead": {
+  "value": 0.0743018329,
+  "text": "7.4",
+  "note": "The same trucks among fleets that drive about the same miles per truck, boosted trees: lead over the government's score, in points"
+ },
+ "check.same_mileage.trees.lead_range": {
+  "value": [
+   0.066403962,
+   0.079556794
+  ],
+  "text": "6.6 to 8.0",
+  "note": "The same trucks among fleets that drive about the same miles per truck, boosted trees: 95% range of the lead"
+ },
  "check.miles.companies": {
   "value": 224996,
   "text": "224,996",
-  "note": "The same miles in place of the same trucks: companies"
+  "note": "The same miles, with each list put in order of crashes per mile: companies"
  },
  "check.miles.trucks": {
   "value": 4119767.0,
   "text": "4,119,767",
-  "note": "The same miles in place of the same trucks: trucks"
+  "note": "The same miles, with each list put in order of crashes per mile: trucks"
  },
  "check.miles.crashes": {
   "value": 72383.0,
   "text": "72,383",
-  "note": "The same miles in place of the same trucks: later crash records"
+  "note": "The same miles, with each list put in order of crashes per mile: later crash records"
  },
  "check.miles.chance": {
   "value": 0.357713377,
   "text": "35.8%",
-  "note": "The same miles in place of the same trucks: share a random list with the same trucks would have"
+  "note": "The same miles, with each list put in order of crashes per mile: share a random list with the same trucks would have"
  },
  "check.miles.chance_round": {
   "value": 0.357713377,
   "text": "36%",
-  "note": "The same miles in place of the same trucks: the same, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile: the same, rounded"
  },
  "check.miles.picked_part": {
   "value": 0.37390302444334805,
   "text": "37%",
-  "note": "The same miles in place of the same trucks: part of all trucks or miles on each list"
+  "note": "The same miles, with each list put in order of crashes per mile: part of all trucks or miles on each list"
  },
  "check.miles.current.share": {
   "value": 0.398574251,
   "text": "39.9%",
-  "note": "The same miles in place of the same trucks, the government's score: share of later crashes"
+  "note": "The same miles, with each list put in order of crashes per mile, the government's score: share of later crashes"
  },
  "check.miles.current.round": {
   "value": 0.398574251,
   "text": "40%",
-  "note": "The same miles in place of the same trucks, the government's score: the same, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the government's score: the same, rounded"
  },
  "check.miles.current.range": {
   "value": [
@@ -3402,37 +3674,37 @@
    0.419158876
   ],
   "text": "37.7 to 41.9%",
-  "note": "The same miles in place of the same trucks, the government's score: 95% range"
+  "note": "The same miles, with each list put in order of crashes per mile, the government's score: 95% range"
  },
  "check.miles.current.companies": {
   "value": 35357.0,
   "text": "35,357",
-  "note": "The same miles in place of the same trucks, the government's score: companies on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the government's score: companies on the list"
  },
  "check.miles.current.any": {
   "value": 0.276211217,
   "text": "27.6%",
-  "note": "The same miles in place of the same trucks, the government's score: companies on the list with a later crash"
+  "note": "The same miles, with each list put in order of crashes per mile, the government's score: companies on the list with a later crash"
  },
  "check.miles.current.none_round": {
   "value": 0.723788783,
   "text": "72%",
-  "note": "The same miles in place of the same trucks, the government's score: companies on the list with none, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the government's score: companies on the list with none, rounded"
  },
  "check.miles.current.rate": {
   "value": 0.479441094,
   "text": "0.479",
-  "note": "The same miles in place of the same trucks, the government's score: later crash records per million miles on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the government's score: later crash records per million miles on the list"
  },
  "check.miles.approved.share": {
   "value": 0.400266558,
   "text": "40.0%",
-  "note": "The same miles in place of the same trucks, the approved new version: share of later crashes"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: share of later crashes"
  },
  "check.miles.approved.round": {
   "value": 0.400266558,
   "text": "40%",
-  "note": "The same miles in place of the same trucks, the approved new version: the same, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: the same, rounded"
  },
  "check.miles.approved.range": {
   "value": [
@@ -3440,32 +3712,32 @@
    0.419923486
   ],
   "text": "37.9 to 42.0%",
-  "note": "The same miles in place of the same trucks, the approved new version: 95% range"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: 95% range"
  },
  "check.miles.approved.companies": {
   "value": 35218.4588,
   "text": "35,218",
-  "note": "The same miles in place of the same trucks, the approved new version: companies on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list"
  },
  "check.miles.approved.any": {
   "value": 0.276450195,
   "text": "27.6%",
-  "note": "The same miles in place of the same trucks, the approved new version: companies on the list with a later crash"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list with a later crash"
  },
  "check.miles.approved.none_round": {
   "value": 0.723549805,
   "text": "72%",
-  "note": "The same miles in place of the same trucks, the approved new version: companies on the list with none, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list with none, rounded"
  },
  "check.miles.approved.rate": {
   "value": 0.481476754,
   "text": "0.481",
-  "note": "The same miles in place of the same trucks, the approved new version: later crash records per million miles on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: later crash records per million miles on the list"
  },
  "check.miles.approved.lead": {
   "value": 0.00169230736,
   "text": "0.2",
-  "note": "The same miles in place of the same trucks, the approved new version: lead over the government's score, in points"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: lead over the government's score, in points"
  },
  "check.miles.approved.lead_range": {
   "value": [
@@ -3473,17 +3745,17 @@
    0.00561520915
   ],
   "text": "-0.3 to 0.6",
-  "note": "The same miles in place of the same trucks, the approved new version: 95% range of the lead"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: 95% range of the lead"
  },
  "check.miles.simple.share": {
   "value": 0.526998537,
   "text": "52.7%",
-  "note": "The same miles in place of the same trucks, the simple rule: share of later crashes"
+  "note": "The same miles, with each list put in order of crashes per mile, the simple rule: share of later crashes"
  },
  "check.miles.simple.round": {
   "value": 0.526998537,
   "text": "53%",
-  "note": "The same miles in place of the same trucks, the simple rule: the same, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the simple rule: the same, rounded"
  },
  "check.miles.simple.range": {
   "value": [
@@ -3491,32 +3763,32 @@
    0.54681307
   ],
   "text": "50.3 to 54.7%",
-  "note": "The same miles in place of the same trucks, the simple rule: 95% range"
+  "note": "The same miles, with each list put in order of crashes per mile, the simple rule: 95% range"
  },
  "check.miles.simple.companies": {
   "value": 106590.904,
   "text": "106,591",
-  "note": "The same miles in place of the same trucks, the simple rule: companies on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the simple rule: companies on the list"
  },
  "check.miles.simple.any": {
   "value": 0.150155624,
   "text": "15.0%",
-  "note": "The same miles in place of the same trucks, the simple rule: companies on the list with a later crash"
+  "note": "The same miles, with each list put in order of crashes per mile, the simple rule: companies on the list with a later crash"
  },
  "check.miles.simple.none_round": {
   "value": 0.8498443760000001,
   "text": "85%",
-  "note": "The same miles in place of the same trucks, the simple rule: companies on the list with none, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the simple rule: companies on the list with none, rounded"
  },
  "check.miles.simple.rate": {
   "value": 0.63392142,
   "text": "0.634",
-  "note": "The same miles in place of the same trucks, the simple rule: later crash records per million miles on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the simple rule: later crash records per million miles on the list"
  },
  "check.miles.simple.lead": {
   "value": 0.128424287,
   "text": "12.8",
-  "note": "The same miles in place of the same trucks, the simple rule: lead over the government's score, in points"
+  "note": "The same miles, with each list put in order of crashes per mile, the simple rule: lead over the government's score, in points"
  },
  "check.miles.simple.lead_range": {
   "value": [
@@ -3524,17 +3796,17 @@
    0.135662981
   ],
   "text": "11.9 to 13.6",
-  "note": "The same miles in place of the same trucks, the simple rule: 95% range of the lead"
+  "note": "The same miles, with each list put in order of crashes per mile, the simple rule: 95% range of the lead"
  },
  "check.miles.glm.share": {
   "value": 0.530851889,
   "text": "53.1%",
-  "note": "The same miles in place of the same trucks, the GLM: share of later crashes"
+  "note": "The same miles, with each list put in order of crashes per mile, the GLM: share of later crashes"
  },
  "check.miles.glm.round": {
   "value": 0.530851889,
   "text": "53%",
-  "note": "The same miles in place of the same trucks, the GLM: the same, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the GLM: the same, rounded"
  },
  "check.miles.glm.range": {
   "value": [
@@ -3542,32 +3814,32 @@
    0.550082794
   ],
   "text": "50.9 to 55.0%",
-  "note": "The same miles in place of the same trucks, the GLM: 95% range"
+  "note": "The same miles, with each list put in order of crashes per mile, the GLM: 95% range"
  },
  "check.miles.glm.companies": {
   "value": 100349.19,
   "text": "100,349",
-  "note": "The same miles in place of the same trucks, the GLM: companies on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the GLM: companies on the list"
  },
  "check.miles.glm.any": {
   "value": 0.16121237,
   "text": "16.1%",
-  "note": "The same miles in place of the same trucks, the GLM: companies on the list with a later crash"
+  "note": "The same miles, with each list put in order of crashes per mile, the GLM: companies on the list with a later crash"
  },
  "check.miles.glm.none_round": {
   "value": 0.83878763,
   "text": "84%",
-  "note": "The same miles in place of the same trucks, the GLM: companies on the list with none, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the GLM: companies on the list with none, rounded"
  },
  "check.miles.glm.rate": {
   "value": 0.6385565799999999,
   "text": "0.639",
-  "note": "The same miles in place of the same trucks, the GLM: later crash records per million miles on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the GLM: later crash records per million miles on the list"
  },
  "check.miles.glm.lead": {
   "value": 0.132277639,
   "text": "13.2",
-  "note": "The same miles in place of the same trucks, the GLM: lead over the government's score, in points"
+  "note": "The same miles, with each list put in order of crashes per mile, the GLM: lead over the government's score, in points"
  },
  "check.miles.glm.lead_range": {
   "value": [
@@ -3575,17 +3847,17 @@
    0.14074678
   ],
   "text": "12.4 to 14.1",
-  "note": "The same miles in place of the same trucks, the GLM: 95% range of the lead"
+  "note": "The same miles, with each list put in order of crashes per mile, the GLM: 95% range of the lead"
  },
  "check.miles.trees.share": {
   "value": 0.545216486,
   "text": "54.5%",
-  "note": "The same miles in place of the same trucks, boosted trees: share of later crashes"
+  "note": "The same miles, with each list put in order of crashes per mile, boosted trees: share of later crashes"
  },
  "check.miles.trees.round": {
   "value": 0.545216486,
   "text": "55%",
-  "note": "The same miles in place of the same trucks, boosted trees: the same, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, boosted trees: the same, rounded"
  },
  "check.miles.trees.range": {
   "value": [
@@ -3593,32 +3865,32 @@
    0.565141611
   ],
   "text": "52.2 to 56.5%",
-  "note": "The same miles in place of the same trucks, boosted trees: 95% range"
+  "note": "The same miles, with each list put in order of crashes per mile, boosted trees: 95% range"
  },
  "check.miles.trees.companies": {
   "value": 94715.241,
   "text": "94,715",
-  "note": "The same miles in place of the same trucks, boosted trees: companies on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, boosted trees: companies on the list"
  },
  "check.miles.trees.any": {
   "value": 0.175439444,
   "text": "17.5%",
-  "note": "The same miles in place of the same trucks, boosted trees: companies on the list with a later crash"
+  "note": "The same miles, with each list put in order of crashes per mile, boosted trees: companies on the list with a later crash"
  },
  "check.miles.trees.none_round": {
   "value": 0.824560556,
   "text": "82%",
-  "note": "The same miles in place of the same trucks, boosted trees: companies on the list with none, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, boosted trees: companies on the list with none, rounded"
  },
  "check.miles.trees.rate": {
   "value": 0.655835614,
   "text": "0.656",
-  "note": "The same miles in place of the same trucks, boosted trees: later crash records per million miles on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, boosted trees: later crash records per million miles on the list"
  },
  "check.miles.trees.lead": {
   "value": 0.146642235,
   "text": "14.7",
-  "note": "The same miles in place of the same trucks, boosted trees: lead over the government's score, in points"
+  "note": "The same miles, with each list put in order of crashes per mile, boosted trees: lead over the government's score, in points"
  },
  "check.miles.trees.lead_range": {
   "value": [
@@ -3626,7 +3898,279 @@
    0.154451048
   ],
   "text": "13.8 to 15.4",
-  "note": "The same miles in place of the same trucks, boosted trees: 95% range of the lead"
+  "note": "The same miles, with each list put in order of crashes per mile, boosted trees: 95% range of the lead"
+ },
+ "check.miles_same_order.companies": {
+  "value": 224996,
+  "text": "224,996",
+  "note": "The same miles, with each list in the main test's order: companies"
+ },
+ "check.miles_same_order.trucks": {
+  "value": 4119767.0,
+  "text": "4,119,767",
+  "note": "The same miles, with each list in the main test's order: trucks"
+ },
+ "check.miles_same_order.crashes": {
+  "value": 72383.0,
+  "text": "72,383",
+  "note": "The same miles, with each list in the main test's order: later crash records"
+ },
+ "check.miles_same_order.chance": {
+  "value": 0.357713377,
+  "text": "35.8%",
+  "note": "The same miles, with each list in the main test's order: share a random list with the same trucks would have"
+ },
+ "check.miles_same_order.chance_round": {
+  "value": 0.357713377,
+  "text": "36%",
+  "note": "The same miles, with each list in the main test's order: the same, rounded"
+ },
+ "check.miles_same_order.picked_part": {
+  "value": 0.37390302444334805,
+  "text": "37%",
+  "note": "The same miles, with each list in the main test's order: part of all trucks or miles on each list"
+ },
+ "check.miles_same_order.current.share": {
+  "value": 0.398574251,
+  "text": "39.9%",
+  "note": "The same miles, with each list in the main test's order, the government's score: share of later crashes"
+ },
+ "check.miles_same_order.current.round": {
+  "value": 0.398574251,
+  "text": "40%",
+  "note": "The same miles, with each list in the main test's order, the government's score: the same, rounded"
+ },
+ "check.miles_same_order.current.range": {
+  "value": [
+   0.377489373,
+   0.419158876
+  ],
+  "text": "37.7 to 41.9%",
+  "note": "The same miles, with each list in the main test's order, the government's score: 95% range"
+ },
+ "check.miles_same_order.current.companies": {
+  "value": 35357.0,
+  "text": "35,357",
+  "note": "The same miles, with each list in the main test's order, the government's score: companies on the list"
+ },
+ "check.miles_same_order.current.any": {
+  "value": 0.276211217,
+  "text": "27.6%",
+  "note": "The same miles, with each list in the main test's order, the government's score: companies on the list with a later crash"
+ },
+ "check.miles_same_order.current.none_round": {
+  "value": 0.723788783,
+  "text": "72%",
+  "note": "The same miles, with each list in the main test's order, the government's score: companies on the list with none, rounded"
+ },
+ "check.miles_same_order.current.rate": {
+  "value": 0.479441094,
+  "text": "0.479",
+  "note": "The same miles, with each list in the main test's order, the government's score: later crash records per million miles on the list"
+ },
+ "check.miles_same_order.approved.share": {
+  "value": 0.400266558,
+  "text": "40.0%",
+  "note": "The same miles, with each list in the main test's order, the approved new version: share of later crashes"
+ },
+ "check.miles_same_order.approved.round": {
+  "value": 0.400266558,
+  "text": "40%",
+  "note": "The same miles, with each list in the main test's order, the approved new version: the same, rounded"
+ },
+ "check.miles_same_order.approved.range": {
+  "value": [
+   0.379295413,
+   0.419923486
+  ],
+  "text": "37.9 to 42.0%",
+  "note": "The same miles, with each list in the main test's order, the approved new version: 95% range"
+ },
+ "check.miles_same_order.approved.companies": {
+  "value": 35218.4588,
+  "text": "35,218",
+  "note": "The same miles, with each list in the main test's order, the approved new version: companies on the list"
+ },
+ "check.miles_same_order.approved.any": {
+  "value": 0.276450195,
+  "text": "27.6%",
+  "note": "The same miles, with each list in the main test's order, the approved new version: companies on the list with a later crash"
+ },
+ "check.miles_same_order.approved.none_round": {
+  "value": 0.723549805,
+  "text": "72%",
+  "note": "The same miles, with each list in the main test's order, the approved new version: companies on the list with none, rounded"
+ },
+ "check.miles_same_order.approved.rate": {
+  "value": 0.481476754,
+  "text": "0.481",
+  "note": "The same miles, with each list in the main test's order, the approved new version: later crash records per million miles on the list"
+ },
+ "check.miles_same_order.approved.lead": {
+  "value": 0.00169230736,
+  "text": "0.2",
+  "note": "The same miles, with each list in the main test's order, the approved new version: lead over the government's score, in points"
+ },
+ "check.miles_same_order.approved.lead_range": {
+  "value": [
+   -0.00292187951,
+   0.00561520915
+  ],
+  "text": "-0.3 to 0.6",
+  "note": "The same miles, with each list in the main test's order, the approved new version: 95% range of the lead"
+ },
+ "check.miles_same_order.simple.share": {
+  "value": 0.395275753,
+  "text": "39.5%",
+  "note": "The same miles, with each list in the main test's order, the simple rule: share of later crashes"
+ },
+ "check.miles_same_order.simple.round": {
+  "value": 0.395275753,
+  "text": "40%",
+  "note": "The same miles, with each list in the main test's order, the simple rule: the same, rounded"
+ },
+ "check.miles_same_order.simple.range": {
+  "value": [
+   0.374394872,
+   0.416632215
+  ],
+  "text": "37.4 to 41.7%",
+  "note": "The same miles, with each list in the main test's order, the simple rule: 95% range"
+ },
+ "check.miles_same_order.simple.companies": {
+  "value": 32702.4224,
+  "text": "32,702",
+  "note": "The same miles, with each list in the main test's order, the simple rule: companies on the list"
+ },
+ "check.miles_same_order.simple.any": {
+  "value": 0.284066705,
+  "text": "28.4%",
+  "note": "The same miles, with each list in the main test's order, the simple rule: companies on the list with a later crash"
+ },
+ "check.miles_same_order.simple.none_round": {
+  "value": 0.715933295,
+  "text": "72%",
+  "note": "The same miles, with each list in the main test's order, the simple rule: companies on the list with none, rounded"
+ },
+ "check.miles_same_order.simple.rate": {
+  "value": 0.47547336199999995,
+  "text": "0.475",
+  "note": "The same miles, with each list in the main test's order, the simple rule: later crash records per million miles on the list"
+ },
+ "check.miles_same_order.simple.lead": {
+  "value": -0.00329849806,
+  "text": "-0.3",
+  "note": "The same miles, with each list in the main test's order, the simple rule: lead over the government's score, in points"
+ },
+ "check.miles_same_order.simple.lead_range": {
+  "value": [
+   -0.0113713666,
+   0.00518438665
+  ],
+  "text": "-1.1 to 0.5",
+  "note": "The same miles, with each list in the main test's order, the simple rule: 95% range of the lead"
+ },
+ "check.miles_same_order.glm.share": {
+  "value": 0.376500394,
+  "text": "37.7%",
+  "note": "The same miles, with each list in the main test's order, the GLM: share of later crashes"
+ },
+ "check.miles_same_order.glm.round": {
+  "value": 0.376500394,
+  "text": "38%",
+  "note": "The same miles, with each list in the main test's order, the GLM: the same, rounded"
+ },
+ "check.miles_same_order.glm.range": {
+  "value": [
+   0.353892315,
+   0.397598888
+  ],
+  "text": "35.4 to 39.8%",
+  "note": "The same miles, with each list in the main test's order, the GLM: 95% range"
+ },
+ "check.miles_same_order.glm.companies": {
+  "value": 27570.9128,
+  "text": "27,571",
+  "note": "The same miles, with each list in the main test's order, the GLM: companies on the list"
+ },
+ "check.miles_same_order.glm.any": {
+  "value": 0.310817048,
+  "text": "31.1%",
+  "note": "The same miles, with each list in the main test's order, the GLM: companies on the list with a later crash"
+ },
+ "check.miles_same_order.glm.none_round": {
+  "value": 0.689182952,
+  "text": "69%",
+  "note": "The same miles, with each list in the main test's order, the GLM: companies on the list with none, rounded"
+ },
+ "check.miles_same_order.glm.rate": {
+  "value": 0.452888666,
+  "text": "0.453",
+  "note": "The same miles, with each list in the main test's order, the GLM: later crash records per million miles on the list"
+ },
+ "check.miles_same_order.glm.lead": {
+  "value": -0.022073857,
+  "text": "-2.2",
+  "note": "The same miles, with each list in the main test's order, the GLM: lead over the government's score, in points"
+ },
+ "check.miles_same_order.glm.lead_range": {
+  "value": [
+   -0.0324084678,
+   -0.0144820718
+  ],
+  "text": "-3.2 to -1.4",
+  "note": "The same miles, with each list in the main test's order, the GLM: 95% range of the lead"
+ },
+ "check.miles_same_order.trees.share": {
+  "value": 0.372757383,
+  "text": "37.3%",
+  "note": "The same miles, with each list in the main test's order, boosted trees: share of later crashes"
+ },
+ "check.miles_same_order.trees.round": {
+  "value": 0.372757383,
+  "text": "37%",
+  "note": "The same miles, with each list in the main test's order, boosted trees: the same, rounded"
+ },
+ "check.miles_same_order.trees.range": {
+  "value": [
+   0.352247251,
+   0.393362414
+  ],
+  "text": "35.2 to 39.3%",
+  "note": "The same miles, with each list in the main test's order, boosted trees: 95% range"
+ },
+ "check.miles_same_order.trees.companies": {
+  "value": 23065.075,
+  "text": "23,065",
+  "note": "The same miles, with each list in the main test's order, boosted trees: companies on the list"
+ },
+ "check.miles_same_order.trees.any": {
+  "value": 0.350259903,
+  "text": "35.0%",
+  "note": "The same miles, with each list in the main test's order, boosted trees: companies on the list with a later crash"
+ },
+ "check.miles_same_order.trees.none_round": {
+  "value": 0.649740097,
+  "text": "65%",
+  "note": "The same miles, with each list in the main test's order, boosted trees: companies on the list with none, rounded"
+ },
+ "check.miles_same_order.trees.rate": {
+  "value": 0.448386234,
+  "text": "0.448",
+  "note": "The same miles, with each list in the main test's order, boosted trees: later crash records per million miles on the list"
+ },
+ "check.miles_same_order.trees.lead": {
+  "value": -0.0258168677,
+  "text": "-2.6",
+  "note": "The same miles, with each list in the main test's order, boosted trees: lead over the government's score, in points"
+ },
+ "check.miles_same_order.trees.lead_range": {
+  "value": [
+   -0.0340508792,
+   -0.0185143941
+  ],
+  "text": "-3.4 to -1.9",
+  "note": "The same miles, with each list in the main test's order, boosted trees: 95% range of the lead"
  },
  "check.part1.companies": {
   "value": 266348,
@@ -7179,6 +7723,131 @@
   "text": "4.3 to 23.2",
   "note": "1,000 or more trucks, fleet size filed before the date, boosted trees: 95% range of the lead"
  },
+ "miles.companies": {
+  "value": 224996,
+  "text": "224,996",
+  "note": "Companies with usable mileage"
+ },
+ "miles.everyone": {
+  "value": 0.449764314,
+  "text": "0.450",
+  "note": "Later crash records per million miles, everyone with usable mileage"
+ },
+ "miles.current.rate": {
+  "value": 0.479441094,
+  "text": "0.479",
+  "note": "The main test's list, the government's score: later crash records per million miles"
+ },
+ "miles.current.range": {
+  "value": [
+   4.63086578e-07,
+   4.97845446e-07
+  ],
+  "text": "0.463 to 0.498",
+  "note": "95% range"
+ },
+ "miles.current.per_truck": {
+  "value": 47614.1451,
+  "text": "47,614",
+  "note": "The main test's list, the government's score: miles per truck a year"
+ },
+ "miles.current.more": {
+  "value": 0.0,
+  "text": "0%",
+  "note": "The main test's list, the government's score: more miles per truck than the government's list"
+ },
+ "miles.approved.rate": {
+  "value": 0.47702678400000004,
+  "text": "0.477",
+  "note": "The main test's list, the approved new version: later crash records per million miles"
+ },
+ "miles.approved.range": {
+  "value": [
+   4.60582768e-07,
+   4.95374621e-07
+  ],
+  "text": "0.461 to 0.495",
+  "note": "95% range"
+ },
+ "miles.approved.per_truck": {
+  "value": 48229.0193,
+  "text": "48,229",
+  "note": "The main test's list, the approved new version: miles per truck a year"
+ },
+ "miles.approved.more": {
+  "value": 0.012913687701598509,
+  "text": "1%",
+  "note": "The main test's list, the approved new version: more miles per truck than the government's list"
+ },
+ "miles.simple.rate": {
+  "value": 0.454476113,
+  "text": "0.454",
+  "note": "The main test's list, the simple rule: later crash records per million miles"
+ },
+ "miles.simple.range": {
+  "value": [
+   4.39881084e-07,
+   4.69916984e-07
+  ],
+  "text": "0.440 to 0.470",
+  "note": "95% range"
+ },
+ "miles.simple.per_truck": {
+  "value": 63859.6711,
+  "text": "63,860",
+  "note": "The main test's list, the simple rule: miles per truck a year"
+ },
+ "miles.simple.more": {
+  "value": 0.34119117262067555,
+  "text": "34%",
+  "note": "The main test's list, the simple rule: more miles per truck than the government's list"
+ },
+ "miles.glm.rate": {
+  "value": 0.440700766,
+  "text": "0.441",
+  "note": "The main test's list, the GLM: later crash records per million miles"
+ },
+ "miles.glm.range": {
+  "value": [
+   4.27759648e-07,
+   4.53528785e-07
+  ],
+  "text": "0.428 to 0.454",
+  "note": "95% range"
+ },
+ "miles.glm.per_truck": {
+  "value": 68648.147,
+  "text": "68,648",
+  "note": "The main test's list, the GLM: miles per truck a year"
+ },
+ "miles.glm.more": {
+  "value": 0.4417595203237199,
+  "text": "44%",
+  "note": "The main test's list, the GLM: more miles per truck than the government's list"
+ },
+ "miles.trees.rate": {
+  "value": 0.437500795,
+  "text": "0.438",
+  "note": "The main test's list, boosted trees: later crash records per million miles"
+ },
+ "miles.trees.range": {
+  "value": [
+   4.24598744e-07,
+   4.49699616e-07
+  ],
+  "text": "0.425 to 0.450",
+  "note": "95% range"
+ },
+ "miles.trees.per_truck": {
+  "value": 70944.1422,
+  "text": "70,944",
+  "note": "The main test's list, boosted trees: miles per truck a year"
+ },
+ "miles.trees.more": {
+  "value": 0.48998038400147603,
+  "text": "49%",
+  "note": "The main test's list, boosted trees: more miles per truck than the government's list"
+ },
  "check.put_back.added_companies": {
   "value": 4094,
   "text": "4,094",
@@ -7210,19 +7879,32 @@
   "note": "Check 5: put back and missing from the public company file too"
  },
  "check.count": {
-  "value": 14,
-  "text": "14",
+  "value": 16,
+  "text": "16",
   "note": "Checks that repeat the main comparison"
  },
- "check.smallest_lead": {
-  "value": 0.109697481,
-  "text": "11.0",
-  "note": "The smallest lead of boosted trees in any check, in points"
+ "check.ahead_in": {
+  "value": 15,
+  "text": "15",
+  "note": "Checks where boosted trees lead and the range stays above zero"
  },
- "check.smallest_low": {
-  "value": 0.0936177637,
-  "text": "9.4",
-  "note": "The lowest end of any check's range, in points"
+ "check.smallest_lead": {
+  "value": 0.0743018329,
+  "text": "7.4",
+  "note": "The smallest lead of boosted trees among those, in points"
+ },
+ "check.behind": {
+  "value": 0.0258168677,
+  "text": "2.6",
+  "note": "Same miles, main test's order: how far boosted trees trail, in points"
+ },
+ "check.behind_range": {
+  "value": [
+   -0.0340508792,
+   -0.0185143941
+  ],
+  "text": "1.9 to 3.4",
+  "note": "95% range"
  },
  "dates.march.companies": {
   "value": 269575,

@@ -33,14 +33,15 @@ def outcomes_for(db, f, start, end, folder=WORK):
     return f
 
 
-def contest(f, methods, outcome="later", size="trucks", cells=None):
-    """methods maps a name to the column it ranks by. 'current' is always in."""
+def contest(f, methods, outcome="later", size="trucks", cells=None, reorder=True):
+    """methods maps a name to the column it ranks by. 'current' is always in. reorder=False keeps each method's order by
+    crashes per truck even when something else is being shared out."""
     keep = f[f[size].notna() & (f[size] > 0)]
     where = band(keep.trucks) if cells is None else cells(keep)
     c = Contest(keep[size], keep[outcome], keep.flagged, where)
     for name, column in methods.items():
         score = keep[column]
-        if size != "trucks" and column not in ("new_over", "over"):
+        if reorder and size != "trucks" and column not in ("new_over", "over"):
             score = score * keep.trucks / keep[size]        # expected crashes per mile, or per truck on another count
         c.order(name, score)
     return c, keep

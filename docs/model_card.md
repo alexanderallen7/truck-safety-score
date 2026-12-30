@@ -4,7 +4,7 @@
 
 **Owner and version.** Alex Allen, December 2026. The methods were frozen at commit `5220d55`, and `docs/freeze.json` has their fingerprint.
 
-**Data.** Public files from the Federal Motor Carrier Safety Administration, saved December 29, 2026: 8.3 million inspections, 13.7 million violations and 1.7 million crash records since 2018. A record counts on a date only if it had arrived by then.
+**Data.** Public files from the Federal Motor Carrier Safety Administration, saved December 29, 2026: 8.3 million inspections, 13.7 million violations and 1.7 million crash records since 2018. An inspection, violation or crash record counts on a date only if it had arrived by then. Fleet size, mileage and cargo come from today's company file.
 
 **Who's in it.** Companies registered for interstate work with at least one truck and an inspection in the past year. 266,348 companies in the main test.
 
@@ -20,10 +20,11 @@
 
 The trees expected 72,692 crash records in the main test and 78,724 happened, so the level was off by 7.7%.
 
-**Checks.** 14 repeats of the main comparison, a look-ahead test that moved 0 forecasts, and a match of the rebuilt score with the published one. All of them are on the method page.
+**Checks.** 16 repeats of the main comparison, a look-ahead test that moved 0 forecasts, and a match of the rebuilt score with the published one. All of them are on the method page.
 
 **Limits.**
-- Crash records don't show fault, and the model partly picks up how far trucks drive.
+- Crash records don't show fault.
+- More than half of the lead is how far trucks drive. Its picks drive 49% more miles per truck than the government's, and had 0.438 crash records per million miles against 0.479. Among fleets with about the same miles per truck, the lead is 7.4 points.
 - Fleet sizes are self-reported and only today's are public.
 - It leads by the least among companies with one to four trucks, 5.9 points.
 - 67% of the companies it picks had no crash record in the ten months that followed.

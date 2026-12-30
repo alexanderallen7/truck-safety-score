@@ -23,7 +23,8 @@ Forecasts made December 1, 2025, and crashes counted from then to September 30, 
 - A random list would have 27.0%.
 - The approved new version of the score, which isn't in use yet, does about the same as the current one.
 - October 2026 was held back until every method was frozen and then scored once: 54.8% for the trees and 39.9% for the government's score, a lead of 14.8 points (12.9 to 16.4).
-- In 14 checks on the main result, the smallest lead was 11.0 points.
+- **More than half of the lead is mileage.** The trees' picks drive 49% more miles per truck than the government's. Among fleets that drive about the same, the lead is 7.4 points (6.6 to 8.0). Per million miles, the trees' picks had 0.438 crash records and the government's had 0.479.
+- The trees lead in 15 of 16 checks, by at least 7.4 points. With the same miles and the lists in the same order, they trail by 2.6.
 
 ## Does the rebuilt score match?
 

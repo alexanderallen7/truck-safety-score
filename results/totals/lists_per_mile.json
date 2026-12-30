@@ -1,0 +1,74 @@
+{
+ "companies": 224996,
+ "everyone": {
+  "per_mile": 4.49764314e-07,
+  "miles_per_truck": 39064.1996
+ },
+ "methods": {
+  "current": {
+   "per_mile": 4.79441094e-07,
+   "per_mile_range": [
+    4.63086578e-07,
+    4.97845446e-07
+   ],
+   "against_current": [
+    0.0,
+    0.0
+   ],
+   "per_truck": 0.0228281778,
+   "miles_per_truck": 47614.1451
+  },
+  "approved": {
+   "per_mile": 4.77026784e-07,
+   "per_mile_range": [
+    4.60582768e-07,
+    4.95374621e-07
+   ],
+   "against_current": [
+    -1.05695542e-08,
+    5.59657158e-09
+   ],
+   "per_truck": 0.023006534,
+   "miles_per_truck": 48229.0193
+  },
+  "simple": {
+   "per_mile": 4.54476113e-07,
+   "per_mile_range": [
+    4.39881084e-07,
+    4.69916984e-07
+   ],
+   "against_current": [
+    -3.96521368e-08,
+    -1.23443065e-08
+   ],
+   "per_truck": 0.0290226951,
+   "miles_per_truck": 63859.6711
+  },
+  "glm": {
+   "per_mile": 4.40700766e-07,
+   "per_mile_range": [
+    4.27759648e-07,
+    4.53528785e-07
+   ],
+   "against_current": [
+    -5.17934829e-08,
+    -2.61591547e-08
+   ],
+   "per_truck": 0.030253291,
+   "miles_per_truck": 68648.147
+  },
+  "trees": {
+   "per_mile": 4.37500795e-07,
+   "per_mile_range": [
+    4.24598744e-07,
+    4.49699616e-07
+   ],
+   "against_current": [
+    -5.54709719e-08,
+    -2.94877236e-08
+   ],
+   "per_truck": 0.0310381186,
+   "miles_per_truck": 70944.1422
+  }
+ }
+}

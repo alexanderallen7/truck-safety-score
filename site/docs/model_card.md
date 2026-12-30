@@ -4,7 +4,7 @@
 
 **Owner and version.** Alex Allen, December 2026. The methods were frozen at commit `{{ n("october.commit") }}`, and `docs/freeze.json` has their fingerprint.
 
-**Data.** Public files from the Federal Motor Carrier Safety Administration, saved December 29, 2026: {{ n("data.inspections_million") }} inspections, {{ n("data.violations_million") }} violations and {{ n("data.crashes_million") }} crash records since 2018. A record counts on a date only if it had arrived by then.
+**Data.** Public files from the Federal Motor Carrier Safety Administration, saved December 29, 2026: {{ n("data.inspections_million") }} inspections, {{ n("data.violations_million") }} violations and {{ n("data.crashes_million") }} crash records since 2018. An inspection, violation or crash record counts on a date only if it had arrived by then. Fleet size, mileage and cargo come from today's company file.
 
 **Who's in it.** Companies registered for interstate work with at least one truck and an inspection in the past year. {{ n("main.companies") }} companies in the main test.
 
@@ -23,7 +23,8 @@ The trees expected {{ n("model.trees.expected") }} crash records in the main tes
 **Checks.** {{ n("check.count") }} repeats of the main comparison, a look-ahead test that moved {{ n("check.ahead.moved") }} forecasts, and a match of the rebuilt score with the published one. All of them are on the method page.
 
 **Limits.**
-- Crash records don't show fault, and the model partly picks up how far trucks drive.
+- Crash records don't show fault.
+- More than half of the lead is how far trucks drive. Its picks drive {{ n("miles.trees.more") }} more miles per truck than the government's, and had {{ n("miles.trees.rate") }} crash records per million miles against {{ n("miles.current.rate") }}. Among fleets with about the same miles per truck, the lead is {{ n("check.same_mileage.trees.lead") }} points.
 - Fleet sizes are self-reported and only today's are public.
 - It leads by the least among companies with one to four trucks, {{ n("size.s1.trees.lead") }} points.
 - {{ n("main.trees.none_round") }} of the companies it picks had no crash record in the ten months that followed.

@@ -35,6 +35,13 @@ def day(d):
 
 def contest(r, key, res, what):
     """One table: each method's share, range, lead and rates."""
+    if "companies" not in res:          # only the shares are kept for a check that a few companies decide
+        for m, v in res["methods"].items():
+            r.add(f"{key}.{m}.share", v["share"], percent(v["share"]), f"{what}, {WHO[m]}: share of later crashes")
+            if m != "current":
+                r.add(f"{key}.{m}.lead", v["lead"], points(v["lead"]), f"{what}, {WHO[m]}: lead over the government's score, in points")
+                r.add(f"{key}.{m}.lead_range", v["lead_range"], f"{points(v['lead_range'][0])} to {points(v['lead_range'][1])}", "95% range of the lead")
+        return
     r.add(f"{key}.companies", res["companies"], whole(res["companies"]), f"{what}: companies")
     r.add(f"{key}.trucks", res["trucks"], whole(res["trucks"]), f"{what}: trucks")
     r.add(f"{key}.crashes", res["crashes"], whole(res["crashes"]), f"{what}: later crash records")
@@ -64,7 +71,8 @@ CHECKS = {
     "put_back": "Closed and missing companies put back", "big_entries": "The three entries over 60,000 trucks put back",
     "preventable": "Crashes ruled not preventable taken out", "hurt": "Only crashes with an injury or a death",
     "same_state": "The same trucks in each state too", "no_activity": "Models that can't see how often a company is inspected",
-    "miles": "The same miles in place of the same trucks",
+    "same_mileage": "The same trucks among fleets that drive about the same miles per truck",
+    "miles": "The same miles, with each list put in order of crashes per mile", "miles_same_order": "The same miles, with each list in the main test's order",
 }
 
 
@@ -85,6 +93,16 @@ def contests(r):
     for name in SIZES:
         contest(r, f"size.{SLUG[name]}", c["sizes"][name], f"{name} trucks")
         contest(r, f"size.{SLUG[name]}_filed", c["sizes_filed"][name], f"{name} trucks, fleet size filed before the date")
+    drive = totals("lists_per_mile")
+    r.add("miles.companies", drive["companies"], whole(drive["companies"]), "Companies with usable mileage")
+    r.add("miles.everyone", drive["everyone"]["per_mile"] * 1e6, number(drive["everyone"]["per_mile"] * 1e6, 3), "Later crash records per million miles, everyone with usable mileage")
+    for m, v in drive["methods"].items():
+        who = f"The main test's list, {WHO[m]}"
+        r.add(f"miles.{m}.rate", v["per_mile"] * 1e6, number(v["per_mile"] * 1e6, 3), f"{who}: later crash records per million miles")
+        r.add(f"miles.{m}.range", v["per_mile_range"], " to ".join(number(x * 1e6, 3) for x in v["per_mile_range"]), "95% range")
+        r.add(f"miles.{m}.per_truck", v["miles_per_truck"], whole(v["miles_per_truck"]), f"{who}: miles per truck a year")
+        r.add(f"miles.{m}.more", v["miles_per_truck"] / drive["methods"]["current"]["miles_per_truck"] - 1,
+              percent(v["miles_per_truck"] / drive["methods"]["current"]["miles_per_truck"] - 1, 0), f"{who}: more miles per truck than the government's list")
     added = c["put_back"]["added"]
     for k, what in (("companies", "companies put back"), ("inspections", "inspections put back"), ("in_test", "put back and in the test"),
                     ("in_the_public_company_file", "put back that have closed"), ("crashes", "later crash records at those in the test")):
@@ -92,10 +110,14 @@ def contests(r):
     r.add("check.put_back.held_back", added["companies"] - added["in_the_public_company_file"], whole(added["companies"] - added["in_the_public_company_file"]),
           "Check 5: put back and missing from the public company file too")
     leads = [res["methods"]["trees"] for k, res in c.items() if k in CHECKS] + [res["methods"]["trees"] for res in c["parts"].values()]
-    low = min(leads, key=lambda m: m["lead"])
+    ahead = [m for m in leads if m["lead_range"][0] > 0]
+    low = min(ahead, key=lambda m: m["lead"])
     r.add("check.count", len(leads), whole(len(leads)), "Checks that repeat the main comparison")
-    r.add("check.smallest_lead", low["lead"], points(low["lead"]), "The smallest lead of boosted trees in any check, in points")
-    r.add("check.smallest_low", min(m["lead_range"][0] for m in leads), points(min(m["lead_range"][0] for m in leads)), "The lowest end of any check's range, in points")
+    r.add("check.ahead_in", len(ahead), whole(len(ahead)), "Checks where boosted trees lead and the range stays above zero")
+    r.add("check.smallest_lead", low["lead"], points(low["lead"]), "The smallest lead of boosted trees among those, in points")
+    behind = c["miles_same_order"]["methods"]["trees"]
+    r.add("check.behind", -behind["lead"], points(-behind["lead"]), "Same miles, main test's order: how far boosted trees trail, in points")
+    r.add("check.behind_range", behind["lead_range"], f"{points(-behind['lead_range'][1])} to {points(-behind['lead_range'][0])}", "95% range")
     d = totals("dates")
     for when in ("march", "june"):
         contest(r, f"dates.{when}", d[when], f"Forecast date {day(DATES[when][0])}")

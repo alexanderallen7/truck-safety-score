@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 from tss import fair_test, forecast, history, models, put_back
-from tss.contest import band
+from tss.contest import DRAWS, SEED, band, interval
 from tss.fair_test import DATES, SIZES, main_group, result, show
 from tss.stage import ROOT, WORK, connect
 
@@ -68,6 +68,50 @@ def mileage_group(f):
     return f[per.between(1_000, 200_000)]
 
 
+def shares_only(r):
+    """Three companies are the whole difference between this check and the main test, so subtracting one from the other
+    would describe a single company. Rounded shares are all that's kept."""
+    return {"methods": {m: {k: ([round(x, 3) for x in v[k]] if k.endswith("range") else round(v[k], 3))
+                            for k in ("share", "share_range", "lead", "lead_range") if k in v} for m, v in r["methods"].items()}}
+
+
+def lists_per_mile(g):
+    """The main test's own lists, for companies with usable mileage: how far their trucks drive, and crashes per mile."""
+    c, keep = fair_test.contest(g, METHODS)
+    use = mileage_group(keep)
+    names = ["current", *METHODS]
+    part = np.array([pd.Series(c.part(m), index=keep.index)[use.index].to_numpy() for m in names])
+    crashes, miles, trucks = (use[x].to_numpy(float) for x in ("later", "miles", "trucks"))
+    draws = []
+    for i in range(DRAWS):
+        w = np.bincount(np.random.default_rng([SEED, i]).integers(0, len(use), len(use)), minlength=len(use))
+        draws.append((part * crashes) @ w / ((part * miles) @ w))
+    d = np.array(draws)
+    out = {"companies": len(use), "everyone": {"per_mile": crashes.sum() / miles.sum(), "miles_per_truck": miles.sum() / trucks.sum()}, "methods": {}}
+    for i, m in enumerate(names):
+        out["methods"][m] = {"per_mile": part[i] @ crashes / (part[i] @ miles), "per_mile_range": interval(d[:, i]),
+                             "against_current": interval(d[:, i] - d[:, 0]), "per_truck": part[i] @ crashes / (part[i] @ trucks),
+                             "miles_per_truck": part[i] @ miles / (part[i] @ trucks)}
+    return out
+
+
+def same_mileage(k):
+    """Fleet-size band and fifth of miles per truck inside it."""
+    b = band(k.trucks)
+    fifth = (k.miles / k.trucks).groupby(b).transform(lambda x: pd.qcut(x.rank(method="first"), 5, labels=False))
+    return b * 10 + fifth.to_numpy(int)
+
+
+def mileage(g, keep):
+    """How much of the lead is how far trucks drive. The first is the plan's second measure. The other three were added
+    after a review found that the main lists turn around per mile (plan entry 21)."""
+    m = mileage_group(g)
+    keep("miles", result(m, METHODS, size="miles"))
+    keep("miles_same_order", result(m, METHODS, size="miles", reorder=False))
+    keep("same_mileage", result(m, METHODS, cells=same_mileage))
+    fair_test.save("lists_per_mile", lists_per_mile(g))
+
+
 def spread(f):
     """Each method on each part of the period."""
     months = sorted(c for c in f if c.startswith("later_20"))
@@ -107,8 +151,8 @@ def all_checks(db):
     g = main_group(f).copy()
     out = {}
 
-    def keep(name, r):
-        out[name] = r
+    def keep(name, r, cut=None):
+        out[name] = cut(r) if cut else r
         for label, one in (r.items() if "methods" not in r else [("", r)]):
             say(f"{name} {label}", one)
         print(round(time.time() - t), "s", flush=True)
@@ -123,12 +167,12 @@ def all_checks(db):
     keep("corrected", result(g, METHODS, size="corrected", cells=lambda k: band(k.corrected)))
     keep("filed_and_fits", result(s[fits_trucks_seen(s)], METHODS))
     keep("parts", spread(g))
-    keep("big_entries", result(f, METHODS))
+    keep("big_entries", result(f, METHODS), shares_only)
     keep("preventable", result(g, METHODS, outcome="later_preventable"))
     keep("hurt", result(g, METHODS, outcome="later_hurt"))
     states = pd.factorize(g.state.fillna("none"))[0]
     keep("same_state", result(g, METHODS, cells=lambda k: band(k.trucks) * 1000 + states[g.index.get_indexer(k.index)], hold=True))
-    keep("miles", result(mileage_group(g), METHODS, size="miles"))
+    mileage(g, keep)
     keep("sizes", by_size(g))
     keep("sizes_filed", by_size(s))
 
@@ -156,6 +200,18 @@ def other_dates(db):
     return out
 
 
+def mileage_only():
+    """The mileage step on its own, from the saved snapshot, added to what's there."""
+    out = json.loads((fair_test.TOTALS / "checks.json").read_text())
+
+    def keep(name, r):
+        out[name] = r
+        say(name, r)
+
+    mileage(main_group(pd.read_parquet(WORK / "snap_main.parquet")).copy(), keep)
+    fair_test.save("checks", out)
+
+
 if __name__ == "__main__":
     db = connect()
     step = sys.argv[1] if len(sys.argv) > 1 else "all"
@@ -165,3 +221,5 @@ if __name__ == "__main__":
         all_checks(db)
     if step in ("dates", "all"):
         other_dates(db)
+    if step == "mileage":
+        mileage_only()

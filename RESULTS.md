@@ -1222,16 +1222,16 @@ The ways the result could be wrong.
 | `check.big_entries.current.share` | 41.0% | The three entries over 60,000 trucks put back, the government's score: share of later crashes |
 | `check.big_entries.approved.share` | 41.5% | The three entries over 60,000 trucks put back, the approved new version: share of later crashes |
 | `check.big_entries.approved.lead` | 0.5 | The three entries over 60,000 trucks put back, the approved new version: lead over the government's score, in points |
-| `check.big_entries.approved.lead_range` | -1.2 to 2.0 | The three entries over 60,000 trucks put back, the approved new version: 95% range of the lead |
+| `check.big_entries.approved.lead_range` | -1.2 to 2.0 | 95% range of the lead |
 | `check.big_entries.simple.share` | 52.4% | The three entries over 60,000 trucks put back, the simple rule: share of later crashes |
 | `check.big_entries.simple.lead` | 11.4 | The three entries over 60,000 trucks put back, the simple rule: lead over the government's score, in points |
-| `check.big_entries.simple.lead_range` | 9.7 to 13.4 | The three entries over 60,000 trucks put back, the simple rule: 95% range of the lead |
+| `check.big_entries.simple.lead_range` | 9.7 to 13.4 | 95% range of the lead |
 | `check.big_entries.glm.share` | 54.9% | The three entries over 60,000 trucks put back, the GLM: share of later crashes |
 | `check.big_entries.glm.lead` | 13.9 | The three entries over 60,000 trucks put back, the GLM: lead over the government's score, in points |
-| `check.big_entries.glm.lead_range` | 12.2 to 15.7 | The three entries over 60,000 trucks put back, the GLM: 95% range of the lead |
+| `check.big_entries.glm.lead_range` | 12.2 to 15.7 | 95% range of the lead |
 | `check.big_entries.trees.share` | 56.4% | The three entries over 60,000 trucks put back, boosted trees: share of later crashes |
 | `check.big_entries.trees.lead` | 15.4 | The three entries over 60,000 trucks put back, boosted trees: lead over the government's score, in points |
-| `check.big_entries.trees.lead_range` | 13.8 to 17.3 | The three entries over 60,000 trucks put back, boosted trees: 95% range of the lead |
+| `check.big_entries.trees.lead_range` | 13.8 to 17.3 | 95% range of the lead |
 | `check.preventable.companies` | 266,348 | Crashes ruled not preventable taken out: companies |
 | `check.preventable.trucks` | 4,719,961 | Crashes ruled not preventable taken out: trucks |
 | `check.preventable.crashes` | 72,260 | Crashes ruled not preventable taken out: later crash records |
@@ -1428,55 +1428,153 @@ The ways the result could be wrong.
 | `check.no_activity.trees.rate` | 3.16 | Models that can't see how often a company is inspected, boosted trees: later crash records per 100 trucks on the list |
 | `check.no_activity.trees.lead` | 15.7 | Models that can't see how often a company is inspected, boosted trees: lead over the government's score, in points |
 | `check.no_activity.trees.lead_range` | 14.1 to 17.0 | Models that can't see how often a company is inspected, boosted trees: 95% range of the lead |
-| `check.miles.companies` | 224,996 | The same miles in place of the same trucks: companies |
-| `check.miles.trucks` | 4,119,767 | The same miles in place of the same trucks: trucks |
-| `check.miles.crashes` | 72,383 | The same miles in place of the same trucks: later crash records |
-| `check.miles.chance` | 35.8% | The same miles in place of the same trucks: share a random list with the same trucks would have |
-| `check.miles.chance_round` | 36% | The same miles in place of the same trucks: the same, rounded |
-| `check.miles.picked_part` | 37% | The same miles in place of the same trucks: part of all trucks or miles on each list |
-| `check.miles.current.share` | 39.9% | The same miles in place of the same trucks, the government's score: share of later crashes |
-| `check.miles.current.round` | 40% | The same miles in place of the same trucks, the government's score: the same, rounded |
-| `check.miles.current.range` | 37.7 to 41.9% | The same miles in place of the same trucks, the government's score: 95% range |
-| `check.miles.current.companies` | 35,357 | The same miles in place of the same trucks, the government's score: companies on the list |
-| `check.miles.current.any` | 27.6% | The same miles in place of the same trucks, the government's score: companies on the list with a later crash |
-| `check.miles.current.none_round` | 72% | The same miles in place of the same trucks, the government's score: companies on the list with none, rounded |
-| `check.miles.current.rate` | 0.479 | The same miles in place of the same trucks, the government's score: later crash records per million miles on the list |
-| `check.miles.approved.share` | 40.0% | The same miles in place of the same trucks, the approved new version: share of later crashes |
-| `check.miles.approved.round` | 40% | The same miles in place of the same trucks, the approved new version: the same, rounded |
-| `check.miles.approved.range` | 37.9 to 42.0% | The same miles in place of the same trucks, the approved new version: 95% range |
-| `check.miles.approved.companies` | 35,218 | The same miles in place of the same trucks, the approved new version: companies on the list |
-| `check.miles.approved.any` | 27.6% | The same miles in place of the same trucks, the approved new version: companies on the list with a later crash |
-| `check.miles.approved.none_round` | 72% | The same miles in place of the same trucks, the approved new version: companies on the list with none, rounded |
-| `check.miles.approved.rate` | 0.481 | The same miles in place of the same trucks, the approved new version: later crash records per million miles on the list |
-| `check.miles.approved.lead` | 0.2 | The same miles in place of the same trucks, the approved new version: lead over the government's score, in points |
-| `check.miles.approved.lead_range` | -0.3 to 0.6 | The same miles in place of the same trucks, the approved new version: 95% range of the lead |
-| `check.miles.simple.share` | 52.7% | The same miles in place of the same trucks, the simple rule: share of later crashes |
-| `check.miles.simple.round` | 53% | The same miles in place of the same trucks, the simple rule: the same, rounded |
-| `check.miles.simple.range` | 50.3 to 54.7% | The same miles in place of the same trucks, the simple rule: 95% range |
-| `check.miles.simple.companies` | 106,591 | The same miles in place of the same trucks, the simple rule: companies on the list |
-| `check.miles.simple.any` | 15.0% | The same miles in place of the same trucks, the simple rule: companies on the list with a later crash |
-| `check.miles.simple.none_round` | 85% | The same miles in place of the same trucks, the simple rule: companies on the list with none, rounded |
-| `check.miles.simple.rate` | 0.634 | The same miles in place of the same trucks, the simple rule: later crash records per million miles on the list |
-| `check.miles.simple.lead` | 12.8 | The same miles in place of the same trucks, the simple rule: lead over the government's score, in points |
-| `check.miles.simple.lead_range` | 11.9 to 13.6 | The same miles in place of the same trucks, the simple rule: 95% range of the lead |
-| `check.miles.glm.share` | 53.1% | The same miles in place of the same trucks, the GLM: share of later crashes |
-| `check.miles.glm.round` | 53% | The same miles in place of the same trucks, the GLM: the same, rounded |
-| `check.miles.glm.range` | 50.9 to 55.0% | The same miles in place of the same trucks, the GLM: 95% range |
-| `check.miles.glm.companies` | 100,349 | The same miles in place of the same trucks, the GLM: companies on the list |
-| `check.miles.glm.any` | 16.1% | The same miles in place of the same trucks, the GLM: companies on the list with a later crash |
-| `check.miles.glm.none_round` | 84% | The same miles in place of the same trucks, the GLM: companies on the list with none, rounded |
-| `check.miles.glm.rate` | 0.639 | The same miles in place of the same trucks, the GLM: later crash records per million miles on the list |
-| `check.miles.glm.lead` | 13.2 | The same miles in place of the same trucks, the GLM: lead over the government's score, in points |
-| `check.miles.glm.lead_range` | 12.4 to 14.1 | The same miles in place of the same trucks, the GLM: 95% range of the lead |
-| `check.miles.trees.share` | 54.5% | The same miles in place of the same trucks, boosted trees: share of later crashes |
-| `check.miles.trees.round` | 55% | The same miles in place of the same trucks, boosted trees: the same, rounded |
-| `check.miles.trees.range` | 52.2 to 56.5% | The same miles in place of the same trucks, boosted trees: 95% range |
-| `check.miles.trees.companies` | 94,715 | The same miles in place of the same trucks, boosted trees: companies on the list |
-| `check.miles.trees.any` | 17.5% | The same miles in place of the same trucks, boosted trees: companies on the list with a later crash |
-| `check.miles.trees.none_round` | 82% | The same miles in place of the same trucks, boosted trees: companies on the list with none, rounded |
-| `check.miles.trees.rate` | 0.656 | The same miles in place of the same trucks, boosted trees: later crash records per million miles on the list |
-| `check.miles.trees.lead` | 14.7 | The same miles in place of the same trucks, boosted trees: lead over the government's score, in points |
-| `check.miles.trees.lead_range` | 13.8 to 15.4 | The same miles in place of the same trucks, boosted trees: 95% range of the lead |
+| `check.same_mileage.companies` | 224,996 | The same trucks among fleets that drive about the same miles per truck: companies |
+| `check.same_mileage.trucks` | 4,119,767 | The same trucks among fleets that drive about the same miles per truck: trucks |
+| `check.same_mileage.crashes` | 72,383 | The same trucks among fleets that drive about the same miles per truck: later crash records |
+| `check.same_mileage.chance` | 32.9% | The same trucks among fleets that drive about the same miles per truck: share a random list with the same trucks would have |
+| `check.same_mileage.chance_round` | 33% | The same trucks among fleets that drive about the same miles per truck: the same, rounded |
+| `check.same_mileage.picked_part` | 31% | The same trucks among fleets that drive about the same miles per truck: part of all trucks or miles on each list |
+| `check.same_mileage.current.share` | 39.9% | The same trucks among fleets that drive about the same miles per truck, the government's score: share of later crashes |
+| `check.same_mileage.current.round` | 40% | The same trucks among fleets that drive about the same miles per truck, the government's score: the same, rounded |
+| `check.same_mileage.current.range` | 37.7 to 41.9% | The same trucks among fleets that drive about the same miles per truck, the government's score: 95% range |
+| `check.same_mileage.current.companies` | 35,357 | The same trucks among fleets that drive about the same miles per truck, the government's score: companies on the list |
+| `check.same_mileage.current.any` | 27.6% | The same trucks among fleets that drive about the same miles per truck, the government's score: companies on the list with a later crash |
+| `check.same_mileage.current.none_round` | 72% | The same trucks among fleets that drive about the same miles per truck, the government's score: companies on the list with none, rounded |
+| `check.same_mileage.current.rate` | 2.28 | The same trucks among fleets that drive about the same miles per truck, the government's score: later crash records per 100 trucks on the list |
+| `check.same_mileage.approved.share` | 40.0% | The same trucks among fleets that drive about the same miles per truck, the approved new version: share of later crashes |
+| `check.same_mileage.approved.round` | 40% | The same trucks among fleets that drive about the same miles per truck, the approved new version: the same, rounded |
+| `check.same_mileage.approved.range` | 37.8 to 41.9% | The same trucks among fleets that drive about the same miles per truck, the approved new version: 95% range |
+| `check.same_mileage.approved.companies` | 35,387 | The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list |
+| `check.same_mileage.approved.any` | 27.6% | The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list with a later crash |
+| `check.same_mileage.approved.none_round` | 72% | The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list with none, rounded |
+| `check.same_mileage.approved.rate` | 2.29 | The same trucks among fleets that drive about the same miles per truck, the approved new version: later crash records per 100 trucks on the list |
+| `check.same_mileage.approved.lead` | 0.1 | The same trucks among fleets that drive about the same miles per truck, the approved new version: lead over the government's score, in points |
+| `check.same_mileage.approved.lead_range` | -0.4 to 0.4 | The same trucks among fleets that drive about the same miles per truck, the approved new version: 95% range of the lead |
+| `check.same_mileage.simple.share` | 44.3% | The same trucks among fleets that drive about the same miles per truck, the simple rule: share of later crashes |
+| `check.same_mileage.simple.round` | 44% | The same trucks among fleets that drive about the same miles per truck, the simple rule: the same, rounded |
+| `check.same_mileage.simple.range` | 42.0 to 46.2% | The same trucks among fleets that drive about the same miles per truck, the simple rule: 95% range |
+| `check.same_mileage.simple.companies` | 35,425 | The same trucks among fleets that drive about the same miles per truck, the simple rule: companies on the list |
+| `check.same_mileage.simple.any` | 29.3% | The same trucks among fleets that drive about the same miles per truck, the simple rule: companies on the list with a later crash |
+| `check.same_mileage.simple.none_round` | 71% | The same trucks among fleets that drive about the same miles per truck, the simple rule: companies on the list with none, rounded |
+| `check.same_mileage.simple.rate` | 2.54 | The same trucks among fleets that drive about the same miles per truck, the simple rule: later crash records per 100 trucks on the list |
+| `check.same_mileage.simple.lead` | 4.4 | The same trucks among fleets that drive about the same miles per truck, the simple rule: lead over the government's score, in points |
+| `check.same_mileage.simple.lead_range` | 3.6 to 4.9 | The same trucks among fleets that drive about the same miles per truck, the simple rule: 95% range of the lead |
+| `check.same_mileage.glm.share` | 45.3% | The same trucks among fleets that drive about the same miles per truck, the GLM: share of later crashes |
+| `check.same_mileage.glm.round` | 45% | The same trucks among fleets that drive about the same miles per truck, the GLM: the same, rounded |
+| `check.same_mileage.glm.range` | 43.1 to 47.2% | The same trucks among fleets that drive about the same miles per truck, the GLM: 95% range |
+| `check.same_mileage.glm.companies` | 35,596 | The same trucks among fleets that drive about the same miles per truck, the GLM: companies on the list |
+| `check.same_mileage.glm.any` | 30.8% | The same trucks among fleets that drive about the same miles per truck, the GLM: companies on the list with a later crash |
+| `check.same_mileage.glm.none_round` | 69% | The same trucks among fleets that drive about the same miles per truck, the GLM: companies on the list with none, rounded |
+| `check.same_mileage.glm.rate` | 2.59 | The same trucks among fleets that drive about the same miles per truck, the GLM: later crash records per 100 trucks on the list |
+| `check.same_mileage.glm.lead` | 5.4 | The same trucks among fleets that drive about the same miles per truck, the GLM: lead over the government's score, in points |
+| `check.same_mileage.glm.lead_range` | 4.6 to 6.0 | The same trucks among fleets that drive about the same miles per truck, the GLM: 95% range of the lead |
+| `check.same_mileage.trees.share` | 47.3% | The same trucks among fleets that drive about the same miles per truck, boosted trees: share of later crashes |
+| `check.same_mileage.trees.round` | 47% | The same trucks among fleets that drive about the same miles per truck, boosted trees: the same, rounded |
+| `check.same_mileage.trees.range` | 45.0 to 49.2% | The same trucks among fleets that drive about the same miles per truck, boosted trees: 95% range |
+| `check.same_mileage.trees.companies` | 35,609 | The same trucks among fleets that drive about the same miles per truck, boosted trees: companies on the list |
+| `check.same_mileage.trees.any` | 32.3% | The same trucks among fleets that drive about the same miles per truck, boosted trees: companies on the list with a later crash |
+| `check.same_mileage.trees.none_round` | 68% | The same trucks among fleets that drive about the same miles per truck, boosted trees: companies on the list with none, rounded |
+| `check.same_mileage.trees.rate` | 2.71 | The same trucks among fleets that drive about the same miles per truck, boosted trees: later crash records per 100 trucks on the list |
+| `check.same_mileage.trees.lead` | 7.4 | The same trucks among fleets that drive about the same miles per truck, boosted trees: lead over the government's score, in points |
+| `check.same_mileage.trees.lead_range` | 6.6 to 8.0 | The same trucks among fleets that drive about the same miles per truck, boosted trees: 95% range of the lead |
+| `check.miles.companies` | 224,996 | The same miles, with each list put in order of crashes per mile: companies |
+| `check.miles.trucks` | 4,119,767 | The same miles, with each list put in order of crashes per mile: trucks |
+| `check.miles.crashes` | 72,383 | The same miles, with each list put in order of crashes per mile: later crash records |
+| `check.miles.chance` | 35.8% | The same miles, with each list put in order of crashes per mile: share a random list with the same trucks would have |
+| `check.miles.chance_round` | 36% | The same miles, with each list put in order of crashes per mile: the same, rounded |
+| `check.miles.picked_part` | 37% | The same miles, with each list put in order of crashes per mile: part of all trucks or miles on each list |
+| `check.miles.current.share` | 39.9% | The same miles, with each list put in order of crashes per mile, the government's score: share of later crashes |
+| `check.miles.current.round` | 40% | The same miles, with each list put in order of crashes per mile, the government's score: the same, rounded |
+| `check.miles.current.range` | 37.7 to 41.9% | The same miles, with each list put in order of crashes per mile, the government's score: 95% range |
+| `check.miles.current.companies` | 35,357 | The same miles, with each list put in order of crashes per mile, the government's score: companies on the list |
+| `check.miles.current.any` | 27.6% | The same miles, with each list put in order of crashes per mile, the government's score: companies on the list with a later crash |
+| `check.miles.current.none_round` | 72% | The same miles, with each list put in order of crashes per mile, the government's score: companies on the list with none, rounded |
+| `check.miles.current.rate` | 0.479 | The same miles, with each list put in order of crashes per mile, the government's score: later crash records per million miles on the list |
+| `check.miles.approved.share` | 40.0% | The same miles, with each list put in order of crashes per mile, the approved new version: share of later crashes |
+| `check.miles.approved.round` | 40% | The same miles, with each list put in order of crashes per mile, the approved new version: the same, rounded |
+| `check.miles.approved.range` | 37.9 to 42.0% | The same miles, with each list put in order of crashes per mile, the approved new version: 95% range |
+| `check.miles.approved.companies` | 35,218 | The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list |
+| `check.miles.approved.any` | 27.6% | The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list with a later crash |
+| `check.miles.approved.none_round` | 72% | The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list with none, rounded |
+| `check.miles.approved.rate` | 0.481 | The same miles, with each list put in order of crashes per mile, the approved new version: later crash records per million miles on the list |
+| `check.miles.approved.lead` | 0.2 | The same miles, with each list put in order of crashes per mile, the approved new version: lead over the government's score, in points |
+| `check.miles.approved.lead_range` | -0.3 to 0.6 | The same miles, with each list put in order of crashes per mile, the approved new version: 95% range of the lead |
+| `check.miles.simple.share` | 52.7% | The same miles, with each list put in order of crashes per mile, the simple rule: share of later crashes |
+| `check.miles.simple.round` | 53% | The same miles, with each list put in order of crashes per mile, the simple rule: the same, rounded |
+| `check.miles.simple.range` | 50.3 to 54.7% | The same miles, with each list put in order of crashes per mile, the simple rule: 95% range |
+| `check.miles.simple.companies` | 106,591 | The same miles, with each list put in order of crashes per mile, the simple rule: companies on the list |
+| `check.miles.simple.any` | 15.0% | The same miles, with each list put in order of crashes per mile, the simple rule: companies on the list with a later crash |
+| `check.miles.simple.none_round` | 85% | The same miles, with each list put in order of crashes per mile, the simple rule: companies on the list with none, rounded |
+| `check.miles.simple.rate` | 0.634 | The same miles, with each list put in order of crashes per mile, the simple rule: later crash records per million miles on the list |
+| `check.miles.simple.lead` | 12.8 | The same miles, with each list put in order of crashes per mile, the simple rule: lead over the government's score, in points |
+| `check.miles.simple.lead_range` | 11.9 to 13.6 | The same miles, with each list put in order of crashes per mile, the simple rule: 95% range of the lead |
+| `check.miles.glm.share` | 53.1% | The same miles, with each list put in order of crashes per mile, the GLM: share of later crashes |
+| `check.miles.glm.round` | 53% | The same miles, with each list put in order of crashes per mile, the GLM: the same, rounded |
+| `check.miles.glm.range` | 50.9 to 55.0% | The same miles, with each list put in order of crashes per mile, the GLM: 95% range |
+| `check.miles.glm.companies` | 100,349 | The same miles, with each list put in order of crashes per mile, the GLM: companies on the list |
+| `check.miles.glm.any` | 16.1% | The same miles, with each list put in order of crashes per mile, the GLM: companies on the list with a later crash |
+| `check.miles.glm.none_round` | 84% | The same miles, with each list put in order of crashes per mile, the GLM: companies on the list with none, rounded |
+| `check.miles.glm.rate` | 0.639 | The same miles, with each list put in order of crashes per mile, the GLM: later crash records per million miles on the list |
+| `check.miles.glm.lead` | 13.2 | The same miles, with each list put in order of crashes per mile, the GLM: lead over the government's score, in points |
+| `check.miles.glm.lead_range` | 12.4 to 14.1 | The same miles, with each list put in order of crashes per mile, the GLM: 95% range of the lead |
+| `check.miles.trees.share` | 54.5% | The same miles, with each list put in order of crashes per mile, boosted trees: share of later crashes |
+| `check.miles.trees.round` | 55% | The same miles, with each list put in order of crashes per mile, boosted trees: the same, rounded |
+| `check.miles.trees.range` | 52.2 to 56.5% | The same miles, with each list put in order of crashes per mile, boosted trees: 95% range |
+| `check.miles.trees.companies` | 94,715 | The same miles, with each list put in order of crashes per mile, boosted trees: companies on the list |
+| `check.miles.trees.any` | 17.5% | The same miles, with each list put in order of crashes per mile, boosted trees: companies on the list with a later crash |
+| `check.miles.trees.none_round` | 82% | The same miles, with each list put in order of crashes per mile, boosted trees: companies on the list with none, rounded |
+| `check.miles.trees.rate` | 0.656 | The same miles, with each list put in order of crashes per mile, boosted trees: later crash records per million miles on the list |
+| `check.miles.trees.lead` | 14.7 | The same miles, with each list put in order of crashes per mile, boosted trees: lead over the government's score, in points |
+| `check.miles.trees.lead_range` | 13.8 to 15.4 | The same miles, with each list put in order of crashes per mile, boosted trees: 95% range of the lead |
+| `check.miles_same_order.companies` | 224,996 | The same miles, with each list in the main test's order: companies |
+| `check.miles_same_order.trucks` | 4,119,767 | The same miles, with each list in the main test's order: trucks |
+| `check.miles_same_order.crashes` | 72,383 | The same miles, with each list in the main test's order: later crash records |
+| `check.miles_same_order.chance` | 35.8% | The same miles, with each list in the main test's order: share a random list with the same trucks would have |
+| `check.miles_same_order.chance_round` | 36% | The same miles, with each list in the main test's order: the same, rounded |
+| `check.miles_same_order.picked_part` | 37% | The same miles, with each list in the main test's order: part of all trucks or miles on each list |
+| `check.miles_same_order.current.share` | 39.9% | The same miles, with each list in the main test's order, the government's score: share of later crashes |
+| `check.miles_same_order.current.round` | 40% | The same miles, with each list in the main test's order, the government's score: the same, rounded |
+| `check.miles_same_order.current.range` | 37.7 to 41.9% | The same miles, with each list in the main test's order, the government's score: 95% range |
+| `check.miles_same_order.current.companies` | 35,357 | The same miles, with each list in the main test's order, the government's score: companies on the list |
+| `check.miles_same_order.current.any` | 27.6% | The same miles, with each list in the main test's order, the government's score: companies on the list with a later crash |
+| `check.miles_same_order.current.none_round` | 72% | The same miles, with each list in the main test's order, the government's score: companies on the list with none, rounded |
+| `check.miles_same_order.current.rate` | 0.479 | The same miles, with each list in the main test's order, the government's score: later crash records per million miles on the list |
+| `check.miles_same_order.approved.share` | 40.0% | The same miles, with each list in the main test's order, the approved new version: share of later crashes |
+| `check.miles_same_order.approved.round` | 40% | The same miles, with each list in the main test's order, the approved new version: the same, rounded |
+| `check.miles_same_order.approved.range` | 37.9 to 42.0% | The same miles, with each list in the main test's order, the approved new version: 95% range |
+| `check.miles_same_order.approved.companies` | 35,218 | The same miles, with each list in the main test's order, the approved new version: companies on the list |
+| `check.miles_same_order.approved.any` | 27.6% | The same miles, with each list in the main test's order, the approved new version: companies on the list with a later crash |
+| `check.miles_same_order.approved.none_round` | 72% | The same miles, with each list in the main test's order, the approved new version: companies on the list with none, rounded |
+| `check.miles_same_order.approved.rate` | 0.481 | The same miles, with each list in the main test's order, the approved new version: later crash records per million miles on the list |
+| `check.miles_same_order.approved.lead` | 0.2 | The same miles, with each list in the main test's order, the approved new version: lead over the government's score, in points |
+| `check.miles_same_order.approved.lead_range` | -0.3 to 0.6 | The same miles, with each list in the main test's order, the approved new version: 95% range of the lead |
+| `check.miles_same_order.simple.share` | 39.5% | The same miles, with each list in the main test's order, the simple rule: share of later crashes |
+| `check.miles_same_order.simple.round` | 40% | The same miles, with each list in the main test's order, the simple rule: the same, rounded |
+| `check.miles_same_order.simple.range` | 37.4 to 41.7% | The same miles, with each list in the main test's order, the simple rule: 95% range |
+| `check.miles_same_order.simple.companies` | 32,702 | The same miles, with each list in the main test's order, the simple rule: companies on the list |
+| `check.miles_same_order.simple.any` | 28.4% | The same miles, with each list in the main test's order, the simple rule: companies on the list with a later crash |
+| `check.miles_same_order.simple.none_round` | 72% | The same miles, with each list in the main test's order, the simple rule: companies on the list with none, rounded |
+| `check.miles_same_order.simple.rate` | 0.475 | The same miles, with each list in the main test's order, the simple rule: later crash records per million miles on the list |
+| `check.miles_same_order.simple.lead` | -0.3 | The same miles, with each list in the main test's order, the simple rule: lead over the government's score, in points |
+| `check.miles_same_order.simple.lead_range` | -1.1 to 0.5 | The same miles, with each list in the main test's order, the simple rule: 95% range of the lead |
+| `check.miles_same_order.glm.share` | 37.7% | The same miles, with each list in the main test's order, the GLM: share of later crashes |
+| `check.miles_same_order.glm.round` | 38% | The same miles, with each list in the main test's order, the GLM: the same, rounded |
+| `check.miles_same_order.glm.range` | 35.4 to 39.8% | The same miles, with each list in the main test's order, the GLM: 95% range |
+| `check.miles_same_order.glm.companies` | 27,571 | The same miles, with each list in the main test's order, the GLM: companies on the list |
+| `check.miles_same_order.glm.any` | 31.1% | The same miles, with each list in the main test's order, the GLM: companies on the list with a later crash |
+| `check.miles_same_order.glm.none_round` | 69% | The same miles, with each list in the main test's order, the GLM: companies on the list with none, rounded |
+| `check.miles_same_order.glm.rate` | 0.453 | The same miles, with each list in the main test's order, the GLM: later crash records per million miles on the list |
+| `check.miles_same_order.glm.lead` | -2.2 | The same miles, with each list in the main test's order, the GLM: lead over the government's score, in points |
+| `check.miles_same_order.glm.lead_range` | -3.2 to -1.4 | The same miles, with each list in the main test's order, the GLM: 95% range of the lead |
+| `check.miles_same_order.trees.share` | 37.3% | The same miles, with each list in the main test's order, boosted trees: share of later crashes |
+| `check.miles_same_order.trees.round` | 37% | The same miles, with each list in the main test's order, boosted trees: the same, rounded |
+| `check.miles_same_order.trees.range` | 35.2 to 39.3% | The same miles, with each list in the main test's order, boosted trees: 95% range |
+| `check.miles_same_order.trees.companies` | 23,065 | The same miles, with each list in the main test's order, boosted trees: companies on the list |
+| `check.miles_same_order.trees.any` | 35.0% | The same miles, with each list in the main test's order, boosted trees: companies on the list with a later crash |
+| `check.miles_same_order.trees.none_round` | 65% | The same miles, with each list in the main test's order, boosted trees: companies on the list with none, rounded |
+| `check.miles_same_order.trees.rate` | 0.448 | The same miles, with each list in the main test's order, boosted trees: later crash records per million miles on the list |
+| `check.miles_same_order.trees.lead` | -2.6 | The same miles, with each list in the main test's order, boosted trees: lead over the government's score, in points |
+| `check.miles_same_order.trees.lead_range` | -3.4 to -1.9 | The same miles, with each list in the main test's order, boosted trees: 95% range of the lead |
 | `check.part1.companies` | 266,348 | Crashes from December 2025 to February 2026: companies |
 | `check.part1.trucks` | 4,719,961 | Crashes from December 2025 to February 2026: trucks |
 | `check.part1.crashes` | 24,928 | Crashes from December 2025 to February 2026: later crash records |
@@ -1633,9 +1731,11 @@ The ways the result could be wrong.
 | `check.put_back.added_in_the_public_company_file` | 3,387 | Check 5: put back that have closed |
 | `check.put_back.added_crashes` | 2,180 | Check 5: later crash records at those in the test |
 | `check.put_back.held_back` | 707 | Check 5: put back and missing from the public company file too |
-| `check.count` | 14 | Checks that repeat the main comparison |
-| `check.smallest_lead` | 11.0 | The smallest lead of boosted trees in any check, in points |
-| `check.smallest_low` | 9.4 | The lowest end of any check's range, in points |
+| `check.count` | 16 | Checks that repeat the main comparison |
+| `check.ahead_in` | 15 | Checks where boosted trees lead and the range stays above zero |
+| `check.smallest_lead` | 7.4 | The smallest lead of boosted trees among those, in points |
+| `check.behind` | 2.6 | Same miles, main test's order: how far boosted trees trail, in points |
+| `check.behind_range` | 1.9 to 3.4 | 95% range |
 | `check.ahead.inspections` | 3,151,769 | Look-ahead test: inspections scrambled |
 | `check.ahead.crashes` | 158,163 | Look-ahead test: crash records scrambled |
 | `check.ahead.fleets` | 534,413 | Look-ahead test: later fleet sizes scrambled, for the companies in check 1 |
@@ -1779,6 +1879,35 @@ Companies picked that had no crash afterward.
 | `wrong.everyone.s100_companies` | 5,513 | Companies of that size |
 | `wrong.everyone.s1000` | 7% | Everyone with 1,000 or more trucks: no crash afterward |
 | `wrong.everyone.s1000_companies` | 394 | Companies of that size |
+
+## miles
+
+The same contest with miles in place of trucks.
+
+| Name | Shown as | What it is |
+|---|---|---|
+| `miles.companies` | 224,996 | Companies with usable mileage |
+| `miles.everyone` | 0.450 | Later crash records per million miles, everyone with usable mileage |
+| `miles.current.rate` | 0.479 | The main test's list, the government's score: later crash records per million miles |
+| `miles.current.range` | 0.463 to 0.498 | 95% range |
+| `miles.current.per_truck` | 47,614 | The main test's list, the government's score: miles per truck a year |
+| `miles.current.more` | 0% | The main test's list, the government's score: more miles per truck than the government's list |
+| `miles.approved.rate` | 0.477 | The main test's list, the approved new version: later crash records per million miles |
+| `miles.approved.range` | 0.461 to 0.495 | 95% range |
+| `miles.approved.per_truck` | 48,229 | The main test's list, the approved new version: miles per truck a year |
+| `miles.approved.more` | 1% | The main test's list, the approved new version: more miles per truck than the government's list |
+| `miles.simple.rate` | 0.454 | The main test's list, the simple rule: later crash records per million miles |
+| `miles.simple.range` | 0.440 to 0.470 | 95% range |
+| `miles.simple.per_truck` | 63,860 | The main test's list, the simple rule: miles per truck a year |
+| `miles.simple.more` | 34% | The main test's list, the simple rule: more miles per truck than the government's list |
+| `miles.glm.rate` | 0.441 | The main test's list, the GLM: later crash records per million miles |
+| `miles.glm.range` | 0.428 to 0.454 | 95% range |
+| `miles.glm.per_truck` | 68,648 | The main test's list, the GLM: miles per truck a year |
+| `miles.glm.more` | 44% | The main test's list, the GLM: more miles per truck than the government's list |
+| `miles.trees.rate` | 0.438 | The main test's list, boosted trees: later crash records per million miles |
+| `miles.trees.range` | 0.425 to 0.450 | 95% range |
+| `miles.trees.per_truck` | 70,944 | The main test's list, boosted trees: miles per truck a year |
+| `miles.trees.more` | 49% | The main test's list, boosted trees: more miles per truck than the government's list |
 
 ## planner
 
