@@ -20,7 +20,7 @@ URL = "https://alexanderallen7.github.io/truck-safety-score/"
 REPO = "https://github.com/alexanderallen7/truck-safety-score"
 PAPERS = {"README.md": ROOT / "README.md", "model_card.md": ROOT / "docs" / "model_card.md"}
 PAGES = {"index": "The finding", "today": "How the score does today", "planner": "Inspection planner", "pricing": "Pricing example", "method": "Method and limits"}
-METHODS = {"current": "Government's score", "approved": "Approved new version", "simple": "Simple rule", "glm": "GLM", "trees": "Boosted trees"}
+METHODS = {"current": "Government's score", "approved": "Approved version", "simple": "Simple rule", "glm": "GLM", "trees": "Boosted trees"}
 
 
 class Numbers:

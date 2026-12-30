@@ -17,6 +17,9 @@ from tss.fair_test import DATES, SIZES, main_group, result, show
 from tss.stage import ROOT, WORK, connect
 
 CHOSEN = ROOT / "src" / "tss" / "chosen.json"
+YEARS_BACK = 2                          # mileage counts if it was reported for the forecast year or the two before it
+MILES_PER_TRUCK = (1_000, 200_000)      # and if it comes to this many miles per truck
+A_MILLION = 1_000_000                   # nobody drives this far: it's 114 miles an hour, all year
 METHODS = {"approved": "new_over", "simple": "simple", "glm": "glm", "trees": "trees"}
 OWN = ("simple", "glm", "trees")
 ACTIVITY = ["inspections", "inspections_per_truck", "vehicle_inspections_per_truck", "traffic_stops_per_truck", "states_seen",
@@ -57,7 +60,7 @@ def snapshot(db, when, folder=WORK, filed_only=False, without_activity=False, me
         f = f[f.filed_before].reset_index(drop=True)
     made = forecast.make(db, start, builders(methods, without_activity), folder, filed_only)
     f = f.merge(made, on="company", validate="one_to_one")
-    f["miles"] = f.miles.where((f.miles > 0) & (f.miles_year >= start.year - 2))
+    f["miles"] = f.miles.where((f.miles > 0) & (f.miles_year >= start.year - YEARS_BACK))
     return fair_test.outcomes_for(db, f, start, end, folder)
 
 
@@ -75,8 +78,7 @@ def corrected_trucks(f):
 
 def mileage_group(f):
     """For the test per mile: reported miles that a truck could drive."""
-    per = f.miles / f.trucks
-    return f[per.between(1_000, 200_000)]
+    return f[(f.miles / f.trucks).between(*MILES_PER_TRUCK)]
 
 
 def without_rulings(db):
@@ -102,9 +104,18 @@ def shares_only(r):
 
 
 def lists_per_mile(g):
-    """The main test's own lists, for companies with usable mileage: how far their trucks drive, and crashes per mile."""
+    """The main test's own lists, for companies with usable mileage: how far their trucks drive, and crashes per mile.
+    Then the same with no limits on miles per truck, where a few companies with impossible mileage decide the answer (plan entry 28)."""
     c, keep = fair_test.contest(g, METHODS)
-    use = mileage_group(keep)
+    reported, per = keep[keep.miles > 0], keep.miles / keep.trucks
+    million = keep[per > A_MILLION]
+    return {**per_mile(mileage_group(keep), c, keep), "no_limits": per_mile(reported, c, keep),
+            "limits": {"from_year": DATES["main"][0].year - YEARS_BACK, "least": MILES_PER_TRUCK[0], "most": MILES_PER_TRUCK[1]},
+            "over_a_million": {"companies": len(million), "part_of_miles": million.miles.sum() / reported.miles.sum(), "miles_an_hour": A_MILLION / (365 * 24)}}
+
+
+def per_mile(use, c, keep):
+    """Miles per truck and crashes per mile on each list, counting only the companies in use."""
     names = ["current", *METHODS]
     part = np.array([pd.Series(c.part(m), index=keep.index)[use.index].to_numpy() for m in names])
     crashes, miles, trucks = (use[x].to_numpy(float) for x in ("later", "miles", "trucks"))

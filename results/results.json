@@ -615,12 +615,12 @@
  "main.approved.share": {
   "value": 0.408766593,
   "text": "40.9%",
-  "note": "Main test, the approved new version: share of later crashes"
+  "note": "Main test, the approved version: share of later crashes"
  },
  "main.approved.round": {
   "value": 0.408766593,
   "text": "41%",
-  "note": "Main test, the approved new version: the same, rounded"
+  "note": "Main test, the approved version: the same, rounded"
  },
  "main.approved.range": {
   "value": [
@@ -628,32 +628,32 @@
    0.429419387
   ],
   "text": "38.3 to 42.9%",
-  "note": "Main test, the approved new version: 95% range"
+  "note": "Main test, the approved version: 95% range"
  },
  "main.approved.companies": {
   "value": 42558.5033,
   "text": "42,559",
-  "note": "Main test, the approved new version: companies on the list"
+  "note": "Main test, the approved version: companies on the list"
  },
  "main.approved.any": {
   "value": 0.261343569,
   "text": "26.1%",
-  "note": "Main test, the approved new version: companies on the list with a later crash"
+  "note": "Main test, the approved version: companies on the list with a later crash"
  },
  "main.approved.none_round": {
   "value": 0.738656431,
   "text": "74%",
-  "note": "Main test, the approved new version: companies on the list with none, rounded"
+  "note": "Main test, the approved version: companies on the list with none, rounded"
  },
  "main.approved.rate": {
   "value": 2.30035051,
   "text": "2.30",
-  "note": "Main test, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Main test, the approved version: later crash records per 100 trucks on the list"
  },
  "main.approved.lead": {
   "value": 0.00476019086,
   "text": "0.5",
-  "note": "Main test, the approved new version: lead over the government's score, in points"
+  "note": "Main test, the approved version: lead over the government's score, in points"
  },
  "main.approved.lead_range": {
   "value": [
@@ -661,7 +661,7 @@
    0.0194629685
   ],
   "text": "-1.5 to 1.9",
-  "note": "Main test, the approved new version: 95% range of the lead"
+  "note": "Main test, the approved version: 95% range of the lead"
  },
  "main.simple.share": {
   "value": 0.52643043,
@@ -902,12 +902,12 @@
  "check.filed.approved.share": {
   "value": 0.372955038,
   "text": "37.3%",
-  "note": "Only fleet sizes filed before the forecast date, the approved new version: share of later crashes"
+  "note": "Only fleet sizes filed before the forecast date, the approved version: share of later crashes"
  },
  "check.filed.approved.round": {
   "value": 0.372955038,
   "text": "37%",
-  "note": "Only fleet sizes filed before the forecast date, the approved new version: the same, rounded"
+  "note": "Only fleet sizes filed before the forecast date, the approved version: the same, rounded"
  },
  "check.filed.approved.range": {
   "value": [
@@ -915,32 +915,32 @@
    0.413267998
   ],
   "text": "33.1 to 41.3%",
-  "note": "Only fleet sizes filed before the forecast date, the approved new version: 95% range"
+  "note": "Only fleet sizes filed before the forecast date, the approved version: 95% range"
  },
  "check.filed.approved.companies": {
   "value": 18844.2552,
   "text": "18,844",
-  "note": "Only fleet sizes filed before the forecast date, the approved new version: companies on the list"
+  "note": "Only fleet sizes filed before the forecast date, the approved version: companies on the list"
  },
  "check.filed.approved.any": {
   "value": 0.193872878,
   "text": "19.4%",
-  "note": "Only fleet sizes filed before the forecast date, the approved new version: companies on the list with a later crash"
+  "note": "Only fleet sizes filed before the forecast date, the approved version: companies on the list with a later crash"
  },
  "check.filed.approved.none_round": {
   "value": 0.806127122,
   "text": "81%",
-  "note": "Only fleet sizes filed before the forecast date, the approved new version: companies on the list with none, rounded"
+  "note": "Only fleet sizes filed before the forecast date, the approved version: companies on the list with none, rounded"
  },
  "check.filed.approved.rate": {
   "value": 2.2384584700000003,
   "text": "2.24",
-  "note": "Only fleet sizes filed before the forecast date, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Only fleet sizes filed before the forecast date, the approved version: later crash records per 100 trucks on the list"
  },
  "check.filed.approved.lead": {
   "value": -0.00163725105,
   "text": "-0.2",
-  "note": "Only fleet sizes filed before the forecast date, the approved new version: lead over the government's score, in points"
+  "note": "Only fleet sizes filed before the forecast date, the approved version: lead over the government's score, in points"
  },
  "check.filed.approved.lead_range": {
   "value": [
@@ -948,7 +948,7 @@
    0.00583101402
   ],
   "text": "-1.1 to 0.6",
-  "note": "Only fleet sizes filed before the forecast date, the approved new version: 95% range of the lead"
+  "note": "Only fleet sizes filed before the forecast date, the approved version: 95% range of the lead"
  },
  "check.filed.simple.share": {
   "value": 0.476543914,
@@ -1174,12 +1174,12 @@
  "check.fits.approved.share": {
   "value": 0.404195965,
   "text": "40.4%",
-  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved new version: share of later crashes"
+  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved version: share of later crashes"
  },
  "check.fits.approved.round": {
   "value": 0.404195965,
   "text": "40%",
-  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved new version: the same, rounded"
+  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved version: the same, rounded"
  },
  "check.fits.approved.range": {
   "value": [
@@ -1187,32 +1187,32 @@
    0.426886123
   ],
   "text": "38.1 to 42.7%",
-  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved new version: 95% range"
+  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved version: 95% range"
  },
  "check.fits.approved.companies": {
   "value": 33813.428,
   "text": "33,813",
-  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved new version: companies on the list"
+  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved version: companies on the list"
  },
  "check.fits.approved.any": {
   "value": 0.288572056,
   "text": "28.9%",
-  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved new version: companies on the list with a later crash"
+  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved version: companies on the list with a later crash"
  },
  "check.fits.approved.none_round": {
   "value": 0.711427944,
   "text": "71%",
-  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved new version: companies on the list with none, rounded"
+  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved version: companies on the list with none, rounded"
  },
  "check.fits.approved.rate": {
   "value": 2.35030102,
   "text": "2.35",
-  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved version: later crash records per 100 trucks on the list"
  },
  "check.fits.approved.lead": {
   "value": 0.00821747394,
   "text": "0.8",
-  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved new version: lead over the government's score, in points"
+  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved version: lead over the government's score, in points"
  },
  "check.fits.approved.lead_range": {
   "value": [
@@ -1220,7 +1220,7 @@
    0.0230621457
   ],
   "text": "-0.4 to 2.3",
-  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved new version: 95% range of the lead"
+  "note": "Only fleet sizes that fit the trucks seen at inspections, the approved version: 95% range of the lead"
  },
  "check.fits.simple.share": {
   "value": 0.517633413,
@@ -1446,12 +1446,12 @@
  "check.corrected.approved.share": {
   "value": 0.412475181,
   "text": "41.2%",
-  "note": "Fleet sizes corrected from the trucks seen, the approved new version: share of later crashes"
+  "note": "Fleet sizes corrected from the trucks seen, the approved version: share of later crashes"
  },
  "check.corrected.approved.round": {
   "value": 0.412475181,
   "text": "41%",
-  "note": "Fleet sizes corrected from the trucks seen, the approved new version: the same, rounded"
+  "note": "Fleet sizes corrected from the trucks seen, the approved version: the same, rounded"
  },
  "check.corrected.approved.range": {
   "value": [
@@ -1459,32 +1459,32 @@
    0.432021499
   ],
   "text": "39.1 to 43.2%",
-  "note": "Fleet sizes corrected from the trucks seen, the approved new version: 95% range"
+  "note": "Fleet sizes corrected from the trucks seen, the approved version: 95% range"
  },
  "check.corrected.approved.companies": {
   "value": 42567.368,
   "text": "42,567",
-  "note": "Fleet sizes corrected from the trucks seen, the approved new version: companies on the list"
+  "note": "Fleet sizes corrected from the trucks seen, the approved version: companies on the list"
  },
  "check.corrected.approved.any": {
   "value": 0.261149604,
   "text": "26.1%",
-  "note": "Fleet sizes corrected from the trucks seen, the approved new version: companies on the list with a later crash"
+  "note": "Fleet sizes corrected from the trucks seen, the approved version: companies on the list with a later crash"
  },
  "check.corrected.approved.none_round": {
   "value": 0.738850396,
   "text": "74%",
-  "note": "Fleet sizes corrected from the trucks seen, the approved new version: companies on the list with none, rounded"
+  "note": "Fleet sizes corrected from the trucks seen, the approved version: companies on the list with none, rounded"
  },
  "check.corrected.approved.rate": {
   "value": 2.3273698,
   "text": "2.33",
-  "note": "Fleet sizes corrected from the trucks seen, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Fleet sizes corrected from the trucks seen, the approved version: later crash records per 100 trucks on the list"
  },
  "check.corrected.approved.lead": {
   "value": 0.00846877919,
   "text": "0.8",
-  "note": "Fleet sizes corrected from the trucks seen, the approved new version: lead over the government's score, in points"
+  "note": "Fleet sizes corrected from the trucks seen, the approved version: lead over the government's score, in points"
  },
  "check.corrected.approved.lead_range": {
   "value": [
@@ -1492,7 +1492,7 @@
    0.0219377325
   ],
   "text": "-0.4 to 2.2",
-  "note": "Fleet sizes corrected from the trucks seen, the approved new version: 95% range of the lead"
+  "note": "Fleet sizes corrected from the trucks seen, the approved version: 95% range of the lead"
  },
  "check.corrected.simple.share": {
   "value": 0.527995059,
@@ -1718,12 +1718,12 @@
  "check.filed_and_fits.approved.share": {
   "value": 0.366158674,
   "text": "36.6%",
-  "note": "Filed before the date, and fits the trucks seen, the approved new version: share of later crashes"
+  "note": "Filed before the date, and fits the trucks seen, the approved version: share of later crashes"
  },
  "check.filed_and_fits.approved.round": {
   "value": 0.366158674,
   "text": "37%",
-  "note": "Filed before the date, and fits the trucks seen, the approved new version: the same, rounded"
+  "note": "Filed before the date, and fits the trucks seen, the approved version: the same, rounded"
  },
  "check.filed_and_fits.approved.range": {
   "value": [
@@ -1731,32 +1731,32 @@
    0.408642391
   ],
   "text": "32.8 to 40.9%",
-  "note": "Filed before the date, and fits the trucks seen, the approved new version: 95% range"
+  "note": "Filed before the date, and fits the trucks seen, the approved version: 95% range"
  },
  "check.filed_and_fits.approved.companies": {
   "value": 14838.7692,
   "text": "14,839",
-  "note": "Filed before the date, and fits the trucks seen, the approved new version: companies on the list"
+  "note": "Filed before the date, and fits the trucks seen, the approved version: companies on the list"
  },
  "check.filed_and_fits.approved.any": {
   "value": 0.216887173,
   "text": "21.7%",
-  "note": "Filed before the date, and fits the trucks seen, the approved new version: companies on the list with a later crash"
+  "note": "Filed before the date, and fits the trucks seen, the approved version: companies on the list with a later crash"
  },
  "check.filed_and_fits.approved.none_round": {
   "value": 0.7831128270000001,
   "text": "78%",
-  "note": "Filed before the date, and fits the trucks seen, the approved new version: companies on the list with none, rounded"
+  "note": "Filed before the date, and fits the trucks seen, the approved version: companies on the list with none, rounded"
  },
  "check.filed_and_fits.approved.rate": {
   "value": 2.21325115,
   "text": "2.21",
-  "note": "Filed before the date, and fits the trucks seen, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Filed before the date, and fits the trucks seen, the approved version: later crash records per 100 trucks on the list"
  },
  "check.filed_and_fits.approved.lead": {
   "value": -0.00165995743,
   "text": "-0.2",
-  "note": "Filed before the date, and fits the trucks seen, the approved new version: lead over the government's score, in points"
+  "note": "Filed before the date, and fits the trucks seen, the approved version: lead over the government's score, in points"
  },
  "check.filed_and_fits.approved.lead_range": {
   "value": [
@@ -1764,7 +1764,7 @@
    0.00617308545
   ],
   "text": "-1.2 to 0.6",
-  "note": "Filed before the date, and fits the trucks seen, the approved new version: 95% range of the lead"
+  "note": "Filed before the date, and fits the trucks seen, the approved version: 95% range of the lead"
  },
  "check.filed_and_fits.simple.share": {
   "value": 0.468323193,
@@ -1990,12 +1990,12 @@
  "check.put_back.approved.share": {
   "value": 0.413335137,
   "text": "41.3%",
-  "note": "Closed and missing companies put back, the approved new version: share of later crashes"
+  "note": "Closed and missing companies put back, the approved version: share of later crashes"
  },
  "check.put_back.approved.round": {
   "value": 0.413335137,
   "text": "41%",
-  "note": "Closed and missing companies put back, the approved new version: the same, rounded"
+  "note": "Closed and missing companies put back, the approved version: the same, rounded"
  },
  "check.put_back.approved.range": {
   "value": [
@@ -2003,32 +2003,32 @@
    0.433028229
   ],
   "text": "38.3 to 43.3%",
-  "note": "Closed and missing companies put back, the approved new version: 95% range"
+  "note": "Closed and missing companies put back, the approved version: 95% range"
  },
  "check.put_back.approved.companies": {
   "value": 43020.8128,
   "text": "43,021",
-  "note": "Closed and missing companies put back, the approved new version: companies on the list"
+  "note": "Closed and missing companies put back, the approved version: companies on the list"
  },
  "check.put_back.approved.any": {
   "value": 0.263010205,
   "text": "26.3%",
-  "note": "Closed and missing companies put back, the approved new version: companies on the list with a later crash"
+  "note": "Closed and missing companies put back, the approved version: companies on the list with a later crash"
  },
  "check.put_back.approved.none_round": {
   "value": 0.736989795,
   "text": "74%",
-  "note": "Closed and missing companies put back, the approved new version: companies on the list with none, rounded"
+  "note": "Closed and missing companies put back, the approved version: companies on the list with none, rounded"
  },
  "check.put_back.approved.rate": {
   "value": 2.30555213,
   "text": "2.31",
-  "note": "Closed and missing companies put back, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Closed and missing companies put back, the approved version: later crash records per 100 trucks on the list"
  },
  "check.put_back.approved.lead": {
   "value": 0.00686574082,
   "text": "0.7",
-  "note": "Closed and missing companies put back, the approved new version: lead over the government's score, in points"
+  "note": "Closed and missing companies put back, the approved version: lead over the government's score, in points"
  },
  "check.put_back.approved.lead_range": {
   "value": [
@@ -2036,7 +2036,7 @@
    0.0199089614
   ],
   "text": "-1.5 to 2.0",
-  "note": "Closed and missing companies put back, the approved new version: 95% range of the lead"
+  "note": "Closed and missing companies put back, the approved version: 95% range of the lead"
  },
  "check.put_back.simple.share": {
   "value": 0.528594064,
@@ -2199,12 +2199,12 @@
  "check.big_entries.approved.share": {
   "value": 0.415,
   "text": "41.5%",
-  "note": "The three entries over 60,000 trucks put back, the approved new version: share of later crashes"
+  "note": "The three entries over 60,000 trucks put back, the approved version: share of later crashes"
  },
  "check.big_entries.approved.lead": {
   "value": 0.005,
   "text": "0.5",
-  "note": "The three entries over 60,000 trucks put back, the approved new version: lead over the government's score, in points"
+  "note": "The three entries over 60,000 trucks put back, the approved version: lead over the government's score, in points"
  },
  "check.big_entries.approved.lead_range": {
   "value": [
@@ -2339,12 +2339,12 @@
  "check.preventable.approved.share": {
   "value": 0.403541479,
   "text": "40.4%",
-  "note": "Crashes ruled not preventable taken out, the approved new version: share of later crashes"
+  "note": "Crashes ruled not preventable taken out, the approved version: share of later crashes"
  },
  "check.preventable.approved.round": {
   "value": 0.403541479,
   "text": "40%",
-  "note": "Crashes ruled not preventable taken out, the approved new version: the same, rounded"
+  "note": "Crashes ruled not preventable taken out, the approved version: the same, rounded"
  },
  "check.preventable.approved.range": {
   "value": [
@@ -2352,32 +2352,32 @@
    0.421560658
   ],
   "text": "38.1 to 42.2%",
-  "note": "Crashes ruled not preventable taken out, the approved new version: 95% range"
+  "note": "Crashes ruled not preventable taken out, the approved version: 95% range"
  },
  "check.preventable.approved.companies": {
   "value": 42558.5033,
   "text": "42,559",
-  "note": "Crashes ruled not preventable taken out, the approved new version: companies on the list"
+  "note": "Crashes ruled not preventable taken out, the approved version: companies on the list"
  },
  "check.preventable.approved.any": {
   "value": 0.257419559,
   "text": "25.7%",
-  "note": "Crashes ruled not preventable taken out, the approved new version: companies on the list with a later crash"
+  "note": "Crashes ruled not preventable taken out, the approved version: companies on the list with a later crash"
  },
  "check.preventable.approved.none_round": {
   "value": 0.742580441,
   "text": "74%",
-  "note": "Crashes ruled not preventable taken out, the approved new version: companies on the list with none, rounded"
+  "note": "Crashes ruled not preventable taken out, the approved version: companies on the list with none, rounded"
  },
  "check.preventable.approved.rate": {
   "value": 2.08447939,
   "text": "2.08",
-  "note": "Crashes ruled not preventable taken out, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Crashes ruled not preventable taken out, the approved version: later crash records per 100 trucks on the list"
  },
  "check.preventable.approved.lead": {
   "value": 0.00318166722,
   "text": "0.3",
-  "note": "Crashes ruled not preventable taken out, the approved new version: lead over the government's score, in points"
+  "note": "Crashes ruled not preventable taken out, the approved version: lead over the government's score, in points"
  },
  "check.preventable.approved.lead_range": {
   "value": [
@@ -2385,7 +2385,7 @@
    0.0149692214
   ],
   "text": "-1.3 to 1.5",
-  "note": "Crashes ruled not preventable taken out, the approved new version: 95% range of the lead"
+  "note": "Crashes ruled not preventable taken out, the approved version: 95% range of the lead"
  },
  "check.preventable.simple.share": {
   "value": 0.499977774,
@@ -2611,12 +2611,12 @@
  "check.hurt.approved.share": {
   "value": 0.410828552,
   "text": "41.1%",
-  "note": "Only crashes with an injury or a death, the approved new version: share of later crashes"
+  "note": "Only crashes with an injury or a death, the approved version: share of later crashes"
  },
  "check.hurt.approved.round": {
   "value": 0.410828552,
   "text": "41%",
-  "note": "Only crashes with an injury or a death, the approved new version: the same, rounded"
+  "note": "Only crashes with an injury or a death, the approved version: the same, rounded"
  },
  "check.hurt.approved.range": {
   "value": [
@@ -2624,32 +2624,32 @@
    0.433064419
   ],
   "text": "38.5 to 43.3%",
-  "note": "Only crashes with an injury or a death, the approved new version: 95% range"
+  "note": "Only crashes with an injury or a death, the approved version: 95% range"
  },
  "check.hurt.approved.companies": {
   "value": 42558.5033,
   "text": "42,559",
-  "note": "Only crashes with an injury or a death, the approved new version: companies on the list"
+  "note": "Only crashes with an injury or a death, the approved version: companies on the list"
  },
  "check.hurt.approved.any": {
   "value": 0.138261919,
   "text": "13.8%",
-  "note": "Only crashes with an injury or a death, the approved new version: companies on the list with a later crash"
+  "note": "Only crashes with an injury or a death, the approved version: companies on the list with a later crash"
  },
  "check.hurt.approved.none_round": {
   "value": 0.8617380809999999,
   "text": "86%",
-  "note": "Only crashes with an injury or a death, the approved new version: companies on the list with none, rounded"
+  "note": "Only crashes with an injury or a death, the approved version: companies on the list with none, rounded"
  },
  "check.hurt.approved.rate": {
   "value": 0.8575704550000001,
   "text": "0.86",
-  "note": "Only crashes with an injury or a death, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Only crashes with an injury or a death, the approved version: later crash records per 100 trucks on the list"
  },
  "check.hurt.approved.lead": {
   "value": 0.00724648312,
   "text": "0.7",
-  "note": "Only crashes with an injury or a death, the approved new version: lead over the government's score, in points"
+  "note": "Only crashes with an injury or a death, the approved version: lead over the government's score, in points"
  },
  "check.hurt.approved.lead_range": {
   "value": [
@@ -2657,7 +2657,7 @@
    0.0235057842
   ],
   "text": "-1.1 to 2.4",
-  "note": "Only crashes with an injury or a death, the approved new version: 95% range of the lead"
+  "note": "Only crashes with an injury or a death, the approved version: 95% range of the lead"
  },
  "check.hurt.simple.share": {
   "value": 0.520459862,
@@ -2883,12 +2883,12 @@
  "check.same_state.approved.share": {
   "value": 0.40241935,
   "text": "40.2%",
-  "note": "The same trucks in each state too, the approved new version: share of later crashes"
+  "note": "The same trucks in each state too, the approved version: share of later crashes"
  },
  "check.same_state.approved.round": {
   "value": 0.40241935,
   "text": "40%",
-  "note": "The same trucks in each state too, the approved new version: the same, rounded"
+  "note": "The same trucks in each state too, the approved version: the same, rounded"
  },
  "check.same_state.approved.range": {
   "value": [
@@ -2896,32 +2896,32 @@
    0.421821746
   ],
   "text": "38.3 to 42.2%",
-  "note": "The same trucks in each state too, the approved new version: 95% range"
+  "note": "The same trucks in each state too, the approved version: 95% range"
  },
  "check.same_state.approved.companies": {
   "value": 42546.0984,
   "text": "42,546",
-  "note": "The same trucks in each state too, the approved new version: companies on the list"
+  "note": "The same trucks in each state too, the approved version: companies on the list"
  },
  "check.same_state.approved.any": {
   "value": 0.262377231,
   "text": "26.2%",
-  "note": "The same trucks in each state too, the approved new version: companies on the list with a later crash"
+  "note": "The same trucks in each state too, the approved version: companies on the list with a later crash"
  },
  "check.same_state.approved.none_round": {
   "value": 0.737622769,
   "text": "74%",
-  "note": "The same trucks in each state too, the approved new version: companies on the list with none, rounded"
+  "note": "The same trucks in each state too, the approved version: companies on the list with none, rounded"
  },
  "check.same_state.approved.rate": {
   "value": 2.26463114,
   "text": "2.26",
-  "note": "The same trucks in each state too, the approved new version: later crash records per 100 trucks on the list"
+  "note": "The same trucks in each state too, the approved version: later crash records per 100 trucks on the list"
  },
  "check.same_state.approved.lead": {
   "value": -0.00158705228,
   "text": "-0.2",
-  "note": "The same trucks in each state too, the approved new version: lead over the government's score, in points"
+  "note": "The same trucks in each state too, the approved version: lead over the government's score, in points"
  },
  "check.same_state.approved.lead_range": {
   "value": [
@@ -2929,7 +2929,7 @@
    0.0061141829
   ],
   "text": "-1.0 to 0.6",
-  "note": "The same trucks in each state too, the approved new version: 95% range of the lead"
+  "note": "The same trucks in each state too, the approved version: 95% range of the lead"
  },
  "check.same_state.simple.share": {
   "value": 0.478077699,
@@ -3155,12 +3155,12 @@
  "check.no_activity.approved.share": {
   "value": 0.408766593,
   "text": "40.9%",
-  "note": "Models that can't see how often a company is inspected, the approved new version: share of later crashes"
+  "note": "Models that can't see how often a company is inspected, the approved version: share of later crashes"
  },
  "check.no_activity.approved.round": {
   "value": 0.408766593,
   "text": "41%",
-  "note": "Models that can't see how often a company is inspected, the approved new version: the same, rounded"
+  "note": "Models that can't see how often a company is inspected, the approved version: the same, rounded"
  },
  "check.no_activity.approved.range": {
   "value": [
@@ -3168,32 +3168,32 @@
    0.429419387
   ],
   "text": "38.3 to 42.9%",
-  "note": "Models that can't see how often a company is inspected, the approved new version: 95% range"
+  "note": "Models that can't see how often a company is inspected, the approved version: 95% range"
  },
  "check.no_activity.approved.companies": {
   "value": 42558.5033,
   "text": "42,559",
-  "note": "Models that can't see how often a company is inspected, the approved new version: companies on the list"
+  "note": "Models that can't see how often a company is inspected, the approved version: companies on the list"
  },
  "check.no_activity.approved.any": {
   "value": 0.261343569,
   "text": "26.1%",
-  "note": "Models that can't see how often a company is inspected, the approved new version: companies on the list with a later crash"
+  "note": "Models that can't see how often a company is inspected, the approved version: companies on the list with a later crash"
  },
  "check.no_activity.approved.none_round": {
   "value": 0.738656431,
   "text": "74%",
-  "note": "Models that can't see how often a company is inspected, the approved new version: companies on the list with none, rounded"
+  "note": "Models that can't see how often a company is inspected, the approved version: companies on the list with none, rounded"
  },
  "check.no_activity.approved.rate": {
   "value": 2.30035051,
   "text": "2.30",
-  "note": "Models that can't see how often a company is inspected, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Models that can't see how often a company is inspected, the approved version: later crash records per 100 trucks on the list"
  },
  "check.no_activity.approved.lead": {
   "value": 0.00476019086,
   "text": "0.5",
-  "note": "Models that can't see how often a company is inspected, the approved new version: lead over the government's score, in points"
+  "note": "Models that can't see how often a company is inspected, the approved version: lead over the government's score, in points"
  },
  "check.no_activity.approved.lead_range": {
   "value": [
@@ -3201,7 +3201,7 @@
    0.0194629685
   ],
   "text": "-1.5 to 1.9",
-  "note": "Models that can't see how often a company is inspected, the approved new version: 95% range of the lead"
+  "note": "Models that can't see how often a company is inspected, the approved version: 95% range of the lead"
  },
  "check.no_activity.simple.share": {
   "value": 0.52643043,
@@ -3427,12 +3427,12 @@
  "check.no_rulings.approved.share": {
   "value": 0.405779095,
   "text": "40.6%",
-  "note": "Nobody knows which crashes were ruled not preventable, the approved new version: share of later crashes"
+  "note": "Nobody knows which crashes were ruled not preventable, the approved version: share of later crashes"
  },
  "check.no_rulings.approved.round": {
   "value": 0.405779095,
   "text": "41%",
-  "note": "Nobody knows which crashes were ruled not preventable, the approved new version: the same, rounded"
+  "note": "Nobody knows which crashes were ruled not preventable, the approved version: the same, rounded"
  },
  "check.no_rulings.approved.range": {
   "value": [
@@ -3440,32 +3440,32 @@
    0.427077454
   ],
   "text": "38.3 to 42.7%",
-  "note": "Nobody knows which crashes were ruled not preventable, the approved new version: 95% range"
+  "note": "Nobody knows which crashes were ruled not preventable, the approved version: 95% range"
  },
  "check.no_rulings.approved.companies": {
   "value": 42703.3696,
   "text": "42,703",
-  "note": "Nobody knows which crashes were ruled not preventable, the approved new version: companies on the list"
+  "note": "Nobody knows which crashes were ruled not preventable, the approved version: companies on the list"
  },
  "check.no_rulings.approved.any": {
   "value": 0.262628511,
   "text": "26.3%",
-  "note": "Nobody knows which crashes were ruled not preventable, the approved new version: companies on the list with a later crash"
+  "note": "Nobody knows which crashes were ruled not preventable, the approved version: companies on the list with a later crash"
  },
  "check.no_rulings.approved.none_round": {
   "value": 0.737371489,
   "text": "74%",
-  "note": "Nobody knows which crashes were ruled not preventable, the approved new version: companies on the list with none, rounded"
+  "note": "Nobody knows which crashes were ruled not preventable, the approved version: companies on the list with none, rounded"
  },
  "check.no_rulings.approved.rate": {
   "value": 2.3418524499999998,
   "text": "2.34",
-  "note": "Nobody knows which crashes were ruled not preventable, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Nobody knows which crashes were ruled not preventable, the approved version: later crash records per 100 trucks on the list"
  },
  "check.no_rulings.approved.lead": {
   "value": 0.00193782726,
   "text": "0.2",
-  "note": "Nobody knows which crashes were ruled not preventable, the approved new version: lead over the government's score, in points"
+  "note": "Nobody knows which crashes were ruled not preventable, the approved version: lead over the government's score, in points"
  },
  "check.no_rulings.approved.lead_range": {
   "value": [
@@ -3473,7 +3473,7 @@
    0.0172814394
   ],
   "text": "-1.5 to 1.7",
-  "note": "Nobody knows which crashes were ruled not preventable, the approved new version: 95% range of the lead"
+  "note": "Nobody knows which crashes were ruled not preventable, the approved version: 95% range of the lead"
  },
  "check.no_rulings.simple.share": {
   "value": 0.522989959,
@@ -3699,12 +3699,12 @@
  "check.with_miles.approved.share": {
   "value": 0.405409866,
   "text": "40.5%",
-  "note": "Only companies with usable mileage, picked as in the main test, the approved new version: share of later crashes"
+  "note": "Only companies with usable mileage, picked as in the main test, the approved version: share of later crashes"
  },
  "check.with_miles.approved.round": {
   "value": 0.405409866,
   "text": "41%",
-  "note": "Only companies with usable mileage, picked as in the main test, the approved new version: the same, rounded"
+  "note": "Only companies with usable mileage, picked as in the main test, the approved version: the same, rounded"
  },
  "check.with_miles.approved.range": {
   "value": [
@@ -3712,32 +3712,32 @@
    0.424488367
   ],
   "text": "38.2 to 42.4%",
-  "note": "Only companies with usable mileage, picked as in the main test, the approved new version: 95% range"
+  "note": "Only companies with usable mileage, picked as in the main test, the approved version: 95% range"
  },
  "check.with_miles.approved.companies": {
   "value": 35388.9042,
   "text": "35,389",
-  "note": "Only companies with usable mileage, picked as in the main test, the approved new version: companies on the list"
+  "note": "Only companies with usable mileage, picked as in the main test, the approved version: companies on the list"
  },
  "check.with_miles.approved.any": {
   "value": 0.275194718,
   "text": "27.5%",
-  "note": "Only companies with usable mileage, picked as in the main test, the approved new version: companies on the list with a later crash"
+  "note": "Only companies with usable mileage, picked as in the main test, the approved version: companies on the list with a later crash"
  },
  "check.with_miles.approved.none_round": {
   "value": 0.7248052819999999,
   "text": "72%",
-  "note": "Only companies with usable mileage, picked as in the main test, the approved new version: companies on the list with none, rounded"
+  "note": "Only companies with usable mileage, picked as in the main test, the approved version: companies on the list with none, rounded"
  },
  "check.with_miles.approved.rate": {
   "value": 2.3219684899999997,
   "text": "2.32",
-  "note": "Only companies with usable mileage, picked as in the main test, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Only companies with usable mileage, picked as in the main test, the approved version: later crash records per 100 trucks on the list"
  },
  "check.with_miles.approved.lead": {
   "value": 0.0068356155,
   "text": "0.7",
-  "note": "Only companies with usable mileage, picked as in the main test, the approved new version: lead over the government's score, in points"
+  "note": "Only companies with usable mileage, picked as in the main test, the approved version: lead over the government's score, in points"
  },
  "check.with_miles.approved.lead_range": {
   "value": [
@@ -3745,7 +3745,7 @@
    0.0176312116
   ],
   "text": "-0.7 to 1.8",
-  "note": "Only companies with usable mileage, picked as in the main test, the approved new version: 95% range of the lead"
+  "note": "Only companies with usable mileage, picked as in the main test, the approved version: 95% range of the lead"
  },
  "check.with_miles.simple.share": {
   "value": 0.521370671,
@@ -3971,12 +3971,12 @@
  "check.same_mileage.approved.share": {
   "value": 0.399504955,
   "text": "40.0%",
-  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: share of later crashes"
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved version: share of later crashes"
  },
  "check.same_mileage.approved.round": {
   "value": 0.399504955,
   "text": "40%",
-  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: the same, rounded"
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved version: the same, rounded"
  },
  "check.same_mileage.approved.range": {
   "value": [
@@ -3984,32 +3984,32 @@
    0.419274591
   ],
   "text": "37.8 to 41.9%",
-  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: 95% range"
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved version: 95% range"
  },
  "check.same_mileage.approved.companies": {
   "value": 35386.9581,
   "text": "35,387",
-  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list"
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved version: companies on the list"
  },
  "check.same_mileage.approved.any": {
   "value": 0.275592524,
   "text": "27.6%",
-  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list with a later crash"
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved version: companies on the list with a later crash"
  },
  "check.same_mileage.approved.none_round": {
   "value": 0.724407476,
   "text": "72%",
-  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list with none, rounded"
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved version: companies on the list with none, rounded"
  },
  "check.same_mileage.approved.rate": {
   "value": 2.28814835,
   "text": "2.29",
-  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: later crash records per 100 trucks on the list"
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved version: later crash records per 100 trucks on the list"
  },
  "check.same_mileage.approved.lead": {
   "value": 0.000930703787,
   "text": "0.1",
-  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: lead over the government's score, in points"
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved version: lead over the government's score, in points"
  },
  "check.same_mileage.approved.lead_range": {
   "value": [
@@ -4017,7 +4017,7 @@
    0.00397813607
   ],
   "text": "-0.4 to 0.4",
-  "note": "The same trucks among fleets that drive about the same miles per truck, the approved new version: 95% range of the lead"
+  "note": "The same trucks among fleets that drive about the same miles per truck, the approved version: 95% range of the lead"
  },
  "check.same_mileage.simple.share": {
   "value": 0.442816061,
@@ -4243,12 +4243,12 @@
  "check.same_mileage_filed.approved.share": {
   "value": 0.37526457,
   "text": "37.5%",
-  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: share of later crashes"
+  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved version: share of later crashes"
  },
  "check.same_mileage_filed.approved.round": {
   "value": 0.37526457,
   "text": "38%",
-  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: the same, rounded"
+  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved version: the same, rounded"
  },
  "check.same_mileage_filed.approved.range": {
   "value": [
@@ -4256,32 +4256,32 @@
    0.424776262
   ],
   "text": "33.6 to 42.5%",
-  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: 95% range"
+  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved version: 95% range"
  },
  "check.same_mileage_filed.approved.companies": {
   "value": 14838.9707,
   "text": "14,839",
-  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: companies on the list"
+  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved version: companies on the list"
  },
  "check.same_mileage_filed.approved.any": {
   "value": 0.210220731,
   "text": "21.0%",
-  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: companies on the list with a later crash"
+  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved version: companies on the list with a later crash"
  },
  "check.same_mileage_filed.approved.none_round": {
   "value": 0.7897792690000001,
   "text": "79%",
-  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: companies on the list with none, rounded"
+  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved version: companies on the list with none, rounded"
  },
  "check.same_mileage_filed.approved.rate": {
   "value": 2.24201008,
   "text": "2.24",
-  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: later crash records per 100 trucks on the list"
+  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved version: later crash records per 100 trucks on the list"
  },
  "check.same_mileage_filed.approved.lead": {
   "value": -0.0019470368,
   "text": "-0.2",
-  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: lead over the government's score, in points"
+  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved version: lead over the government's score, in points"
  },
  "check.same_mileage_filed.approved.lead_range": {
   "value": [
@@ -4289,7 +4289,7 @@
    0.00349563776
   ],
   "text": "-0.6 to 0.3",
-  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: 95% range of the lead"
+  "note": "The same, with only fleet sizes and mileage filed before the forecast date, the approved version: 95% range of the lead"
  },
  "check.same_mileage_filed.simple.share": {
   "value": 0.426626758,
@@ -4515,12 +4515,12 @@
  "check.miles.approved.share": {
   "value": 0.400266558,
   "text": "40.0%",
-  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: share of later crashes"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved version: share of later crashes"
  },
  "check.miles.approved.round": {
   "value": 0.400266558,
   "text": "40%",
-  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: the same, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved version: the same, rounded"
  },
  "check.miles.approved.range": {
   "value": [
@@ -4528,32 +4528,32 @@
    0.419923486
   ],
   "text": "37.9 to 42.0%",
-  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: 95% range"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved version: 95% range"
  },
  "check.miles.approved.companies": {
   "value": 35218.4588,
   "text": "35,218",
-  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved version: companies on the list"
  },
  "check.miles.approved.any": {
   "value": 0.276450195,
   "text": "27.6%",
-  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list with a later crash"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved version: companies on the list with a later crash"
  },
  "check.miles.approved.none_round": {
   "value": 0.723549805,
   "text": "72%",
-  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list with none, rounded"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved version: companies on the list with none, rounded"
  },
  "check.miles.approved.rate": {
   "value": 0.481476754,
   "text": "0.481",
-  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: later crash records per million miles on the list"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved version: later crash records per million miles on the list"
  },
  "check.miles.approved.lead": {
   "value": 0.00169230736,
   "text": "0.2",
-  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: lead over the government's score, in points"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved version: lead over the government's score, in points"
  },
  "check.miles.approved.lead_range": {
   "value": [
@@ -4561,7 +4561,7 @@
    0.00561520915
   ],
   "text": "-0.3 to 0.6",
-  "note": "The same miles, with each list put in order of crashes per mile, the approved new version: 95% range of the lead"
+  "note": "The same miles, with each list put in order of crashes per mile, the approved version: 95% range of the lead"
  },
  "check.miles.simple.share": {
   "value": 0.526998537,
@@ -4787,12 +4787,12 @@
  "check.miles_same_order.approved.share": {
   "value": 0.400266558,
   "text": "40.0%",
-  "note": "The same miles, with each list in the main test's order, the approved new version: share of later crashes"
+  "note": "The same miles, with each list in the main test's order, the approved version: share of later crashes"
  },
  "check.miles_same_order.approved.round": {
   "value": 0.400266558,
   "text": "40%",
-  "note": "The same miles, with each list in the main test's order, the approved new version: the same, rounded"
+  "note": "The same miles, with each list in the main test's order, the approved version: the same, rounded"
  },
  "check.miles_same_order.approved.range": {
   "value": [
@@ -4800,32 +4800,32 @@
    0.419923486
   ],
   "text": "37.9 to 42.0%",
-  "note": "The same miles, with each list in the main test's order, the approved new version: 95% range"
+  "note": "The same miles, with each list in the main test's order, the approved version: 95% range"
  },
  "check.miles_same_order.approved.companies": {
   "value": 35218.4588,
   "text": "35,218",
-  "note": "The same miles, with each list in the main test's order, the approved new version: companies on the list"
+  "note": "The same miles, with each list in the main test's order, the approved version: companies on the list"
  },
  "check.miles_same_order.approved.any": {
   "value": 0.276450195,
   "text": "27.6%",
-  "note": "The same miles, with each list in the main test's order, the approved new version: companies on the list with a later crash"
+  "note": "The same miles, with each list in the main test's order, the approved version: companies on the list with a later crash"
  },
  "check.miles_same_order.approved.none_round": {
   "value": 0.723549805,
   "text": "72%",
-  "note": "The same miles, with each list in the main test's order, the approved new version: companies on the list with none, rounded"
+  "note": "The same miles, with each list in the main test's order, the approved version: companies on the list with none, rounded"
  },
  "check.miles_same_order.approved.rate": {
   "value": 0.481476754,
   "text": "0.481",
-  "note": "The same miles, with each list in the main test's order, the approved new version: later crash records per million miles on the list"
+  "note": "The same miles, with each list in the main test's order, the approved version: later crash records per million miles on the list"
  },
  "check.miles_same_order.approved.lead": {
   "value": 0.00169230736,
   "text": "0.2",
-  "note": "The same miles, with each list in the main test's order, the approved new version: lead over the government's score, in points"
+  "note": "The same miles, with each list in the main test's order, the approved version: lead over the government's score, in points"
  },
  "check.miles_same_order.approved.lead_range": {
   "value": [
@@ -4833,7 +4833,7 @@
    0.00561520915
   ],
   "text": "-0.3 to 0.6",
-  "note": "The same miles, with each list in the main test's order, the approved new version: 95% range of the lead"
+  "note": "The same miles, with each list in the main test's order, the approved version: 95% range of the lead"
  },
  "check.miles_same_order.simple.share": {
   "value": 0.395275753,
@@ -5059,12 +5059,12 @@
  "check.part1.approved.share": {
   "value": 0.418929045,
   "text": "41.9%",
-  "note": "Crashes from December 2025 to February 2026, the approved new version: share of later crashes"
+  "note": "Crashes from December 2025 to February 2026, the approved version: share of later crashes"
  },
  "check.part1.approved.round": {
   "value": 0.418929045,
   "text": "42%",
-  "note": "Crashes from December 2025 to February 2026, the approved new version: the same, rounded"
+  "note": "Crashes from December 2025 to February 2026, the approved version: the same, rounded"
  },
  "check.part1.approved.range": {
   "value": [
@@ -5072,32 +5072,32 @@
    0.439322978
   ],
   "text": "39.3 to 43.9%",
-  "note": "Crashes from December 2025 to February 2026, the approved new version: 95% range"
+  "note": "Crashes from December 2025 to February 2026, the approved version: 95% range"
  },
  "check.part1.approved.companies": {
   "value": 42558.5033,
   "text": "42,559",
-  "note": "Crashes from December 2025 to February 2026, the approved new version: companies on the list"
+  "note": "Crashes from December 2025 to February 2026, the approved version: companies on the list"
  },
  "check.part1.approved.any": {
   "value": 0.123161347,
   "text": "12.3%",
-  "note": "Crashes from December 2025 to February 2026, the approved new version: companies on the list with a later crash"
+  "note": "Crashes from December 2025 to February 2026, the approved version: companies on the list with a later crash"
  },
  "check.part1.approved.none_round": {
   "value": 0.876838653,
   "text": "88%",
-  "note": "Crashes from December 2025 to February 2026, the approved new version: companies on the list with none, rounded"
+  "note": "Crashes from December 2025 to February 2026, the approved version: companies on the list with none, rounded"
  },
  "check.part1.approved.rate": {
   "value": 0.746516438,
   "text": "0.75",
-  "note": "Crashes from December 2025 to February 2026, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Crashes from December 2025 to February 2026, the approved version: later crash records per 100 trucks on the list"
  },
  "check.part1.approved.lead": {
   "value": 0.00208854462,
   "text": "0.2",
-  "note": "Crashes from December 2025 to February 2026, the approved new version: lead over the government's score, in points"
+  "note": "Crashes from December 2025 to February 2026, the approved version: lead over the government's score, in points"
  },
  "check.part1.approved.lead_range": {
   "value": [
@@ -5105,7 +5105,7 @@
    0.0169767807
   ],
   "text": "-1.7 to 1.7",
-  "note": "Crashes from December 2025 to February 2026, the approved new version: 95% range of the lead"
+  "note": "Crashes from December 2025 to February 2026, the approved version: 95% range of the lead"
  },
  "check.part1.simple.share": {
   "value": 0.542968529,
@@ -5336,12 +5336,12 @@
  "check.part2.approved.share": {
   "value": 0.413783726,
   "text": "41.4%",
-  "note": "Crashes from March 2026 to May 2026, the approved new version: share of later crashes"
+  "note": "Crashes from March 2026 to May 2026, the approved version: share of later crashes"
  },
  "check.part2.approved.round": {
   "value": 0.413783726,
   "text": "41%",
-  "note": "Crashes from March 2026 to May 2026, the approved new version: the same, rounded"
+  "note": "Crashes from March 2026 to May 2026, the approved version: the same, rounded"
  },
  "check.part2.approved.range": {
   "value": [
@@ -5349,32 +5349,32 @@
    0.436249299
   ],
   "text": "38.8 to 43.6%",
-  "note": "Crashes from March 2026 to May 2026, the approved new version: 95% range"
+  "note": "Crashes from March 2026 to May 2026, the approved version: 95% range"
  },
  "check.part2.approved.companies": {
   "value": 42558.5033,
   "text": "42,559",
-  "note": "Crashes from March 2026 to May 2026, the approved new version: companies on the list"
+  "note": "Crashes from March 2026 to May 2026, the approved version: companies on the list"
  },
  "check.part2.approved.any": {
   "value": 0.11982783,
   "text": "12.0%",
-  "note": "Crashes from March 2026 to May 2026, the approved new version: companies on the list with a later crash"
+  "note": "Crashes from March 2026 to May 2026, the approved version: companies on the list with a later crash"
  },
  "check.part2.approved.none_round": {
   "value": 0.88017217,
   "text": "88%",
-  "note": "Crashes from March 2026 to May 2026, the approved new version: companies on the list with none, rounded"
+  "note": "Crashes from March 2026 to May 2026, the approved version: companies on the list with none, rounded"
  },
  "check.part2.approved.rate": {
   "value": 0.696498935,
   "text": "0.70",
-  "note": "Crashes from March 2026 to May 2026, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Crashes from March 2026 to May 2026, the approved version: later crash records per 100 trucks on the list"
  },
  "check.part2.approved.lead": {
   "value": 0.00574873182,
   "text": "0.6",
-  "note": "Crashes from March 2026 to May 2026, the approved new version: lead over the government's score, in points"
+  "note": "Crashes from March 2026 to May 2026, the approved version: lead over the government's score, in points"
  },
  "check.part2.approved.lead_range": {
   "value": [
@@ -5382,7 +5382,7 @@
    0.0216538438
   ],
   "text": "-1.3 to 2.2",
-  "note": "Crashes from March 2026 to May 2026, the approved new version: 95% range of the lead"
+  "note": "Crashes from March 2026 to May 2026, the approved version: 95% range of the lead"
  },
  "check.part2.simple.share": {
   "value": 0.529145679,
@@ -5613,12 +5613,12 @@
  "check.part3.approved.share": {
   "value": 0.396486252,
   "text": "39.6%",
-  "note": "Crashes from June 2026 to September 2026, the approved new version: share of later crashes"
+  "note": "Crashes from June 2026 to September 2026, the approved version: share of later crashes"
  },
  "check.part3.approved.round": {
   "value": 0.396486252,
   "text": "40%",
-  "note": "Crashes from June 2026 to September 2026, the approved new version: the same, rounded"
+  "note": "Crashes from June 2026 to September 2026, the approved version: the same, rounded"
  },
  "check.part3.approved.range": {
   "value": [
@@ -5626,32 +5626,32 @@
    0.416626482
   ],
   "text": "37.0 to 41.7%",
-  "note": "Crashes from June 2026 to September 2026, the approved new version: 95% range"
+  "note": "Crashes from June 2026 to September 2026, the approved version: 95% range"
  },
  "check.part3.approved.companies": {
   "value": 42558.5033,
   "text": "42,559",
-  "note": "Crashes from June 2026 to September 2026, the approved new version: companies on the list"
+  "note": "Crashes from June 2026 to September 2026, the approved version: companies on the list"
  },
  "check.part3.approved.any": {
   "value": 0.138884689,
   "text": "13.9%",
-  "note": "Crashes from June 2026 to September 2026, the approved new version: companies on the list with a later crash"
+  "note": "Crashes from June 2026 to September 2026, the approved version: companies on the list with a later crash"
  },
  "check.part3.approved.none_round": {
   "value": 0.861115311,
   "text": "86%",
-  "note": "Crashes from June 2026 to September 2026, the approved new version: companies on the list with none, rounded"
+  "note": "Crashes from June 2026 to September 2026, the approved version: companies on the list with none, rounded"
  },
  "check.part3.approved.rate": {
   "value": 0.8573351349999999,
   "text": "0.86",
-  "note": "Crashes from June 2026 to September 2026, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Crashes from June 2026 to September 2026, the approved version: later crash records per 100 trucks on the list"
  },
  "check.part3.approved.lead": {
   "value": 0.00619235799,
   "text": "0.6",
-  "note": "Crashes from June 2026 to September 2026, the approved new version: lead over the government's score, in points"
+  "note": "Crashes from June 2026 to September 2026, the approved version: lead over the government's score, in points"
  },
  "check.part3.approved.lead_range": {
   "value": [
@@ -5659,7 +5659,7 @@
    0.0217546437
   ],
   "text": "-1.4 to 2.2",
-  "note": "Crashes from June 2026 to September 2026, the approved new version: 95% range of the lead"
+  "note": "Crashes from June 2026 to September 2026, the approved version: 95% range of the lead"
  },
  "check.part3.simple.share": {
   "value": 0.510687836,
@@ -5890,12 +5890,12 @@
  "size.s1.approved.share": {
   "value": 0.21863354,
   "text": "21.9%",
-  "note": "1 to 4 trucks, the approved new version: share of later crashes"
+  "note": "1 to 4 trucks, the approved version: share of later crashes"
  },
  "size.s1.approved.round": {
   "value": 0.21863354,
   "text": "22%",
-  "note": "1 to 4 trucks, the approved new version: the same, rounded"
+  "note": "1 to 4 trucks, the approved version: the same, rounded"
  },
  "size.s1.approved.range": {
   "value": [
@@ -5903,32 +5903,32 @@
    0.227937464
   ],
   "text": "21.0 to 22.8%",
-  "note": "1 to 4 trucks, the approved new version: 95% range"
+  "note": "1 to 4 trucks, the approved version: 95% range"
  },
  "size.s1.approved.companies": {
   "value": 19735.0,
   "text": "19,735",
-  "note": "1 to 4 trucks, the approved new version: companies on the list"
+  "note": "1 to 4 trucks, the approved version: companies on the list"
  },
  "size.s1.approved.any": {
   "value": 0.0990119078,
   "text": "9.9%",
-  "note": "1 to 4 trucks, the approved new version: companies on the list with a later crash"
+  "note": "1 to 4 trucks, the approved version: companies on the list with a later crash"
  },
  "size.s1.approved.none_round": {
   "value": 0.9009880922,
   "text": "90%",
-  "note": "1 to 4 trucks, the approved new version: companies on the list with none, rounded"
+  "note": "1 to 4 trucks, the approved version: companies on the list with none, rounded"
  },
  "size.s1.approved.rate": {
   "value": 5.462315279999999,
   "text": "5.46",
-  "note": "1 to 4 trucks, the approved new version: later crash records per 100 trucks on the list"
+  "note": "1 to 4 trucks, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s1.approved.lead": {
   "value": 9.55566173e-05,
   "text": "0.0",
-  "note": "1 to 4 trucks, the approved new version: lead over the government's score, in points"
+  "note": "1 to 4 trucks, the approved version: lead over the government's score, in points"
  },
  "size.s1.approved.lead_range": {
   "value": [
@@ -5936,7 +5936,7 @@
    0.00359102878
   ],
   "text": "-0.3 to 0.4",
-  "note": "1 to 4 trucks, the approved new version: 95% range of the lead"
+  "note": "1 to 4 trucks, the approved version: 95% range of the lead"
  },
  "size.s1.simple.share": {
   "value": 0.217964644,
@@ -6162,12 +6162,12 @@
  "size.s1_filed.approved.share": {
   "value": 0.198579936,
   "text": "19.9%",
-  "note": "1 to 4 trucks, fleet size filed before the date, the approved new version: share of later crashes"
+  "note": "1 to 4 trucks, fleet size filed before the date, the approved version: share of later crashes"
  },
  "size.s1_filed.approved.round": {
   "value": 0.198579936,
   "text": "20%",
-  "note": "1 to 4 trucks, fleet size filed before the date, the approved new version: the same, rounded"
+  "note": "1 to 4 trucks, fleet size filed before the date, the approved version: the same, rounded"
  },
  "size.s1_filed.approved.range": {
   "value": [
@@ -6175,32 +6175,32 @@
    0.212601629
   ],
   "text": "18.8 to 21.3%",
-  "note": "1 to 4 trucks, fleet size filed before the date, the approved new version: 95% range"
+  "note": "1 to 4 trucks, fleet size filed before the date, the approved version: 95% range"
  },
  "size.s1_filed.approved.companies": {
   "value": 9837.0,
   "text": "9,837",
-  "note": "1 to 4 trucks, fleet size filed before the date, the approved new version: companies on the list"
+  "note": "1 to 4 trucks, fleet size filed before the date, the approved version: companies on the list"
  },
  "size.s1_filed.approved.any": {
   "value": 0.0790891532,
   "text": "7.9%",
-  "note": "1 to 4 trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash"
+  "note": "1 to 4 trucks, fleet size filed before the date, the approved version: companies on the list with a later crash"
  },
  "size.s1_filed.approved.none_round": {
   "value": 0.9209108468,
   "text": "92%",
-  "note": "1 to 4 trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded"
+  "note": "1 to 4 trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded"
  },
  "size.s1_filed.approved.rate": {
   "value": 4.2522929000000005,
   "text": "4.25",
-  "note": "1 to 4 trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list"
+  "note": "1 to 4 trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s1_filed.approved.lead": {
   "value": 0.00297755383,
   "text": "0.3",
-  "note": "1 to 4 trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points"
+  "note": "1 to 4 trucks, fleet size filed before the date, the approved version: lead over the government's score, in points"
  },
  "size.s1_filed.approved.lead_range": {
   "value": [
@@ -6208,7 +6208,7 @@
    0.00881752664
   ],
   "text": "-0.1 to 0.9",
-  "note": "1 to 4 trucks, fleet size filed before the date, the approved new version: 95% range of the lead"
+  "note": "1 to 4 trucks, fleet size filed before the date, the approved version: 95% range of the lead"
  },
  "size.s1_filed.simple.share": {
   "value": 0.207054512,
@@ -6434,12 +6434,12 @@
  "size.s5.approved.share": {
   "value": 0.350992023,
   "text": "35.1%",
-  "note": "5 to 19 trucks, the approved new version: share of later crashes"
+  "note": "5 to 19 trucks, the approved version: share of later crashes"
  },
  "size.s5.approved.round": {
   "value": 0.350992023,
   "text": "35%",
-  "note": "5 to 19 trucks, the approved new version: the same, rounded"
+  "note": "5 to 19 trucks, the approved version: the same, rounded"
  },
  "size.s5.approved.range": {
   "value": [
@@ -6447,32 +6447,32 @@
    0.360888518
   ],
   "text": "34.2 to 36.1%",
-  "note": "5 to 19 trucks, the approved new version: 95% range"
+  "note": "5 to 19 trucks, the approved version: 95% range"
  },
  "size.s5.approved.companies": {
   "value": 14401.1737,
   "text": "14,401",
-  "note": "5 to 19 trucks, the approved new version: companies on the list"
+  "note": "5 to 19 trucks, the approved version: companies on the list"
  },
  "size.s5.approved.any": {
   "value": 0.269214169,
   "text": "26.9%",
-  "note": "5 to 19 trucks, the approved new version: companies on the list with a later crash"
+  "note": "5 to 19 trucks, the approved version: companies on the list with a later crash"
  },
  "size.s5.approved.none_round": {
   "value": 0.7307858309999999,
   "text": "73%",
-  "note": "5 to 19 trucks, the approved new version: companies on the list with none, rounded"
+  "note": "5 to 19 trucks, the approved version: companies on the list with none, rounded"
  },
  "size.s5.approved.rate": {
   "value": 3.84247925,
   "text": "3.84",
-  "note": "5 to 19 trucks, the approved new version: later crash records per 100 trucks on the list"
+  "note": "5 to 19 trucks, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s5.approved.lead": {
   "value": 0.000749982955,
   "text": "0.1",
-  "note": "5 to 19 trucks, the approved new version: lead over the government's score, in points"
+  "note": "5 to 19 trucks, the approved version: lead over the government's score, in points"
  },
  "size.s5.approved.lead_range": {
   "value": [
@@ -6480,7 +6480,7 @@
    0.00546313231
   ],
   "text": "-0.4 to 0.5",
-  "note": "5 to 19 trucks, the approved new version: 95% range of the lead"
+  "note": "5 to 19 trucks, the approved version: 95% range of the lead"
  },
  "size.s5.simple.share": {
   "value": 0.374606746,
@@ -6706,12 +6706,12 @@
  "size.s5_filed.approved.share": {
   "value": 0.329967238,
   "text": "33.0%",
-  "note": "5 to 19 trucks, fleet size filed before the date, the approved new version: share of later crashes"
+  "note": "5 to 19 trucks, fleet size filed before the date, the approved version: share of later crashes"
  },
  "size.s5_filed.approved.round": {
   "value": 0.329967238,
   "text": "33%",
-  "note": "5 to 19 trucks, fleet size filed before the date, the approved new version: the same, rounded"
+  "note": "5 to 19 trucks, fleet size filed before the date, the approved version: the same, rounded"
  },
  "size.s5_filed.approved.range": {
   "value": [
@@ -6719,32 +6719,32 @@
    0.345472992
   ],
   "text": "31.6 to 34.5%",
-  "note": "5 to 19 trucks, fleet size filed before the date, the approved new version: 95% range"
+  "note": "5 to 19 trucks, fleet size filed before the date, the approved version: 95% range"
  },
  "size.s5_filed.approved.companies": {
   "value": 6176.91429,
   "text": "6,177",
-  "note": "5 to 19 trucks, fleet size filed before the date, the approved new version: companies on the list"
+  "note": "5 to 19 trucks, fleet size filed before the date, the approved version: companies on the list"
  },
  "size.s5_filed.approved.any": {
   "value": 0.218588107,
   "text": "21.9%",
-  "note": "5 to 19 trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash"
+  "note": "5 to 19 trucks, fleet size filed before the date, the approved version: companies on the list with a later crash"
  },
  "size.s5_filed.approved.none_round": {
   "value": 0.781411893,
   "text": "78%",
-  "note": "5 to 19 trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded"
+  "note": "5 to 19 trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded"
  },
  "size.s5_filed.approved.rate": {
   "value": 3.04493962,
   "text": "3.04",
-  "note": "5 to 19 trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list"
+  "note": "5 to 19 trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s5_filed.approved.lead": {
   "value": 0.00100211987,
   "text": "0.1",
-  "note": "5 to 19 trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points"
+  "note": "5 to 19 trucks, fleet size filed before the date, the approved version: lead over the government's score, in points"
  },
  "size.s5_filed.approved.lead_range": {
   "value": [
@@ -6752,7 +6752,7 @@
    0.00911428875
   ],
   "text": "-0.7 to 0.9",
-  "note": "5 to 19 trucks, fleet size filed before the date, the approved new version: 95% range of the lead"
+  "note": "5 to 19 trucks, fleet size filed before the date, the approved version: 95% range of the lead"
  },
  "size.s5_filed.simple.share": {
   "value": 0.385795126,
@@ -6978,12 +6978,12 @@
  "size.s20.approved.share": {
   "value": 0.416630362,
   "text": "41.7%",
-  "note": "20 to 99 trucks, the approved new version: share of later crashes"
+  "note": "20 to 99 trucks, the approved version: share of later crashes"
  },
  "size.s20.approved.round": {
   "value": 0.416630362,
   "text": "42%",
-  "note": "20 to 99 trucks, the approved new version: the same, rounded"
+  "note": "20 to 99 trucks, the approved version: the same, rounded"
  },
  "size.s20.approved.range": {
   "value": [
@@ -6991,32 +6991,32 @@
    0.430128718
   ],
   "text": "40.4 to 43.0%",
-  "note": "20 to 99 trucks, the approved new version: 95% range"
+  "note": "20 to 99 trucks, the approved version: 95% range"
  },
  "size.s20.approved.companies": {
   "value": 6572.68739,
   "text": "6,573",
-  "note": "20 to 99 trucks, the approved new version: companies on the list"
+  "note": "20 to 99 trucks, the approved version: companies on the list"
  },
  "size.s20.approved.any": {
   "value": 0.567452424,
   "text": "56.7%",
-  "note": "20 to 99 trucks, the approved new version: companies on the list with a later crash"
+  "note": "20 to 99 trucks, the approved version: companies on the list with a later crash"
  },
  "size.s20.approved.none_round": {
   "value": 0.43254757600000004,
   "text": "43%",
-  "note": "20 to 99 trucks, the approved new version: companies on the list with none, rounded"
+  "note": "20 to 99 trucks, the approved version: companies on the list with none, rounded"
  },
  "size.s20.approved.rate": {
   "value": 3.07713734,
   "text": "3.08",
-  "note": "20 to 99 trucks, the approved new version: later crash records per 100 trucks on the list"
+  "note": "20 to 99 trucks, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s20.approved.lead": {
   "value": -0.00515497851,
   "text": "-0.5",
-  "note": "20 to 99 trucks, the approved new version: lead over the government's score, in points"
+  "note": "20 to 99 trucks, the approved version: lead over the government's score, in points"
  },
  "size.s20.approved.lead_range": {
   "value": [
@@ -7024,7 +7024,7 @@
    0.000469857898
   ],
   "text": "-1.0 to 0.0",
-  "note": "20 to 99 trucks, the approved new version: 95% range of the lead"
+  "note": "20 to 99 trucks, the approved version: 95% range of the lead"
  },
  "size.s20.simple.share": {
   "value": 0.502425092,
@@ -7250,12 +7250,12 @@
  "size.s20_filed.approved.share": {
   "value": 0.395134087,
   "text": "39.5%",
-  "note": "20 to 99 trucks, fleet size filed before the date, the approved new version: share of later crashes"
+  "note": "20 to 99 trucks, fleet size filed before the date, the approved version: share of later crashes"
  },
  "size.s20_filed.approved.round": {
   "value": 0.395134087,
   "text": "40%",
-  "note": "20 to 99 trucks, fleet size filed before the date, the approved new version: the same, rounded"
+  "note": "20 to 99 trucks, fleet size filed before the date, the approved version: the same, rounded"
  },
  "size.s20_filed.approved.range": {
   "value": [
@@ -7263,32 +7263,32 @@
    0.418333903
   ],
   "text": "37.4 to 41.8%",
-  "note": "20 to 99 trucks, fleet size filed before the date, the approved new version: 95% range"
+  "note": "20 to 99 trucks, fleet size filed before the date, the approved version: 95% range"
  },
  "size.s20_filed.approved.companies": {
   "value": 2290.45152,
   "text": "2,290",
-  "note": "20 to 99 trucks, fleet size filed before the date, the approved new version: companies on the list"
+  "note": "20 to 99 trucks, fleet size filed before the date, the approved version: companies on the list"
  },
  "size.s20_filed.approved.any": {
   "value": 0.488938582,
   "text": "48.9%",
-  "note": "20 to 99 trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash"
+  "note": "20 to 99 trucks, fleet size filed before the date, the approved version: companies on the list with a later crash"
  },
  "size.s20_filed.approved.none_round": {
   "value": 0.5110614179999999,
   "text": "51%",
-  "note": "20 to 99 trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded"
+  "note": "20 to 99 trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded"
  },
  "size.s20_filed.approved.rate": {
   "value": 2.51676661,
   "text": "2.52",
-  "note": "20 to 99 trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list"
+  "note": "20 to 99 trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s20_filed.approved.lead": {
   "value": -0.00844102432,
   "text": "-0.8",
-  "note": "20 to 99 trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points"
+  "note": "20 to 99 trucks, fleet size filed before the date, the approved version: lead over the government's score, in points"
  },
  "size.s20_filed.approved.lead_range": {
   "value": [
@@ -7296,7 +7296,7 @@
    0.00378486628
   ],
   "text": "-1.7 to 0.4",
-  "note": "20 to 99 trucks, fleet size filed before the date, the approved new version: 95% range of the lead"
+  "note": "20 to 99 trucks, fleet size filed before the date, the approved version: 95% range of the lead"
  },
  "size.s20_filed.simple.share": {
   "value": 0.506165274,
@@ -7522,12 +7522,12 @@
  "size.s100.approved.share": {
   "value": 0.471291201,
   "text": "47.1%",
-  "note": "100 to 999 trucks, the approved new version: share of later crashes"
+  "note": "100 to 999 trucks, the approved version: share of later crashes"
  },
  "size.s100.approved.round": {
   "value": 0.471291201,
   "text": "47%",
-  "note": "100 to 999 trucks, the approved new version: the same, rounded"
+  "note": "100 to 999 trucks, the approved version: the same, rounded"
  },
  "size.s100.approved.range": {
   "value": [
@@ -7535,32 +7535,32 @@
    0.49583489
   ],
   "text": "44.6 to 49.6%",
-  "note": "100 to 999 trucks, the approved new version: 95% range"
+  "note": "100 to 999 trucks, the approved version: 95% range"
  },
  "size.s100.approved.companies": {
   "value": 1678.0507,
   "text": "1,678",
-  "note": "100 to 999 trucks, the approved new version: companies on the list"
+  "note": "100 to 999 trucks, the approved version: companies on the list"
  },
  "size.s100.approved.any": {
   "value": 0.834331585,
   "text": "83.4%",
-  "note": "100 to 999 trucks, the approved new version: companies on the list with a later crash"
+  "note": "100 to 999 trucks, the approved version: companies on the list with a later crash"
  },
  "size.s100.approved.none_round": {
   "value": 0.16566841499999996,
   "text": "17%",
-  "note": "100 to 999 trucks, the approved new version: companies on the list with none, rounded"
+  "note": "100 to 999 trucks, the approved version: companies on the list with none, rounded"
  },
  "size.s100.approved.rate": {
   "value": 2.12121631,
   "text": "2.12",
-  "note": "100 to 999 trucks, the approved new version: later crash records per 100 trucks on the list"
+  "note": "100 to 999 trucks, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s100.approved.lead": {
   "value": 0.00466235877,
   "text": "0.5",
-  "note": "100 to 999 trucks, the approved new version: lead over the government's score, in points"
+  "note": "100 to 999 trucks, the approved version: lead over the government's score, in points"
  },
  "size.s100.approved.lead_range": {
   "value": [
@@ -7568,7 +7568,7 @@
    0.0155663851
   ],
   "text": "-0.6 to 1.6",
-  "note": "100 to 999 trucks, the approved new version: 95% range of the lead"
+  "note": "100 to 999 trucks, the approved version: 95% range of the lead"
  },
  "size.s100.simple.share": {
   "value": 0.633243677,
@@ -7794,12 +7794,12 @@
  "size.s100_filed.approved.share": {
   "value": 0.451098973,
   "text": "45.1%",
-  "note": "100 to 999 trucks, fleet size filed before the date, the approved new version: share of later crashes"
+  "note": "100 to 999 trucks, fleet size filed before the date, the approved version: share of later crashes"
  },
  "size.s100_filed.approved.round": {
   "value": 0.451098973,
   "text": "45%",
-  "note": "100 to 999 trucks, fleet size filed before the date, the approved new version: the same, rounded"
+  "note": "100 to 999 trucks, fleet size filed before the date, the approved version: the same, rounded"
  },
  "size.s100_filed.approved.range": {
   "value": [
@@ -7807,32 +7807,32 @@
    0.494137497
   ],
   "text": "40.5 to 49.4%",
-  "note": "100 to 999 trucks, fleet size filed before the date, the approved new version: 95% range"
+  "note": "100 to 999 trucks, fleet size filed before the date, the approved version: 95% range"
  },
  "size.s100_filed.approved.companies": {
   "value": 499.226211,
   "text": "499",
-  "note": "100 to 999 trucks, fleet size filed before the date, the approved new version: companies on the list"
+  "note": "100 to 999 trucks, fleet size filed before the date, the approved version: companies on the list"
  },
  "size.s100_filed.approved.any": {
   "value": 0.747609406,
   "text": "74.8%",
-  "note": "100 to 999 trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash"
+  "note": "100 to 999 trucks, fleet size filed before the date, the approved version: companies on the list with a later crash"
  },
  "size.s100_filed.approved.none_round": {
   "value": 0.25239059399999997,
   "text": "25%",
-  "note": "100 to 999 trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded"
+  "note": "100 to 999 trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded"
  },
  "size.s100_filed.approved.rate": {
   "value": 1.67127765,
   "text": "1.67",
-  "note": "100 to 999 trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list"
+  "note": "100 to 999 trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s100_filed.approved.lead": {
   "value": -0.00709570238,
   "text": "-0.7",
-  "note": "100 to 999 trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points"
+  "note": "100 to 999 trucks, fleet size filed before the date, the approved version: lead over the government's score, in points"
  },
  "size.s100_filed.approved.lead_range": {
   "value": [
@@ -7840,7 +7840,7 @@
    0.0121827114
   ],
   "text": "-3.0 to 1.2",
-  "note": "100 to 999 trucks, fleet size filed before the date, the approved new version: 95% range of the lead"
+  "note": "100 to 999 trucks, fleet size filed before the date, the approved version: 95% range of the lead"
  },
  "size.s100_filed.simple.share": {
   "value": 0.664590285,
@@ -8066,12 +8066,12 @@
  "size.s1000.approved.share": {
   "value": 0.511890311,
   "text": "51.2%",
-  "note": "1,000 or more trucks, the approved new version: share of later crashes"
+  "note": "1,000 or more trucks, the approved version: share of later crashes"
  },
  "size.s1000.approved.round": {
   "value": 0.511890311,
   "text": "51%",
-  "note": "1,000 or more trucks, the approved new version: the same, rounded"
+  "note": "1,000 or more trucks, the approved version: the same, rounded"
  },
  "size.s1000.approved.range": {
   "value": [
@@ -8079,32 +8079,32 @@
    0.620135384
   ],
   "text": "35.7 to 62.0%",
-  "note": "1,000 or more trucks, the approved new version: 95% range"
+  "note": "1,000 or more trucks, the approved version: 95% range"
  },
  "size.s1000.approved.companies": {
   "value": 159.748797,
   "text": "160",
-  "note": "1,000 or more trucks, the approved new version: companies on the list"
+  "note": "1,000 or more trucks, the approved version: companies on the list"
  },
  "size.s1000.approved.any": {
   "value": 0.962441032,
   "text": "96.2%",
-  "note": "1,000 or more trucks, the approved new version: companies on the list with a later crash"
+  "note": "1,000 or more trucks, the approved version: companies on the list with a later crash"
  },
  "size.s1000.approved.none_round": {
   "value": 0.037558968000000026,
   "text": "4%",
-  "note": "1,000 or more trucks, the approved new version: companies on the list with none, rounded"
+  "note": "1,000 or more trucks, the approved version: companies on the list with none, rounded"
  },
  "size.s1000.approved.rate": {
   "value": 1.39170961,
   "text": "1.39",
-  "note": "1,000 or more trucks, the approved new version: later crash records per 100 trucks on the list"
+  "note": "1,000 or more trucks, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s1000.approved.lead": {
   "value": 0.0260469165,
   "text": "2.6",
-  "note": "1,000 or more trucks, the approved new version: lead over the government's score, in points"
+  "note": "1,000 or more trucks, the approved version: lead over the government's score, in points"
  },
  "size.s1000.approved.lead_range": {
   "value": [
@@ -8112,7 +8112,7 @@
    0.10616288
   ],
   "text": "-9.2 to 10.6",
-  "note": "1,000 or more trucks, the approved new version: 95% range of the lead"
+  "note": "1,000 or more trucks, the approved version: 95% range of the lead"
  },
  "size.s1000.simple.share": {
   "value": 0.798572841,
@@ -8338,12 +8338,12 @@
  "size.s1000_filed.approved.share": {
   "value": 0.501742008,
   "text": "50.2%",
-  "note": "1,000 or more trucks, fleet size filed before the date, the approved new version: share of later crashes"
+  "note": "1,000 or more trucks, fleet size filed before the date, the approved version: share of later crashes"
  },
  "size.s1000_filed.approved.round": {
   "value": 0.501742008,
   "text": "50%",
-  "note": "1,000 or more trucks, fleet size filed before the date, the approved new version: the same, rounded"
+  "note": "1,000 or more trucks, fleet size filed before the date, the approved version: the same, rounded"
  },
  "size.s1000_filed.approved.range": {
   "value": [
@@ -8351,32 +8351,32 @@
    0.739547754
   ],
   "text": "25.8 to 74.0%",
-  "note": "1,000 or more trucks, fleet size filed before the date, the approved new version: 95% range"
+  "note": "1,000 or more trucks, fleet size filed before the date, the approved version: 95% range"
  },
  "size.s1000_filed.approved.companies": {
   "value": 33.4037768,
   "text": "33",
-  "note": "1,000 or more trucks, fleet size filed before the date, the approved new version: companies on the list"
+  "note": "1,000 or more trucks, fleet size filed before the date, the approved version: companies on the list"
  },
  "size.s1000_filed.approved.any": {
   "value": 0.970063265,
   "text": "97.0%",
-  "note": "1,000 or more trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash"
+  "note": "1,000 or more trucks, fleet size filed before the date, the approved version: companies on the list with a later crash"
  },
  "size.s1000_filed.approved.none_round": {
   "value": 0.029936735000000048,
   "text": "3%",
-  "note": "1,000 or more trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded"
+  "note": "1,000 or more trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded"
  },
  "size.s1000_filed.approved.rate": {
   "value": 1.8599830299999998,
   "text": "1.86",
-  "note": "1,000 or more trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list"
+  "note": "1,000 or more trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list"
  },
  "size.s1000_filed.approved.lead": {
   "value": 0.00723356964,
   "text": "0.7",
-  "note": "1,000 or more trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points"
+  "note": "1,000 or more trucks, fleet size filed before the date, the approved version: lead over the government's score, in points"
  },
  "size.s1000_filed.approved.lead_range": {
   "value": [
@@ -8384,7 +8384,7 @@
    0.0424786589
   ],
   "text": "-4.2 to 4.2",
-  "note": "1,000 or more trucks, fleet size filed before the date, the approved new version: 95% range of the lead"
+  "note": "1,000 or more trucks, fleet size filed before the date, the approved version: 95% range of the lead"
  },
  "size.s1000_filed.simple.share": {
   "value": 0.624710406,
@@ -8575,7 +8575,7 @@
  "miles.approved.rate": {
   "value": 0.47702678400000004,
   "text": "0.477",
-  "note": "The main test's list, the approved new version: later crash records per million miles"
+  "note": "The main test's list, the approved version: later crash records per million miles"
  },
  "miles.approved.range": {
   "value": [
@@ -8588,12 +8588,12 @@
  "miles.approved.per_truck": {
   "value": 48229.0193,
   "text": "48,229",
-  "note": "The main test's list, the approved new version: miles per truck a year"
+  "note": "The main test's list, the approved version: miles per truck a year"
  },
  "miles.approved.more": {
   "value": 0.012913687701598509,
   "text": "1%",
-  "note": "The main test's list, the approved new version: more miles per truck than the government's list"
+  "note": "The main test's list, the approved version: more miles per truck than the government's list"
  },
  "miles.simple.rate": {
   "value": 0.454476113,
@@ -8663,6 +8663,98 @@
   "value": 0.48998038400147603,
   "text": "49%",
   "note": "The main test's list, boosted trees: more miles per truck than the government's list"
+ },
+ "miles.from_year": {
+  "value": 2023,
+  "text": "2023",
+  "note": "Usable mileage: the earliest year it can be reported for"
+ },
+ "miles.least": {
+  "value": 1000,
+  "text": "1,000",
+  "note": "Usable mileage: fewest miles per truck"
+ },
+ "miles.most": {
+  "value": 200000,
+  "text": "200,000",
+  "note": "Usable mileage: most miles per truck"
+ },
+ "miles.no_limits.companies": {
+  "value": 248965,
+  "text": "248,965",
+  "note": "No limits on miles per truck: companies"
+ },
+ "miles.no_limits.current.rate": {
+  "value": 0.362376122,
+  "text": "0.362",
+  "note": "No limits on miles per truck, the government's score: later crash records per million miles"
+ },
+ "miles.no_limits.approved.rate": {
+  "value": 0.40817189400000004,
+  "text": "0.408",
+  "note": "No limits on miles per truck, the approved version: later crash records per million miles"
+ },
+ "miles.no_limits.approved.against": {
+  "value": [
+   -0.00452153287,
+   0.121132037
+  ],
+  "text": "-0.005 to 0.121",
+  "note": "No limits on miles per truck, the approved version: 95% range of the difference from the government's score"
+ },
+ "miles.no_limits.simple.rate": {
+  "value": 0.39467562700000003,
+  "text": "0.395",
+  "note": "No limits on miles per truck, the simple rule: later crash records per million miles"
+ },
+ "miles.no_limits.simple.against": {
+  "value": [
+   -0.037330663900000005,
+   0.115046124
+  ],
+  "text": "-0.037 to 0.115",
+  "note": "No limits on miles per truck, the simple rule: 95% range of the difference from the government's score"
+ },
+ "miles.no_limits.glm.rate": {
+  "value": 0.380511955,
+  "text": "0.381",
+  "note": "No limits on miles per truck, the GLM: later crash records per million miles"
+ },
+ "miles.no_limits.glm.against": {
+  "value": [
+   -0.0481921317,
+   0.0990332203
+  ],
+  "text": "-0.048 to 0.099",
+  "note": "No limits on miles per truck, the GLM: 95% range of the difference from the government's score"
+ },
+ "miles.no_limits.trees.rate": {
+  "value": 0.362648225,
+  "text": "0.363",
+  "note": "No limits on miles per truck, boosted trees: later crash records per million miles"
+ },
+ "miles.no_limits.trees.against": {
+  "value": [
+   -0.0655229865,
+   0.08061287930000001
+  ],
+  "text": "-0.066 to 0.081",
+  "note": "No limits on miles per truck, boosted trees: 95% range of the difference from the government's score"
+ },
+ "miles.million.companies": {
+  "value": 944,
+  "text": "944",
+  "note": "Companies that report more than a million miles per truck"
+ },
+ "miles.million.part": {
+  "value": 0.237929902,
+  "text": "24%",
+  "note": "Their part of all the miles reported"
+ },
+ "miles.million.speed": {
+  "value": 114.155251,
+  "text": "114",
+  "note": "Miles an hour, all year, that a million miles takes"
  },
  "check.put_back.added_companies": {
   "value": 4094,
@@ -8798,12 +8890,12 @@
  "dates.march.approved.share": {
   "value": 0.405006591,
   "text": "40.5%",
-  "note": "Forecast date March 1, 2026, the approved new version: share of later crashes"
+  "note": "Forecast date March 1, 2026, the approved version: share of later crashes"
  },
  "dates.march.approved.round": {
   "value": 0.405006591,
   "text": "41%",
-  "note": "Forecast date March 1, 2026, the approved new version: the same, rounded"
+  "note": "Forecast date March 1, 2026, the approved version: the same, rounded"
  },
  "dates.march.approved.range": {
   "value": [
@@ -8811,32 +8903,32 @@
    0.42061506
   ],
   "text": "38.4 to 42.1%",
-  "note": "Forecast date March 1, 2026, the approved new version: 95% range"
+  "note": "Forecast date March 1, 2026, the approved version: 95% range"
  },
  "dates.march.approved.companies": {
   "value": 43732.3792,
   "text": "43,732",
-  "note": "Forecast date March 1, 2026, the approved new version: companies on the list"
+  "note": "Forecast date March 1, 2026, the approved version: companies on the list"
  },
  "dates.march.approved.any": {
   "value": 0.208927926,
   "text": "20.9%",
-  "note": "Forecast date March 1, 2026, the approved new version: companies on the list with a later crash"
+  "note": "Forecast date March 1, 2026, the approved version: companies on the list with a later crash"
  },
  "dates.march.approved.none_round": {
   "value": 0.791072074,
   "text": "79%",
-  "note": "Forecast date March 1, 2026, the approved new version: companies on the list with none, rounded"
+  "note": "Forecast date March 1, 2026, the approved version: companies on the list with none, rounded"
  },
  "dates.march.approved.rate": {
   "value": 1.61603897,
   "text": "1.62",
-  "note": "Forecast date March 1, 2026, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Forecast date March 1, 2026, the approved version: later crash records per 100 trucks on the list"
  },
  "dates.march.approved.lead": {
   "value": 0.00357914637,
   "text": "0.4",
-  "note": "Forecast date March 1, 2026, the approved new version: lead over the government's score, in points"
+  "note": "Forecast date March 1, 2026, the approved version: lead over the government's score, in points"
  },
  "dates.march.approved.lead_range": {
   "value": [
@@ -8844,7 +8936,7 @@
    0.0128580866
   ],
   "text": "-0.9 to 1.3",
-  "note": "Forecast date March 1, 2026, the approved new version: 95% range of the lead"
+  "note": "Forecast date March 1, 2026, the approved version: 95% range of the lead"
  },
  "dates.march.simple.share": {
   "value": 0.520577703,
@@ -9070,12 +9162,12 @@
  "dates.march_filed.approved.share": {
   "value": 0.387972727,
   "text": "38.8%",
-  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved new version: share of later crashes"
+  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved version: share of later crashes"
  },
  "dates.march_filed.approved.round": {
   "value": 0.387972727,
   "text": "39%",
-  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved new version: the same, rounded"
+  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved version: the same, rounded"
  },
  "dates.march_filed.approved.range": {
   "value": [
@@ -9083,32 +9175,32 @@
    0.416297058
   ],
   "text": "35.5 to 41.6%",
-  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved new version: 95% range"
+  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved version: 95% range"
  },
  "dates.march_filed.approved.companies": {
   "value": 25888.2908,
   "text": "25,888",
-  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved new version: companies on the list"
+  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved version: companies on the list"
  },
  "dates.march_filed.approved.any": {
   "value": 0.169214959,
   "text": "16.9%",
-  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved new version: companies on the list with a later crash"
+  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved version: companies on the list with a later crash"
  },
  "dates.march_filed.approved.none_round": {
   "value": 0.830785041,
   "text": "83%",
-  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved new version: companies on the list with none, rounded"
+  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved version: companies on the list with none, rounded"
  },
  "dates.march_filed.approved.rate": {
   "value": 1.62896198,
   "text": "1.63",
-  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved version: later crash records per 100 trucks on the list"
  },
  "dates.march_filed.approved.lead": {
   "value": 0.00529297646,
   "text": "0.5",
-  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved new version: lead over the government's score, in points"
+  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved version: lead over the government's score, in points"
  },
  "dates.march_filed.approved.lead_range": {
   "value": [
@@ -9116,7 +9208,7 @@
    0.0179430094
   ],
   "text": "-0.9 to 1.8",
-  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved new version: 95% range of the lead"
+  "note": "Forecast date March 1, 2026, fleet size filed before it, the approved version: 95% range of the lead"
  },
  "dates.march_filed.simple.share": {
   "value": 0.483957776,
@@ -9342,12 +9434,12 @@
  "dates.june.approved.share": {
   "value": 0.395710993,
   "text": "39.6%",
-  "note": "Forecast date June 1, 2026, the approved new version: share of later crashes"
+  "note": "Forecast date June 1, 2026, the approved version: share of later crashes"
  },
  "dates.june.approved.round": {
   "value": 0.395710993,
   "text": "40%",
-  "note": "Forecast date June 1, 2026, the approved new version: the same, rounded"
+  "note": "Forecast date June 1, 2026, the approved version: the same, rounded"
  },
  "dates.june.approved.range": {
   "value": [
@@ -9355,32 +9447,32 @@
    0.417309231
   ],
   "text": "37.8 to 41.7%",
-  "note": "Forecast date June 1, 2026, the approved new version: 95% range"
+  "note": "Forecast date June 1, 2026, the approved version: 95% range"
  },
  "dates.june.approved.companies": {
   "value": 44385.0053,
   "text": "44,385",
-  "note": "Forecast date June 1, 2026, the approved new version: companies on the list"
+  "note": "Forecast date June 1, 2026, the approved version: companies on the list"
  },
  "dates.june.approved.any": {
   "value": 0.145293236,
   "text": "14.5%",
-  "note": "Forecast date June 1, 2026, the approved new version: companies on the list with a later crash"
+  "note": "Forecast date June 1, 2026, the approved version: companies on the list with a later crash"
  },
  "dates.june.approved.none_round": {
   "value": 0.854706764,
   "text": "85%",
-  "note": "Forecast date June 1, 2026, the approved new version: companies on the list with none, rounded"
+  "note": "Forecast date June 1, 2026, the approved version: companies on the list with none, rounded"
  },
  "dates.june.approved.rate": {
   "value": 0.912257738,
   "text": "0.91",
-  "note": "Forecast date June 1, 2026, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Forecast date June 1, 2026, the approved version: later crash records per 100 trucks on the list"
  },
  "dates.june.approved.lead": {
   "value": -0.00399283449,
   "text": "-0.4",
-  "note": "Forecast date June 1, 2026, the approved new version: lead over the government's score, in points"
+  "note": "Forecast date June 1, 2026, the approved version: lead over the government's score, in points"
  },
  "dates.june.approved.lead_range": {
   "value": [
@@ -9388,7 +9480,7 @@
    0.00887896642
   ],
   "text": "-1.4 to 0.9",
-  "note": "Forecast date June 1, 2026, the approved new version: 95% range of the lead"
+  "note": "Forecast date June 1, 2026, the approved version: 95% range of the lead"
  },
  "dates.june.simple.share": {
   "value": 0.515550359,
@@ -9614,12 +9706,12 @@
  "dates.june_filed.approved.share": {
   "value": 0.388083618,
   "text": "38.8%",
-  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved new version: share of later crashes"
+  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved version: share of later crashes"
  },
  "dates.june_filed.approved.round": {
   "value": 0.388083618,
   "text": "39%",
-  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved new version: the same, rounded"
+  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved version: the same, rounded"
  },
  "dates.june_filed.approved.range": {
   "value": [
@@ -9627,32 +9719,32 @@
    0.41106774
   ],
   "text": "36.4 to 41.1%",
-  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved new version: 95% range"
+  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved version: 95% range"
  },
  "dates.june_filed.approved.companies": {
   "value": 34873.3171,
   "text": "34,873",
-  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved new version: companies on the list"
+  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved version: companies on the list"
  },
  "dates.june_filed.approved.any": {
   "value": 0.127062707,
   "text": "12.7%",
-  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved new version: companies on the list with a later crash"
+  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved version: companies on the list with a later crash"
  },
  "dates.june_filed.approved.none_round": {
   "value": 0.872937293,
   "text": "87%",
-  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved new version: companies on the list with none, rounded"
+  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved version: companies on the list with none, rounded"
  },
  "dates.june_filed.approved.rate": {
   "value": 0.880758729,
   "text": "0.88",
-  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved new version: later crash records per 100 trucks on the list"
+  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved version: later crash records per 100 trucks on the list"
  },
  "dates.june_filed.approved.lead": {
   "value": 0.00618566241,
   "text": "0.6",
-  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved new version: lead over the government's score, in points"
+  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved version: lead over the government's score, in points"
  },
  "dates.june_filed.approved.lead_range": {
   "value": [
@@ -9660,7 +9752,7 @@
    0.0158207808
   ],
   "text": "-0.3 to 1.6",
-  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved new version: 95% range of the lead"
+  "note": "Forecast date June 1, 2026, fleet size filed before it, the approved version: 95% range of the lead"
  },
  "dates.june_filed.simple.share": {
   "value": 0.507126937,
@@ -9886,12 +9978,12 @@
  "october.approved.share": {
   "value": 0.405905513,
   "text": "40.6%",
-  "note": "October 2026, held back, the approved new version: share of later crashes"
+  "note": "October 2026, held back, the approved version: share of later crashes"
  },
  "october.approved.round": {
   "value": 0.405905513,
   "text": "41%",
-  "note": "October 2026, held back, the approved new version: the same, rounded"
+  "note": "October 2026, held back, the approved version: the same, rounded"
  },
  "october.approved.range": {
   "value": [
@@ -9899,32 +9991,32 @@
    0.427126839
   ],
   "text": "38.1 to 42.7%",
-  "note": "October 2026, held back, the approved new version: 95% range"
+  "note": "October 2026, held back, the approved version: 95% range"
  },
  "october.approved.companies": {
   "value": 45302.5038,
   "text": "45,303",
-  "note": "October 2026, held back, the approved new version: companies on the list"
+  "note": "October 2026, held back, the approved version: companies on the list"
  },
  "october.approved.any": {
   "value": 0.0521915736,
   "text": "5.2%",
-  "note": "October 2026, held back, the approved new version: companies on the list with a later crash"
+  "note": "October 2026, held back, the approved version: companies on the list with a later crash"
  },
  "october.approved.none_round": {
   "value": 0.9478084264,
   "text": "95%",
-  "note": "October 2026, held back, the approved new version: companies on the list with none, rounded"
+  "note": "October 2026, held back, the approved version: companies on the list with none, rounded"
  },
  "october.approved.rate": {
   "value": 0.25831982200000003,
   "text": "0.26",
-  "note": "October 2026, held back, the approved new version: later crash records per 100 trucks on the list"
+  "note": "October 2026, held back, the approved version: later crash records per 100 trucks on the list"
  },
  "october.approved.lead": {
   "value": 0.00675326974,
   "text": "0.7",
-  "note": "October 2026, held back, the approved new version: lead over the government's score, in points"
+  "note": "October 2026, held back, the approved version: lead over the government's score, in points"
  },
  "october.approved.lead_range": {
   "value": [
@@ -9932,7 +10024,7 @@
    0.0194169084
   ],
   "text": "-0.7 to 1.9",
-  "note": "October 2026, held back, the approved new version: 95% range of the lead"
+  "note": "October 2026, held back, the approved version: 95% range of the lead"
  },
  "october.simple.share": {
   "value": 0.515082321,
@@ -10158,12 +10250,12 @@
  "october.filed.approved.share": {
   "value": 0.389772444,
   "text": "39.0%",
-  "note": "October 2026, held back, fleet size filed before it, the approved new version: share of later crashes"
+  "note": "October 2026, held back, fleet size filed before it, the approved version: share of later crashes"
  },
  "october.filed.approved.round": {
   "value": 0.389772444,
   "text": "39%",
-  "note": "October 2026, held back, fleet size filed before it, the approved new version: the same, rounded"
+  "note": "October 2026, held back, fleet size filed before it, the approved version: the same, rounded"
  },
  "october.filed.approved.range": {
   "value": [
@@ -10171,32 +10263,32 @@
    0.418418142
   ],
   "text": "36.3 to 41.8%",
-  "note": "October 2026, held back, fleet size filed before it, the approved new version: 95% range"
+  "note": "October 2026, held back, fleet size filed before it, the approved version: 95% range"
  },
  "october.filed.approved.companies": {
   "value": 37862.1408,
   "text": "37,862",
-  "note": "October 2026, held back, fleet size filed before it, the approved new version: companies on the list"
+  "note": "October 2026, held back, fleet size filed before it, the approved version: companies on the list"
  },
  "october.filed.approved.any": {
   "value": 0.0476595245,
   "text": "4.8%",
-  "note": "October 2026, held back, fleet size filed before it, the approved new version: companies on the list with a later crash"
+  "note": "October 2026, held back, fleet size filed before it, the approved version: companies on the list with a later crash"
  },
  "october.filed.approved.none_round": {
   "value": 0.9523404755,
   "text": "95%",
-  "note": "October 2026, held back, fleet size filed before it, the approved new version: companies on the list with none, rounded"
+  "note": "October 2026, held back, fleet size filed before it, the approved version: companies on the list with none, rounded"
  },
  "october.filed.approved.rate": {
   "value": 0.247538683,
   "text": "0.25",
-  "note": "October 2026, held back, fleet size filed before it, the approved new version: later crash records per 100 trucks on the list"
+  "note": "October 2026, held back, fleet size filed before it, the approved version: later crash records per 100 trucks on the list"
  },
  "october.filed.approved.lead": {
   "value": 0.00732041564,
   "text": "0.7",
-  "note": "October 2026, held back, fleet size filed before it, the approved new version: lead over the government's score, in points"
+  "note": "October 2026, held back, fleet size filed before it, the approved version: lead over the government's score, in points"
  },
  "october.filed.approved.lead_range": {
   "value": [
@@ -10204,7 +10296,7 @@
    0.023815409
   ],
   "text": "-0.9 to 2.4",
-  "note": "October 2026, held back, fleet size filed before it, the approved new version: 95% range of the lead"
+  "note": "October 2026, held back, fleet size filed before it, the approved version: 95% range of the lead"
  },
  "october.filed.simple.share": {
   "value": 0.509701302,
@@ -10806,7 +10898,7 @@
  "wrong.approved.all": {
   "value": 0.738656431,
   "text": "74%",
-  "note": "Companies picked by the approved new version with no crash afterward"
+  "note": "Companies picked by the approved version with no crash afterward"
  },
  "wrong.approved.one_picks": {
   "value": 0.175711067,

@@ -70,5 +70,89 @@
    "per_truck": 0.0310381186,
    "miles_per_truck": 70944.1422
   }
+ },
+ "no_limits": {
+  "companies": 248965,
+  "everyone": {
+   "per_mile": 3.31894689e-07,
+   "miles_per_truck": 51593.191
+  },
+  "methods": {
+   "current": {
+    "per_mile": 3.62376122e-07,
+    "per_mile_range": [
+     2.87278197e-07,
+     4.25506897e-07
+    ],
+    "against_current": [
+     0.0,
+     0.0
+    ],
+    "per_truck": 0.0227199398,
+    "miles_per_truck": 62697.1218
+   },
+   "approved": {
+    "per_mile": 4.08171894e-07,
+    "per_mile_range": [
+     3.85583241e-07,
+     4.30150495e-07
+    ],
+    "against_current": [
+     -4.52153287e-09,
+     1.21132037e-07
+    ],
+    "per_truck": 0.022943154,
+    "miles_per_truck": 56209.5389
+   },
+   "simple": {
+    "per_mile": 3.94675627e-07,
+    "per_mile_range": [
+     3.65577353e-07,
+     4.19661225e-07
+    ],
+    "against_current": [
+     -3.73306639e-08,
+     1.15046124e-07
+    ],
+    "per_truck": 0.0296628653,
+    "miles_per_truck": 75157.5806
+   },
+   "glm": {
+    "per_mile": 3.80511955e-07,
+    "per_mile_range": [
+     3.54307239e-07,
+     4.0479582e-07
+    ],
+    "against_current": [
+     -4.81921317e-08,
+     9.90332203e-08
+    ],
+    "per_truck": 0.0310078607,
+    "miles_per_truck": 81489.8462
+   },
+   "trees": {
+    "per_mile": 3.62648225e-07,
+    "per_mile_range": [
+     3.37145683e-07,
+     3.85402205e-07
+    ],
+    "against_current": [
+     -6.55229865e-08,
+     8.06128793e-08
+    ],
+    "per_truck": 0.0318527696,
+    "miles_per_truck": 87833.7941
+   }
+  }
+ },
+ "limits": {
+  "from_year": 2023,
+  "least": 1000,
+  "most": 200000
+ },
+ "over_a_million": {
+  "companies": 944,
+  "part_of_miles": 0.237929902,
+  "miles_an_hour": 114.155251
  }
 }

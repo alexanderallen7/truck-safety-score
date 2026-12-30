@@ -8,7 +8,7 @@
 <figure style="margin:0">
 <figcaption><h2 style="margin-top:1.5rem">Share of later crashes at the companies each method picked</h2></figcaption>
 <ul class="bars wide">
-{% for m, name in dict(methods, approved="Approved update, not in use yet", simple="Simple rule (past crashes)", glm="Insurer-style model (GLM)", trees="My best model (boosted trees)").items() %}
+{% for m, name in dict(methods, approved="Approved version, not in use yet", simple="Simple rule (past crashes)", glm="Insurer-style model (GLM)", trees="My best model (boosted trees)").items() %}
 <li><span>{{ name }}</span><span class="track"><span class="bar {{ m }}" style="--w:{{ '%.1f' % (n.value('main.' ~ m ~ '.share') * 120) }}%"></span><b>{{ n("main." ~ m ~ ".share") }}</b><small>{{ n("main." ~ m ~ ".range") }}</small></span></li>
 {% endfor %}
 <li><span>A random list</span><span class="track"><span class="bar chance" style="--w:{{ '%.1f' % (n.value('main.chance') * 120) }}%"></span><b>{{ n("main.chance") }}</b></span></li>
@@ -20,7 +20,7 @@
 <p>With the same trucks, my best model leads the government's score by {{ n("main.trees.lead") }} points ({{ n("main.trees.lead_range") }}). With the same trucks among fleets that drive about the same, it leads by {{ n("check.same_mileage.trees.lead") }} ({{ n("check.same_mileage.trees.lead_range") }}).</p>
 <p>Counted by miles, it doesn't lead. Its picks had {{ n("miles.trees.rate") }} crash records per million miles, and the government's had {{ n("miles.current.rate") }}. So it suits an inspector choosing which companies to visit, and it doesn't show who drives most safely.</p>
 <p>A rule simple enough for a spreadsheet, past crashes per truck pulled toward the average, gets most of that: {{ n("main.simple.share") }}.</p>
-<p>The government has approved an update to its score. In this test it shows no clear gain over the current one.</p>
+<p>The government approved a new version of its score in November 2024 and isn't using it yet. In this test, that approved version shows no clear gain over the current one.</p>
 </section>
 <h2>What this doesn't show</h2>
 <ul>

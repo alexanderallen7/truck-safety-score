@@ -122,15 +122,15 @@ The main test.
 | `main.current.any` | 26.2% | Main test, the government's score: companies on the list with a later crash |
 | `main.current.none_round` | 74% | Main test, the government's score: companies on the list with none, rounded |
 | `main.current.rate` | 2.27 | Main test, the government's score: later crash records per 100 trucks on the list |
-| `main.approved.share` | 40.9% | Main test, the approved new version: share of later crashes |
-| `main.approved.round` | 41% | Main test, the approved new version: the same, rounded |
-| `main.approved.range` | 38.3 to 42.9% | Main test, the approved new version: 95% range |
-| `main.approved.companies` | 42,559 | Main test, the approved new version: companies on the list |
-| `main.approved.any` | 26.1% | Main test, the approved new version: companies on the list with a later crash |
-| `main.approved.none_round` | 74% | Main test, the approved new version: companies on the list with none, rounded |
-| `main.approved.rate` | 2.30 | Main test, the approved new version: later crash records per 100 trucks on the list |
-| `main.approved.lead` | 0.5 | Main test, the approved new version: lead over the government's score, in points |
-| `main.approved.lead_range` | -1.5 to 1.9 | Main test, the approved new version: 95% range of the lead |
+| `main.approved.share` | 40.9% | Main test, the approved version: share of later crashes |
+| `main.approved.round` | 41% | Main test, the approved version: the same, rounded |
+| `main.approved.range` | 38.3 to 42.9% | Main test, the approved version: 95% range |
+| `main.approved.companies` | 42,559 | Main test, the approved version: companies on the list |
+| `main.approved.any` | 26.1% | Main test, the approved version: companies on the list with a later crash |
+| `main.approved.none_round` | 74% | Main test, the approved version: companies on the list with none, rounded |
+| `main.approved.rate` | 2.30 | Main test, the approved version: later crash records per 100 trucks on the list |
+| `main.approved.lead` | 0.5 | Main test, the approved version: lead over the government's score, in points |
+| `main.approved.lead_range` | -1.5 to 1.9 | Main test, the approved version: 95% range of the lead |
 | `main.simple.share` | 52.6% | Main test, the simple rule: share of later crashes |
 | `main.simple.round` | 53% | Main test, the simple rule: the same, rounded |
 | `main.simple.range` | 50.4 to 54.2% | Main test, the simple rule: 95% range |
@@ -181,15 +181,15 @@ The other forecast dates.
 | `dates.march.current.any` | 20.9% | Forecast date March 1, 2026, the government's score: companies on the list with a later crash |
 | `dates.march.current.none_round` | 79% | Forecast date March 1, 2026, the government's score: companies on the list with none, rounded |
 | `dates.march.current.rate` | 1.60 | Forecast date March 1, 2026, the government's score: later crash records per 100 trucks on the list |
-| `dates.march.approved.share` | 40.5% | Forecast date March 1, 2026, the approved new version: share of later crashes |
-| `dates.march.approved.round` | 41% | Forecast date March 1, 2026, the approved new version: the same, rounded |
-| `dates.march.approved.range` | 38.4 to 42.1% | Forecast date March 1, 2026, the approved new version: 95% range |
-| `dates.march.approved.companies` | 43,732 | Forecast date March 1, 2026, the approved new version: companies on the list |
-| `dates.march.approved.any` | 20.9% | Forecast date March 1, 2026, the approved new version: companies on the list with a later crash |
-| `dates.march.approved.none_round` | 79% | Forecast date March 1, 2026, the approved new version: companies on the list with none, rounded |
-| `dates.march.approved.rate` | 1.62 | Forecast date March 1, 2026, the approved new version: later crash records per 100 trucks on the list |
-| `dates.march.approved.lead` | 0.4 | Forecast date March 1, 2026, the approved new version: lead over the government's score, in points |
-| `dates.march.approved.lead_range` | -0.9 to 1.3 | Forecast date March 1, 2026, the approved new version: 95% range of the lead |
+| `dates.march.approved.share` | 40.5% | Forecast date March 1, 2026, the approved version: share of later crashes |
+| `dates.march.approved.round` | 41% | Forecast date March 1, 2026, the approved version: the same, rounded |
+| `dates.march.approved.range` | 38.4 to 42.1% | Forecast date March 1, 2026, the approved version: 95% range |
+| `dates.march.approved.companies` | 43,732 | Forecast date March 1, 2026, the approved version: companies on the list |
+| `dates.march.approved.any` | 20.9% | Forecast date March 1, 2026, the approved version: companies on the list with a later crash |
+| `dates.march.approved.none_round` | 79% | Forecast date March 1, 2026, the approved version: companies on the list with none, rounded |
+| `dates.march.approved.rate` | 1.62 | Forecast date March 1, 2026, the approved version: later crash records per 100 trucks on the list |
+| `dates.march.approved.lead` | 0.4 | Forecast date March 1, 2026, the approved version: lead over the government's score, in points |
+| `dates.march.approved.lead_range` | -0.9 to 1.3 | Forecast date March 1, 2026, the approved version: 95% range of the lead |
 | `dates.march.simple.share` | 52.1% | Forecast date March 1, 2026, the simple rule: share of later crashes |
 | `dates.march.simple.round` | 52% | Forecast date March 1, 2026, the simple rule: the same, rounded |
 | `dates.march.simple.range` | 50.0 to 53.8% | Forecast date March 1, 2026, the simple rule: 95% range |
@@ -230,15 +230,15 @@ The other forecast dates.
 | `dates.march_filed.current.any` | 17.0% | Forecast date March 1, 2026, fleet size filed before it, the government's score: companies on the list with a later crash |
 | `dates.march_filed.current.none_round` | 83% | Forecast date March 1, 2026, fleet size filed before it, the government's score: companies on the list with none, rounded |
 | `dates.march_filed.current.rate` | 1.61 | Forecast date March 1, 2026, fleet size filed before it, the government's score: later crash records per 100 trucks on the list |
-| `dates.march_filed.approved.share` | 38.8% | Forecast date March 1, 2026, fleet size filed before it, the approved new version: share of later crashes |
-| `dates.march_filed.approved.round` | 39% | Forecast date March 1, 2026, fleet size filed before it, the approved new version: the same, rounded |
-| `dates.march_filed.approved.range` | 35.5 to 41.6% | Forecast date March 1, 2026, fleet size filed before it, the approved new version: 95% range |
-| `dates.march_filed.approved.companies` | 25,888 | Forecast date March 1, 2026, fleet size filed before it, the approved new version: companies on the list |
-| `dates.march_filed.approved.any` | 16.9% | Forecast date March 1, 2026, fleet size filed before it, the approved new version: companies on the list with a later crash |
-| `dates.march_filed.approved.none_round` | 83% | Forecast date March 1, 2026, fleet size filed before it, the approved new version: companies on the list with none, rounded |
-| `dates.march_filed.approved.rate` | 1.63 | Forecast date March 1, 2026, fleet size filed before it, the approved new version: later crash records per 100 trucks on the list |
-| `dates.march_filed.approved.lead` | 0.5 | Forecast date March 1, 2026, fleet size filed before it, the approved new version: lead over the government's score, in points |
-| `dates.march_filed.approved.lead_range` | -0.9 to 1.8 | Forecast date March 1, 2026, fleet size filed before it, the approved new version: 95% range of the lead |
+| `dates.march_filed.approved.share` | 38.8% | Forecast date March 1, 2026, fleet size filed before it, the approved version: share of later crashes |
+| `dates.march_filed.approved.round` | 39% | Forecast date March 1, 2026, fleet size filed before it, the approved version: the same, rounded |
+| `dates.march_filed.approved.range` | 35.5 to 41.6% | Forecast date March 1, 2026, fleet size filed before it, the approved version: 95% range |
+| `dates.march_filed.approved.companies` | 25,888 | Forecast date March 1, 2026, fleet size filed before it, the approved version: companies on the list |
+| `dates.march_filed.approved.any` | 16.9% | Forecast date March 1, 2026, fleet size filed before it, the approved version: companies on the list with a later crash |
+| `dates.march_filed.approved.none_round` | 83% | Forecast date March 1, 2026, fleet size filed before it, the approved version: companies on the list with none, rounded |
+| `dates.march_filed.approved.rate` | 1.63 | Forecast date March 1, 2026, fleet size filed before it, the approved version: later crash records per 100 trucks on the list |
+| `dates.march_filed.approved.lead` | 0.5 | Forecast date March 1, 2026, fleet size filed before it, the approved version: lead over the government's score, in points |
+| `dates.march_filed.approved.lead_range` | -0.9 to 1.8 | Forecast date March 1, 2026, fleet size filed before it, the approved version: 95% range of the lead |
 | `dates.march_filed.simple.share` | 48.4% | Forecast date March 1, 2026, fleet size filed before it, the simple rule: share of later crashes |
 | `dates.march_filed.simple.round` | 48% | Forecast date March 1, 2026, fleet size filed before it, the simple rule: the same, rounded |
 | `dates.march_filed.simple.range` | 45.1 to 51.1% | Forecast date March 1, 2026, fleet size filed before it, the simple rule: 95% range |
@@ -279,15 +279,15 @@ The other forecast dates.
 | `dates.june.current.any` | 14.5% | Forecast date June 1, 2026, the government's score: companies on the list with a later crash |
 | `dates.june.current.none_round` | 85% | Forecast date June 1, 2026, the government's score: companies on the list with none, rounded |
 | `dates.june.current.rate` | 0.92 | Forecast date June 1, 2026, the government's score: later crash records per 100 trucks on the list |
-| `dates.june.approved.share` | 39.6% | Forecast date June 1, 2026, the approved new version: share of later crashes |
-| `dates.june.approved.round` | 40% | Forecast date June 1, 2026, the approved new version: the same, rounded |
-| `dates.june.approved.range` | 37.8 to 41.7% | Forecast date June 1, 2026, the approved new version: 95% range |
-| `dates.june.approved.companies` | 44,385 | Forecast date June 1, 2026, the approved new version: companies on the list |
-| `dates.june.approved.any` | 14.5% | Forecast date June 1, 2026, the approved new version: companies on the list with a later crash |
-| `dates.june.approved.none_round` | 85% | Forecast date June 1, 2026, the approved new version: companies on the list with none, rounded |
-| `dates.june.approved.rate` | 0.91 | Forecast date June 1, 2026, the approved new version: later crash records per 100 trucks on the list |
-| `dates.june.approved.lead` | -0.4 | Forecast date June 1, 2026, the approved new version: lead over the government's score, in points |
-| `dates.june.approved.lead_range` | -1.4 to 0.9 | Forecast date June 1, 2026, the approved new version: 95% range of the lead |
+| `dates.june.approved.share` | 39.6% | Forecast date June 1, 2026, the approved version: share of later crashes |
+| `dates.june.approved.round` | 40% | Forecast date June 1, 2026, the approved version: the same, rounded |
+| `dates.june.approved.range` | 37.8 to 41.7% | Forecast date June 1, 2026, the approved version: 95% range |
+| `dates.june.approved.companies` | 44,385 | Forecast date June 1, 2026, the approved version: companies on the list |
+| `dates.june.approved.any` | 14.5% | Forecast date June 1, 2026, the approved version: companies on the list with a later crash |
+| `dates.june.approved.none_round` | 85% | Forecast date June 1, 2026, the approved version: companies on the list with none, rounded |
+| `dates.june.approved.rate` | 0.91 | Forecast date June 1, 2026, the approved version: later crash records per 100 trucks on the list |
+| `dates.june.approved.lead` | -0.4 | Forecast date June 1, 2026, the approved version: lead over the government's score, in points |
+| `dates.june.approved.lead_range` | -1.4 to 0.9 | Forecast date June 1, 2026, the approved version: 95% range of the lead |
 | `dates.june.simple.share` | 51.6% | Forecast date June 1, 2026, the simple rule: share of later crashes |
 | `dates.june.simple.round` | 52% | Forecast date June 1, 2026, the simple rule: the same, rounded |
 | `dates.june.simple.range` | 49.6 to 53.1% | Forecast date June 1, 2026, the simple rule: 95% range |
@@ -328,15 +328,15 @@ The other forecast dates.
 | `dates.june_filed.current.any` | 12.7% | Forecast date June 1, 2026, fleet size filed before it, the government's score: companies on the list with a later crash |
 | `dates.june_filed.current.none_round` | 87% | Forecast date June 1, 2026, fleet size filed before it, the government's score: companies on the list with none, rounded |
 | `dates.june_filed.current.rate` | 0.87 | Forecast date June 1, 2026, fleet size filed before it, the government's score: later crash records per 100 trucks on the list |
-| `dates.june_filed.approved.share` | 38.8% | Forecast date June 1, 2026, fleet size filed before it, the approved new version: share of later crashes |
-| `dates.june_filed.approved.round` | 39% | Forecast date June 1, 2026, fleet size filed before it, the approved new version: the same, rounded |
-| `dates.june_filed.approved.range` | 36.4 to 41.1% | Forecast date June 1, 2026, fleet size filed before it, the approved new version: 95% range |
-| `dates.june_filed.approved.companies` | 34,873 | Forecast date June 1, 2026, fleet size filed before it, the approved new version: companies on the list |
-| `dates.june_filed.approved.any` | 12.7% | Forecast date June 1, 2026, fleet size filed before it, the approved new version: companies on the list with a later crash |
-| `dates.june_filed.approved.none_round` | 87% | Forecast date June 1, 2026, fleet size filed before it, the approved new version: companies on the list with none, rounded |
-| `dates.june_filed.approved.rate` | 0.88 | Forecast date June 1, 2026, fleet size filed before it, the approved new version: later crash records per 100 trucks on the list |
-| `dates.june_filed.approved.lead` | 0.6 | Forecast date June 1, 2026, fleet size filed before it, the approved new version: lead over the government's score, in points |
-| `dates.june_filed.approved.lead_range` | -0.3 to 1.6 | Forecast date June 1, 2026, fleet size filed before it, the approved new version: 95% range of the lead |
+| `dates.june_filed.approved.share` | 38.8% | Forecast date June 1, 2026, fleet size filed before it, the approved version: share of later crashes |
+| `dates.june_filed.approved.round` | 39% | Forecast date June 1, 2026, fleet size filed before it, the approved version: the same, rounded |
+| `dates.june_filed.approved.range` | 36.4 to 41.1% | Forecast date June 1, 2026, fleet size filed before it, the approved version: 95% range |
+| `dates.june_filed.approved.companies` | 34,873 | Forecast date June 1, 2026, fleet size filed before it, the approved version: companies on the list |
+| `dates.june_filed.approved.any` | 12.7% | Forecast date June 1, 2026, fleet size filed before it, the approved version: companies on the list with a later crash |
+| `dates.june_filed.approved.none_round` | 87% | Forecast date June 1, 2026, fleet size filed before it, the approved version: companies on the list with none, rounded |
+| `dates.june_filed.approved.rate` | 0.88 | Forecast date June 1, 2026, fleet size filed before it, the approved version: later crash records per 100 trucks on the list |
+| `dates.june_filed.approved.lead` | 0.6 | Forecast date June 1, 2026, fleet size filed before it, the approved version: lead over the government's score, in points |
+| `dates.june_filed.approved.lead_range` | -0.3 to 1.6 | Forecast date June 1, 2026, fleet size filed before it, the approved version: 95% range of the lead |
 | `dates.june_filed.simple.share` | 50.7% | Forecast date June 1, 2026, fleet size filed before it, the simple rule: share of later crashes |
 | `dates.june_filed.simple.round` | 51% | Forecast date June 1, 2026, fleet size filed before it, the simple rule: the same, rounded |
 | `dates.june_filed.simple.range` | 48.1 to 52.8% | Forecast date June 1, 2026, fleet size filed before it, the simple rule: 95% range |
@@ -384,15 +384,15 @@ October 2026, held back until the methods were frozen.
 | `october.current.any` | 5.2% | October 2026, held back, the government's score: companies on the list with a later crash |
 | `october.current.none_round` | 95% | October 2026, held back, the government's score: companies on the list with none, rounded |
 | `october.current.rate` | 0.25 | October 2026, held back, the government's score: later crash records per 100 trucks on the list |
-| `october.approved.share` | 40.6% | October 2026, held back, the approved new version: share of later crashes |
-| `october.approved.round` | 41% | October 2026, held back, the approved new version: the same, rounded |
-| `october.approved.range` | 38.1 to 42.7% | October 2026, held back, the approved new version: 95% range |
-| `october.approved.companies` | 45,303 | October 2026, held back, the approved new version: companies on the list |
-| `october.approved.any` | 5.2% | October 2026, held back, the approved new version: companies on the list with a later crash |
-| `october.approved.none_round` | 95% | October 2026, held back, the approved new version: companies on the list with none, rounded |
-| `october.approved.rate` | 0.26 | October 2026, held back, the approved new version: later crash records per 100 trucks on the list |
-| `october.approved.lead` | 0.7 | October 2026, held back, the approved new version: lead over the government's score, in points |
-| `october.approved.lead_range` | -0.7 to 1.9 | October 2026, held back, the approved new version: 95% range of the lead |
+| `october.approved.share` | 40.6% | October 2026, held back, the approved version: share of later crashes |
+| `october.approved.round` | 41% | October 2026, held back, the approved version: the same, rounded |
+| `october.approved.range` | 38.1 to 42.7% | October 2026, held back, the approved version: 95% range |
+| `october.approved.companies` | 45,303 | October 2026, held back, the approved version: companies on the list |
+| `october.approved.any` | 5.2% | October 2026, held back, the approved version: companies on the list with a later crash |
+| `october.approved.none_round` | 95% | October 2026, held back, the approved version: companies on the list with none, rounded |
+| `october.approved.rate` | 0.26 | October 2026, held back, the approved version: later crash records per 100 trucks on the list |
+| `october.approved.lead` | 0.7 | October 2026, held back, the approved version: lead over the government's score, in points |
+| `october.approved.lead_range` | -0.7 to 1.9 | October 2026, held back, the approved version: 95% range of the lead |
 | `october.simple.share` | 51.5% | October 2026, held back, the simple rule: share of later crashes |
 | `october.simple.round` | 52% | October 2026, held back, the simple rule: the same, rounded |
 | `october.simple.range` | 49.2 to 53.3% | October 2026, held back, the simple rule: 95% range |
@@ -433,15 +433,15 @@ October 2026, held back until the methods were frozen.
 | `october.filed.current.any` | 4.7% | October 2026, held back, fleet size filed before it, the government's score: companies on the list with a later crash |
 | `october.filed.current.none_round` | 95% | October 2026, held back, fleet size filed before it, the government's score: companies on the list with none, rounded |
 | `october.filed.current.rate` | 0.24 | October 2026, held back, fleet size filed before it, the government's score: later crash records per 100 trucks on the list |
-| `october.filed.approved.share` | 39.0% | October 2026, held back, fleet size filed before it, the approved new version: share of later crashes |
-| `october.filed.approved.round` | 39% | October 2026, held back, fleet size filed before it, the approved new version: the same, rounded |
-| `october.filed.approved.range` | 36.3 to 41.8% | October 2026, held back, fleet size filed before it, the approved new version: 95% range |
-| `october.filed.approved.companies` | 37,862 | October 2026, held back, fleet size filed before it, the approved new version: companies on the list |
-| `october.filed.approved.any` | 4.8% | October 2026, held back, fleet size filed before it, the approved new version: companies on the list with a later crash |
-| `october.filed.approved.none_round` | 95% | October 2026, held back, fleet size filed before it, the approved new version: companies on the list with none, rounded |
-| `october.filed.approved.rate` | 0.25 | October 2026, held back, fleet size filed before it, the approved new version: later crash records per 100 trucks on the list |
-| `october.filed.approved.lead` | 0.7 | October 2026, held back, fleet size filed before it, the approved new version: lead over the government's score, in points |
-| `october.filed.approved.lead_range` | -0.9 to 2.4 | October 2026, held back, fleet size filed before it, the approved new version: 95% range of the lead |
+| `october.filed.approved.share` | 39.0% | October 2026, held back, fleet size filed before it, the approved version: share of later crashes |
+| `october.filed.approved.round` | 39% | October 2026, held back, fleet size filed before it, the approved version: the same, rounded |
+| `october.filed.approved.range` | 36.3 to 41.8% | October 2026, held back, fleet size filed before it, the approved version: 95% range |
+| `october.filed.approved.companies` | 37,862 | October 2026, held back, fleet size filed before it, the approved version: companies on the list |
+| `october.filed.approved.any` | 4.8% | October 2026, held back, fleet size filed before it, the approved version: companies on the list with a later crash |
+| `october.filed.approved.none_round` | 95% | October 2026, held back, fleet size filed before it, the approved version: companies on the list with none, rounded |
+| `october.filed.approved.rate` | 0.25 | October 2026, held back, fleet size filed before it, the approved version: later crash records per 100 trucks on the list |
+| `october.filed.approved.lead` | 0.7 | October 2026, held back, fleet size filed before it, the approved version: lead over the government's score, in points |
+| `october.filed.approved.lead_range` | -0.9 to 2.4 | October 2026, held back, fleet size filed before it, the approved version: 95% range of the lead |
 | `october.filed.simple.share` | 51.0% | October 2026, held back, fleet size filed before it, the simple rule: share of later crashes |
 | `october.filed.simple.round` | 51% | October 2026, held back, fleet size filed before it, the simple rule: the same, rounded |
 | `october.filed.simple.range` | 48.0 to 53.1% | October 2026, held back, fleet size filed before it, the simple rule: 95% range |
@@ -490,15 +490,15 @@ The main test by fleet size.
 | `size.s1.current.any` | 9.9% | 1 to 4 trucks, the government's score: companies on the list with a later crash |
 | `size.s1.current.none_round` | 90% | 1 to 4 trucks, the government's score: companies on the list with none, rounded |
 | `size.s1.current.rate` | 5.46 | 1 to 4 trucks, the government's score: later crash records per 100 trucks on the list |
-| `size.s1.approved.share` | 21.9% | 1 to 4 trucks, the approved new version: share of later crashes |
-| `size.s1.approved.round` | 22% | 1 to 4 trucks, the approved new version: the same, rounded |
-| `size.s1.approved.range` | 21.0 to 22.8% | 1 to 4 trucks, the approved new version: 95% range |
-| `size.s1.approved.companies` | 19,735 | 1 to 4 trucks, the approved new version: companies on the list |
-| `size.s1.approved.any` | 9.9% | 1 to 4 trucks, the approved new version: companies on the list with a later crash |
-| `size.s1.approved.none_round` | 90% | 1 to 4 trucks, the approved new version: companies on the list with none, rounded |
-| `size.s1.approved.rate` | 5.46 | 1 to 4 trucks, the approved new version: later crash records per 100 trucks on the list |
-| `size.s1.approved.lead` | 0.0 | 1 to 4 trucks, the approved new version: lead over the government's score, in points |
-| `size.s1.approved.lead_range` | -0.3 to 0.4 | 1 to 4 trucks, the approved new version: 95% range of the lead |
+| `size.s1.approved.share` | 21.9% | 1 to 4 trucks, the approved version: share of later crashes |
+| `size.s1.approved.round` | 22% | 1 to 4 trucks, the approved version: the same, rounded |
+| `size.s1.approved.range` | 21.0 to 22.8% | 1 to 4 trucks, the approved version: 95% range |
+| `size.s1.approved.companies` | 19,735 | 1 to 4 trucks, the approved version: companies on the list |
+| `size.s1.approved.any` | 9.9% | 1 to 4 trucks, the approved version: companies on the list with a later crash |
+| `size.s1.approved.none_round` | 90% | 1 to 4 trucks, the approved version: companies on the list with none, rounded |
+| `size.s1.approved.rate` | 5.46 | 1 to 4 trucks, the approved version: later crash records per 100 trucks on the list |
+| `size.s1.approved.lead` | 0.0 | 1 to 4 trucks, the approved version: lead over the government's score, in points |
+| `size.s1.approved.lead_range` | -0.3 to 0.4 | 1 to 4 trucks, the approved version: 95% range of the lead |
 | `size.s1.simple.share` | 21.8% | 1 to 4 trucks, the simple rule: share of later crashes |
 | `size.s1.simple.round` | 22% | 1 to 4 trucks, the simple rule: the same, rounded |
 | `size.s1.simple.range` | 20.9 to 22.8% | 1 to 4 trucks, the simple rule: 95% range |
@@ -539,15 +539,15 @@ The main test by fleet size.
 | `size.s1_filed.current.any` | 7.8% | 1 to 4 trucks, fleet size filed before the date, the government's score: companies on the list with a later crash |
 | `size.s1_filed.current.none_round` | 92% | 1 to 4 trucks, fleet size filed before the date, the government's score: companies on the list with none, rounded |
 | `size.s1_filed.current.rate` | 4.19 | 1 to 4 trucks, fleet size filed before the date, the government's score: later crash records per 100 trucks on the list |
-| `size.s1_filed.approved.share` | 19.9% | 1 to 4 trucks, fleet size filed before the date, the approved new version: share of later crashes |
-| `size.s1_filed.approved.round` | 20% | 1 to 4 trucks, fleet size filed before the date, the approved new version: the same, rounded |
-| `size.s1_filed.approved.range` | 18.8 to 21.3% | 1 to 4 trucks, fleet size filed before the date, the approved new version: 95% range |
-| `size.s1_filed.approved.companies` | 9,837 | 1 to 4 trucks, fleet size filed before the date, the approved new version: companies on the list |
-| `size.s1_filed.approved.any` | 7.9% | 1 to 4 trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash |
-| `size.s1_filed.approved.none_round` | 92% | 1 to 4 trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded |
-| `size.s1_filed.approved.rate` | 4.25 | 1 to 4 trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list |
-| `size.s1_filed.approved.lead` | 0.3 | 1 to 4 trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points |
-| `size.s1_filed.approved.lead_range` | -0.1 to 0.9 | 1 to 4 trucks, fleet size filed before the date, the approved new version: 95% range of the lead |
+| `size.s1_filed.approved.share` | 19.9% | 1 to 4 trucks, fleet size filed before the date, the approved version: share of later crashes |
+| `size.s1_filed.approved.round` | 20% | 1 to 4 trucks, fleet size filed before the date, the approved version: the same, rounded |
+| `size.s1_filed.approved.range` | 18.8 to 21.3% | 1 to 4 trucks, fleet size filed before the date, the approved version: 95% range |
+| `size.s1_filed.approved.companies` | 9,837 | 1 to 4 trucks, fleet size filed before the date, the approved version: companies on the list |
+| `size.s1_filed.approved.any` | 7.9% | 1 to 4 trucks, fleet size filed before the date, the approved version: companies on the list with a later crash |
+| `size.s1_filed.approved.none_round` | 92% | 1 to 4 trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded |
+| `size.s1_filed.approved.rate` | 4.25 | 1 to 4 trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list |
+| `size.s1_filed.approved.lead` | 0.3 | 1 to 4 trucks, fleet size filed before the date, the approved version: lead over the government's score, in points |
+| `size.s1_filed.approved.lead_range` | -0.1 to 0.9 | 1 to 4 trucks, fleet size filed before the date, the approved version: 95% range of the lead |
 | `size.s1_filed.simple.share` | 20.7% | 1 to 4 trucks, fleet size filed before the date, the simple rule: share of later crashes |
 | `size.s1_filed.simple.round` | 21% | 1 to 4 trucks, fleet size filed before the date, the simple rule: the same, rounded |
 | `size.s1_filed.simple.range` | 19.4 to 22.1% | 1 to 4 trucks, fleet size filed before the date, the simple rule: 95% range |
@@ -588,15 +588,15 @@ The main test by fleet size.
 | `size.s5.current.any` | 26.9% | 5 to 19 trucks, the government's score: companies on the list with a later crash |
 | `size.s5.current.none_round` | 73% | 5 to 19 trucks, the government's score: companies on the list with none, rounded |
 | `size.s5.current.rate` | 3.83 | 5 to 19 trucks, the government's score: later crash records per 100 trucks on the list |
-| `size.s5.approved.share` | 35.1% | 5 to 19 trucks, the approved new version: share of later crashes |
-| `size.s5.approved.round` | 35% | 5 to 19 trucks, the approved new version: the same, rounded |
-| `size.s5.approved.range` | 34.2 to 36.1% | 5 to 19 trucks, the approved new version: 95% range |
-| `size.s5.approved.companies` | 14,401 | 5 to 19 trucks, the approved new version: companies on the list |
-| `size.s5.approved.any` | 26.9% | 5 to 19 trucks, the approved new version: companies on the list with a later crash |
-| `size.s5.approved.none_round` | 73% | 5 to 19 trucks, the approved new version: companies on the list with none, rounded |
-| `size.s5.approved.rate` | 3.84 | 5 to 19 trucks, the approved new version: later crash records per 100 trucks on the list |
-| `size.s5.approved.lead` | 0.1 | 5 to 19 trucks, the approved new version: lead over the government's score, in points |
-| `size.s5.approved.lead_range` | -0.4 to 0.5 | 5 to 19 trucks, the approved new version: 95% range of the lead |
+| `size.s5.approved.share` | 35.1% | 5 to 19 trucks, the approved version: share of later crashes |
+| `size.s5.approved.round` | 35% | 5 to 19 trucks, the approved version: the same, rounded |
+| `size.s5.approved.range` | 34.2 to 36.1% | 5 to 19 trucks, the approved version: 95% range |
+| `size.s5.approved.companies` | 14,401 | 5 to 19 trucks, the approved version: companies on the list |
+| `size.s5.approved.any` | 26.9% | 5 to 19 trucks, the approved version: companies on the list with a later crash |
+| `size.s5.approved.none_round` | 73% | 5 to 19 trucks, the approved version: companies on the list with none, rounded |
+| `size.s5.approved.rate` | 3.84 | 5 to 19 trucks, the approved version: later crash records per 100 trucks on the list |
+| `size.s5.approved.lead` | 0.1 | 5 to 19 trucks, the approved version: lead over the government's score, in points |
+| `size.s5.approved.lead_range` | -0.4 to 0.5 | 5 to 19 trucks, the approved version: 95% range of the lead |
 | `size.s5.simple.share` | 37.5% | 5 to 19 trucks, the simple rule: share of later crashes |
 | `size.s5.simple.round` | 37% | 5 to 19 trucks, the simple rule: the same, rounded |
 | `size.s5.simple.range` | 36.5 to 38.4% | 5 to 19 trucks, the simple rule: 95% range |
@@ -637,15 +637,15 @@ The main test by fleet size.
 | `size.s5_filed.current.any` | 21.8% | 5 to 19 trucks, fleet size filed before the date, the government's score: companies on the list with a later crash |
 | `size.s5_filed.current.none_round` | 78% | 5 to 19 trucks, fleet size filed before the date, the government's score: companies on the list with none, rounded |
 | `size.s5_filed.current.rate` | 3.04 | 5 to 19 trucks, fleet size filed before the date, the government's score: later crash records per 100 trucks on the list |
-| `size.s5_filed.approved.share` | 33.0% | 5 to 19 trucks, fleet size filed before the date, the approved new version: share of later crashes |
-| `size.s5_filed.approved.round` | 33% | 5 to 19 trucks, fleet size filed before the date, the approved new version: the same, rounded |
-| `size.s5_filed.approved.range` | 31.6 to 34.5% | 5 to 19 trucks, fleet size filed before the date, the approved new version: 95% range |
-| `size.s5_filed.approved.companies` | 6,177 | 5 to 19 trucks, fleet size filed before the date, the approved new version: companies on the list |
-| `size.s5_filed.approved.any` | 21.9% | 5 to 19 trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash |
-| `size.s5_filed.approved.none_round` | 78% | 5 to 19 trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded |
-| `size.s5_filed.approved.rate` | 3.04 | 5 to 19 trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list |
-| `size.s5_filed.approved.lead` | 0.1 | 5 to 19 trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points |
-| `size.s5_filed.approved.lead_range` | -0.7 to 0.9 | 5 to 19 trucks, fleet size filed before the date, the approved new version: 95% range of the lead |
+| `size.s5_filed.approved.share` | 33.0% | 5 to 19 trucks, fleet size filed before the date, the approved version: share of later crashes |
+| `size.s5_filed.approved.round` | 33% | 5 to 19 trucks, fleet size filed before the date, the approved version: the same, rounded |
+| `size.s5_filed.approved.range` | 31.6 to 34.5% | 5 to 19 trucks, fleet size filed before the date, the approved version: 95% range |
+| `size.s5_filed.approved.companies` | 6,177 | 5 to 19 trucks, fleet size filed before the date, the approved version: companies on the list |
+| `size.s5_filed.approved.any` | 21.9% | 5 to 19 trucks, fleet size filed before the date, the approved version: companies on the list with a later crash |
+| `size.s5_filed.approved.none_round` | 78% | 5 to 19 trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded |
+| `size.s5_filed.approved.rate` | 3.04 | 5 to 19 trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list |
+| `size.s5_filed.approved.lead` | 0.1 | 5 to 19 trucks, fleet size filed before the date, the approved version: lead over the government's score, in points |
+| `size.s5_filed.approved.lead_range` | -0.7 to 0.9 | 5 to 19 trucks, fleet size filed before the date, the approved version: 95% range of the lead |
 | `size.s5_filed.simple.share` | 38.6% | 5 to 19 trucks, fleet size filed before the date, the simple rule: share of later crashes |
 | `size.s5_filed.simple.round` | 39% | 5 to 19 trucks, fleet size filed before the date, the simple rule: the same, rounded |
 | `size.s5_filed.simple.range` | 37.1 to 40.2% | 5 to 19 trucks, fleet size filed before the date, the simple rule: 95% range |
@@ -686,15 +686,15 @@ The main test by fleet size.
 | `size.s20.current.any` | 57.3% | 20 to 99 trucks, the government's score: companies on the list with a later crash |
 | `size.s20.current.none_round` | 43% | 20 to 99 trucks, the government's score: companies on the list with none, rounded |
 | `size.s20.current.rate` | 3.12 | 20 to 99 trucks, the government's score: later crash records per 100 trucks on the list |
-| `size.s20.approved.share` | 41.7% | 20 to 99 trucks, the approved new version: share of later crashes |
-| `size.s20.approved.round` | 42% | 20 to 99 trucks, the approved new version: the same, rounded |
-| `size.s20.approved.range` | 40.4 to 43.0% | 20 to 99 trucks, the approved new version: 95% range |
-| `size.s20.approved.companies` | 6,573 | 20 to 99 trucks, the approved new version: companies on the list |
-| `size.s20.approved.any` | 56.7% | 20 to 99 trucks, the approved new version: companies on the list with a later crash |
-| `size.s20.approved.none_round` | 43% | 20 to 99 trucks, the approved new version: companies on the list with none, rounded |
-| `size.s20.approved.rate` | 3.08 | 20 to 99 trucks, the approved new version: later crash records per 100 trucks on the list |
-| `size.s20.approved.lead` | -0.5 | 20 to 99 trucks, the approved new version: lead over the government's score, in points |
-| `size.s20.approved.lead_range` | -1.0 to 0.0 | 20 to 99 trucks, the approved new version: 95% range of the lead |
+| `size.s20.approved.share` | 41.7% | 20 to 99 trucks, the approved version: share of later crashes |
+| `size.s20.approved.round` | 42% | 20 to 99 trucks, the approved version: the same, rounded |
+| `size.s20.approved.range` | 40.4 to 43.0% | 20 to 99 trucks, the approved version: 95% range |
+| `size.s20.approved.companies` | 6,573 | 20 to 99 trucks, the approved version: companies on the list |
+| `size.s20.approved.any` | 56.7% | 20 to 99 trucks, the approved version: companies on the list with a later crash |
+| `size.s20.approved.none_round` | 43% | 20 to 99 trucks, the approved version: companies on the list with none, rounded |
+| `size.s20.approved.rate` | 3.08 | 20 to 99 trucks, the approved version: later crash records per 100 trucks on the list |
+| `size.s20.approved.lead` | -0.5 | 20 to 99 trucks, the approved version: lead over the government's score, in points |
+| `size.s20.approved.lead_range` | -1.0 to 0.0 | 20 to 99 trucks, the approved version: 95% range of the lead |
 | `size.s20.simple.share` | 50.2% | 20 to 99 trucks, the simple rule: share of later crashes |
 | `size.s20.simple.round` | 50% | 20 to 99 trucks, the simple rule: the same, rounded |
 | `size.s20.simple.range` | 49.0 to 51.5% | 20 to 99 trucks, the simple rule: 95% range |
@@ -735,15 +735,15 @@ The main test by fleet size.
 | `size.s20_filed.current.any` | 49.8% | 20 to 99 trucks, fleet size filed before the date, the government's score: companies on the list with a later crash |
 | `size.s20_filed.current.none_round` | 50% | 20 to 99 trucks, fleet size filed before the date, the government's score: companies on the list with none, rounded |
 | `size.s20_filed.current.rate` | 2.57 | 20 to 99 trucks, fleet size filed before the date, the government's score: later crash records per 100 trucks on the list |
-| `size.s20_filed.approved.share` | 39.5% | 20 to 99 trucks, fleet size filed before the date, the approved new version: share of later crashes |
-| `size.s20_filed.approved.round` | 40% | 20 to 99 trucks, fleet size filed before the date, the approved new version: the same, rounded |
-| `size.s20_filed.approved.range` | 37.4 to 41.8% | 20 to 99 trucks, fleet size filed before the date, the approved new version: 95% range |
-| `size.s20_filed.approved.companies` | 2,290 | 20 to 99 trucks, fleet size filed before the date, the approved new version: companies on the list |
-| `size.s20_filed.approved.any` | 48.9% | 20 to 99 trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash |
-| `size.s20_filed.approved.none_round` | 51% | 20 to 99 trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded |
-| `size.s20_filed.approved.rate` | 2.52 | 20 to 99 trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list |
-| `size.s20_filed.approved.lead` | -0.8 | 20 to 99 trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points |
-| `size.s20_filed.approved.lead_range` | -1.7 to 0.4 | 20 to 99 trucks, fleet size filed before the date, the approved new version: 95% range of the lead |
+| `size.s20_filed.approved.share` | 39.5% | 20 to 99 trucks, fleet size filed before the date, the approved version: share of later crashes |
+| `size.s20_filed.approved.round` | 40% | 20 to 99 trucks, fleet size filed before the date, the approved version: the same, rounded |
+| `size.s20_filed.approved.range` | 37.4 to 41.8% | 20 to 99 trucks, fleet size filed before the date, the approved version: 95% range |
+| `size.s20_filed.approved.companies` | 2,290 | 20 to 99 trucks, fleet size filed before the date, the approved version: companies on the list |
+| `size.s20_filed.approved.any` | 48.9% | 20 to 99 trucks, fleet size filed before the date, the approved version: companies on the list with a later crash |
+| `size.s20_filed.approved.none_round` | 51% | 20 to 99 trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded |
+| `size.s20_filed.approved.rate` | 2.52 | 20 to 99 trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list |
+| `size.s20_filed.approved.lead` | -0.8 | 20 to 99 trucks, fleet size filed before the date, the approved version: lead over the government's score, in points |
+| `size.s20_filed.approved.lead_range` | -1.7 to 0.4 | 20 to 99 trucks, fleet size filed before the date, the approved version: 95% range of the lead |
 | `size.s20_filed.simple.share` | 50.6% | 20 to 99 trucks, fleet size filed before the date, the simple rule: share of later crashes |
 | `size.s20_filed.simple.round` | 51% | 20 to 99 trucks, fleet size filed before the date, the simple rule: the same, rounded |
 | `size.s20_filed.simple.range` | 48.6 to 52.9% | 20 to 99 trucks, fleet size filed before the date, the simple rule: 95% range |
@@ -784,15 +784,15 @@ The main test by fleet size.
 | `size.s100.current.any` | 84.4% | 100 to 999 trucks, the government's score: companies on the list with a later crash |
 | `size.s100.current.none_round` | 16% | 100 to 999 trucks, the government's score: companies on the list with none, rounded |
 | `size.s100.current.rate` | 2.10 | 100 to 999 trucks, the government's score: later crash records per 100 trucks on the list |
-| `size.s100.approved.share` | 47.1% | 100 to 999 trucks, the approved new version: share of later crashes |
-| `size.s100.approved.round` | 47% | 100 to 999 trucks, the approved new version: the same, rounded |
-| `size.s100.approved.range` | 44.6 to 49.6% | 100 to 999 trucks, the approved new version: 95% range |
-| `size.s100.approved.companies` | 1,678 | 100 to 999 trucks, the approved new version: companies on the list |
-| `size.s100.approved.any` | 83.4% | 100 to 999 trucks, the approved new version: companies on the list with a later crash |
-| `size.s100.approved.none_round` | 17% | 100 to 999 trucks, the approved new version: companies on the list with none, rounded |
-| `size.s100.approved.rate` | 2.12 | 100 to 999 trucks, the approved new version: later crash records per 100 trucks on the list |
-| `size.s100.approved.lead` | 0.5 | 100 to 999 trucks, the approved new version: lead over the government's score, in points |
-| `size.s100.approved.lead_range` | -0.6 to 1.6 | 100 to 999 trucks, the approved new version: 95% range of the lead |
+| `size.s100.approved.share` | 47.1% | 100 to 999 trucks, the approved version: share of later crashes |
+| `size.s100.approved.round` | 47% | 100 to 999 trucks, the approved version: the same, rounded |
+| `size.s100.approved.range` | 44.6 to 49.6% | 100 to 999 trucks, the approved version: 95% range |
+| `size.s100.approved.companies` | 1,678 | 100 to 999 trucks, the approved version: companies on the list |
+| `size.s100.approved.any` | 83.4% | 100 to 999 trucks, the approved version: companies on the list with a later crash |
+| `size.s100.approved.none_round` | 17% | 100 to 999 trucks, the approved version: companies on the list with none, rounded |
+| `size.s100.approved.rate` | 2.12 | 100 to 999 trucks, the approved version: later crash records per 100 trucks on the list |
+| `size.s100.approved.lead` | 0.5 | 100 to 999 trucks, the approved version: lead over the government's score, in points |
+| `size.s100.approved.lead_range` | -0.6 to 1.6 | 100 to 999 trucks, the approved version: 95% range of the lead |
 | `size.s100.simple.share` | 63.3% | 100 to 999 trucks, the simple rule: share of later crashes |
 | `size.s100.simple.round` | 63% | 100 to 999 trucks, the simple rule: the same, rounded |
 | `size.s100.simple.range` | 61.2 to 65.3% | 100 to 999 trucks, the simple rule: 95% range |
@@ -833,15 +833,15 @@ The main test by fleet size.
 | `size.s100_filed.current.any` | 75.8% | 100 to 999 trucks, fleet size filed before the date, the government's score: companies on the list with a later crash |
 | `size.s100_filed.current.none_round` | 24% | 100 to 999 trucks, fleet size filed before the date, the government's score: companies on the list with none, rounded |
 | `size.s100_filed.current.rate` | 1.70 | 100 to 999 trucks, fleet size filed before the date, the government's score: later crash records per 100 trucks on the list |
-| `size.s100_filed.approved.share` | 45.1% | 100 to 999 trucks, fleet size filed before the date, the approved new version: share of later crashes |
-| `size.s100_filed.approved.round` | 45% | 100 to 999 trucks, fleet size filed before the date, the approved new version: the same, rounded |
-| `size.s100_filed.approved.range` | 40.5 to 49.4% | 100 to 999 trucks, fleet size filed before the date, the approved new version: 95% range |
-| `size.s100_filed.approved.companies` | 499 | 100 to 999 trucks, fleet size filed before the date, the approved new version: companies on the list |
-| `size.s100_filed.approved.any` | 74.8% | 100 to 999 trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash |
-| `size.s100_filed.approved.none_round` | 25% | 100 to 999 trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded |
-| `size.s100_filed.approved.rate` | 1.67 | 100 to 999 trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list |
-| `size.s100_filed.approved.lead` | -0.7 | 100 to 999 trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points |
-| `size.s100_filed.approved.lead_range` | -3.0 to 1.2 | 100 to 999 trucks, fleet size filed before the date, the approved new version: 95% range of the lead |
+| `size.s100_filed.approved.share` | 45.1% | 100 to 999 trucks, fleet size filed before the date, the approved version: share of later crashes |
+| `size.s100_filed.approved.round` | 45% | 100 to 999 trucks, fleet size filed before the date, the approved version: the same, rounded |
+| `size.s100_filed.approved.range` | 40.5 to 49.4% | 100 to 999 trucks, fleet size filed before the date, the approved version: 95% range |
+| `size.s100_filed.approved.companies` | 499 | 100 to 999 trucks, fleet size filed before the date, the approved version: companies on the list |
+| `size.s100_filed.approved.any` | 74.8% | 100 to 999 trucks, fleet size filed before the date, the approved version: companies on the list with a later crash |
+| `size.s100_filed.approved.none_round` | 25% | 100 to 999 trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded |
+| `size.s100_filed.approved.rate` | 1.67 | 100 to 999 trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list |
+| `size.s100_filed.approved.lead` | -0.7 | 100 to 999 trucks, fleet size filed before the date, the approved version: lead over the government's score, in points |
+| `size.s100_filed.approved.lead_range` | -3.0 to 1.2 | 100 to 999 trucks, fleet size filed before the date, the approved version: 95% range of the lead |
 | `size.s100_filed.simple.share` | 66.5% | 100 to 999 trucks, fleet size filed before the date, the simple rule: share of later crashes |
 | `size.s100_filed.simple.round` | 66% | 100 to 999 trucks, fleet size filed before the date, the simple rule: the same, rounded |
 | `size.s100_filed.simple.range` | 62.6 to 69.7% | 100 to 999 trucks, fleet size filed before the date, the simple rule: 95% range |
@@ -882,15 +882,15 @@ The main test by fleet size.
 | `size.s1000.current.any` | 96.1% | 1,000 or more trucks, the government's score: companies on the list with a later crash |
 | `size.s1000.current.none_round` | 4% | 1,000 or more trucks, the government's score: companies on the list with none, rounded |
 | `size.s1000.current.rate` | 1.32 | 1,000 or more trucks, the government's score: later crash records per 100 trucks on the list |
-| `size.s1000.approved.share` | 51.2% | 1,000 or more trucks, the approved new version: share of later crashes |
-| `size.s1000.approved.round` | 51% | 1,000 or more trucks, the approved new version: the same, rounded |
-| `size.s1000.approved.range` | 35.7 to 62.0% | 1,000 or more trucks, the approved new version: 95% range |
-| `size.s1000.approved.companies` | 160 | 1,000 or more trucks, the approved new version: companies on the list |
-| `size.s1000.approved.any` | 96.2% | 1,000 or more trucks, the approved new version: companies on the list with a later crash |
-| `size.s1000.approved.none_round` | 4% | 1,000 or more trucks, the approved new version: companies on the list with none, rounded |
-| `size.s1000.approved.rate` | 1.39 | 1,000 or more trucks, the approved new version: later crash records per 100 trucks on the list |
-| `size.s1000.approved.lead` | 2.6 | 1,000 or more trucks, the approved new version: lead over the government's score, in points |
-| `size.s1000.approved.lead_range` | -9.2 to 10.6 | 1,000 or more trucks, the approved new version: 95% range of the lead |
+| `size.s1000.approved.share` | 51.2% | 1,000 or more trucks, the approved version: share of later crashes |
+| `size.s1000.approved.round` | 51% | 1,000 or more trucks, the approved version: the same, rounded |
+| `size.s1000.approved.range` | 35.7 to 62.0% | 1,000 or more trucks, the approved version: 95% range |
+| `size.s1000.approved.companies` | 160 | 1,000 or more trucks, the approved version: companies on the list |
+| `size.s1000.approved.any` | 96.2% | 1,000 or more trucks, the approved version: companies on the list with a later crash |
+| `size.s1000.approved.none_round` | 4% | 1,000 or more trucks, the approved version: companies on the list with none, rounded |
+| `size.s1000.approved.rate` | 1.39 | 1,000 or more trucks, the approved version: later crash records per 100 trucks on the list |
+| `size.s1000.approved.lead` | 2.6 | 1,000 or more trucks, the approved version: lead over the government's score, in points |
+| `size.s1000.approved.lead_range` | -9.2 to 10.6 | 1,000 or more trucks, the approved version: 95% range of the lead |
 | `size.s1000.simple.share` | 79.9% | 1,000 or more trucks, the simple rule: share of later crashes |
 | `size.s1000.simple.round` | 80% | 1,000 or more trucks, the simple rule: the same, rounded |
 | `size.s1000.simple.range` | 69.5 to 86.0% | 1,000 or more trucks, the simple rule: 95% range |
@@ -931,15 +931,15 @@ The main test by fleet size.
 | `size.s1000_filed.current.any` | 97.1% | 1,000 or more trucks, fleet size filed before the date, the government's score: companies on the list with a later crash |
 | `size.s1000_filed.current.none_round` | 3% | 1,000 or more trucks, fleet size filed before the date, the government's score: companies on the list with none, rounded |
 | `size.s1000_filed.current.rate` | 1.83 | 1,000 or more trucks, fleet size filed before the date, the government's score: later crash records per 100 trucks on the list |
-| `size.s1000_filed.approved.share` | 50.2% | 1,000 or more trucks, fleet size filed before the date, the approved new version: share of later crashes |
-| `size.s1000_filed.approved.round` | 50% | 1,000 or more trucks, fleet size filed before the date, the approved new version: the same, rounded |
-| `size.s1000_filed.approved.range` | 25.8 to 74.0% | 1,000 or more trucks, fleet size filed before the date, the approved new version: 95% range |
-| `size.s1000_filed.approved.companies` | 33 | 1,000 or more trucks, fleet size filed before the date, the approved new version: companies on the list |
-| `size.s1000_filed.approved.any` | 97.0% | 1,000 or more trucks, fleet size filed before the date, the approved new version: companies on the list with a later crash |
-| `size.s1000_filed.approved.none_round` | 3% | 1,000 or more trucks, fleet size filed before the date, the approved new version: companies on the list with none, rounded |
-| `size.s1000_filed.approved.rate` | 1.86 | 1,000 or more trucks, fleet size filed before the date, the approved new version: later crash records per 100 trucks on the list |
-| `size.s1000_filed.approved.lead` | 0.7 | 1,000 or more trucks, fleet size filed before the date, the approved new version: lead over the government's score, in points |
-| `size.s1000_filed.approved.lead_range` | -4.2 to 4.2 | 1,000 or more trucks, fleet size filed before the date, the approved new version: 95% range of the lead |
+| `size.s1000_filed.approved.share` | 50.2% | 1,000 or more trucks, fleet size filed before the date, the approved version: share of later crashes |
+| `size.s1000_filed.approved.round` | 50% | 1,000 or more trucks, fleet size filed before the date, the approved version: the same, rounded |
+| `size.s1000_filed.approved.range` | 25.8 to 74.0% | 1,000 or more trucks, fleet size filed before the date, the approved version: 95% range |
+| `size.s1000_filed.approved.companies` | 33 | 1,000 or more trucks, fleet size filed before the date, the approved version: companies on the list |
+| `size.s1000_filed.approved.any` | 97.0% | 1,000 or more trucks, fleet size filed before the date, the approved version: companies on the list with a later crash |
+| `size.s1000_filed.approved.none_round` | 3% | 1,000 or more trucks, fleet size filed before the date, the approved version: companies on the list with none, rounded |
+| `size.s1000_filed.approved.rate` | 1.86 | 1,000 or more trucks, fleet size filed before the date, the approved version: later crash records per 100 trucks on the list |
+| `size.s1000_filed.approved.lead` | 0.7 | 1,000 or more trucks, fleet size filed before the date, the approved version: lead over the government's score, in points |
+| `size.s1000_filed.approved.lead_range` | -4.2 to 4.2 | 1,000 or more trucks, fleet size filed before the date, the approved version: 95% range of the lead |
 | `size.s1000_filed.simple.share` | 62.5% | 1,000 or more trucks, fleet size filed before the date, the simple rule: share of later crashes |
 | `size.s1000_filed.simple.round` | 62% | 1,000 or more trucks, fleet size filed before the date, the simple rule: the same, rounded |
 | `size.s1000_filed.simple.range` | 36.3 to 83.8% | 1,000 or more trucks, fleet size filed before the date, the simple rule: 95% range |
@@ -987,15 +987,15 @@ The ways the result could be wrong.
 | `check.filed.current.any` | 19.5% | Only fleet sizes filed before the forecast date, the government's score: companies on the list with a later crash |
 | `check.filed.current.none_round` | 81% | Only fleet sizes filed before the forecast date, the government's score: companies on the list with none, rounded |
 | `check.filed.current.rate` | 2.25 | Only fleet sizes filed before the forecast date, the government's score: later crash records per 100 trucks on the list |
-| `check.filed.approved.share` | 37.3% | Only fleet sizes filed before the forecast date, the approved new version: share of later crashes |
-| `check.filed.approved.round` | 37% | Only fleet sizes filed before the forecast date, the approved new version: the same, rounded |
-| `check.filed.approved.range` | 33.1 to 41.3% | Only fleet sizes filed before the forecast date, the approved new version: 95% range |
-| `check.filed.approved.companies` | 18,844 | Only fleet sizes filed before the forecast date, the approved new version: companies on the list |
-| `check.filed.approved.any` | 19.4% | Only fleet sizes filed before the forecast date, the approved new version: companies on the list with a later crash |
-| `check.filed.approved.none_round` | 81% | Only fleet sizes filed before the forecast date, the approved new version: companies on the list with none, rounded |
-| `check.filed.approved.rate` | 2.24 | Only fleet sizes filed before the forecast date, the approved new version: later crash records per 100 trucks on the list |
-| `check.filed.approved.lead` | -0.2 | Only fleet sizes filed before the forecast date, the approved new version: lead over the government's score, in points |
-| `check.filed.approved.lead_range` | -1.1 to 0.6 | Only fleet sizes filed before the forecast date, the approved new version: 95% range of the lead |
+| `check.filed.approved.share` | 37.3% | Only fleet sizes filed before the forecast date, the approved version: share of later crashes |
+| `check.filed.approved.round` | 37% | Only fleet sizes filed before the forecast date, the approved version: the same, rounded |
+| `check.filed.approved.range` | 33.1 to 41.3% | Only fleet sizes filed before the forecast date, the approved version: 95% range |
+| `check.filed.approved.companies` | 18,844 | Only fleet sizes filed before the forecast date, the approved version: companies on the list |
+| `check.filed.approved.any` | 19.4% | Only fleet sizes filed before the forecast date, the approved version: companies on the list with a later crash |
+| `check.filed.approved.none_round` | 81% | Only fleet sizes filed before the forecast date, the approved version: companies on the list with none, rounded |
+| `check.filed.approved.rate` | 2.24 | Only fleet sizes filed before the forecast date, the approved version: later crash records per 100 trucks on the list |
+| `check.filed.approved.lead` | -0.2 | Only fleet sizes filed before the forecast date, the approved version: lead over the government's score, in points |
+| `check.filed.approved.lead_range` | -1.1 to 0.6 | Only fleet sizes filed before the forecast date, the approved version: 95% range of the lead |
 | `check.filed.simple.share` | 47.7% | Only fleet sizes filed before the forecast date, the simple rule: share of later crashes |
 | `check.filed.simple.round` | 48% | Only fleet sizes filed before the forecast date, the simple rule: the same, rounded |
 | `check.filed.simple.range` | 43.0 to 51.2% | Only fleet sizes filed before the forecast date, the simple rule: 95% range |
@@ -1036,15 +1036,15 @@ The ways the result could be wrong.
 | `check.fits.current.any` | 29.0% | Only fleet sizes that fit the trucks seen at inspections, the government's score: companies on the list with a later crash |
 | `check.fits.current.none_round` | 71% | Only fleet sizes that fit the trucks seen at inspections, the government's score: companies on the list with none, rounded |
 | `check.fits.current.rate` | 2.30 | Only fleet sizes that fit the trucks seen at inspections, the government's score: later crash records per 100 trucks on the list |
-| `check.fits.approved.share` | 40.4% | Only fleet sizes that fit the trucks seen at inspections, the approved new version: share of later crashes |
-| `check.fits.approved.round` | 40% | Only fleet sizes that fit the trucks seen at inspections, the approved new version: the same, rounded |
-| `check.fits.approved.range` | 38.1 to 42.7% | Only fleet sizes that fit the trucks seen at inspections, the approved new version: 95% range |
-| `check.fits.approved.companies` | 33,813 | Only fleet sizes that fit the trucks seen at inspections, the approved new version: companies on the list |
-| `check.fits.approved.any` | 28.9% | Only fleet sizes that fit the trucks seen at inspections, the approved new version: companies on the list with a later crash |
-| `check.fits.approved.none_round` | 71% | Only fleet sizes that fit the trucks seen at inspections, the approved new version: companies on the list with none, rounded |
-| `check.fits.approved.rate` | 2.35 | Only fleet sizes that fit the trucks seen at inspections, the approved new version: later crash records per 100 trucks on the list |
-| `check.fits.approved.lead` | 0.8 | Only fleet sizes that fit the trucks seen at inspections, the approved new version: lead over the government's score, in points |
-| `check.fits.approved.lead_range` | -0.4 to 2.3 | Only fleet sizes that fit the trucks seen at inspections, the approved new version: 95% range of the lead |
+| `check.fits.approved.share` | 40.4% | Only fleet sizes that fit the trucks seen at inspections, the approved version: share of later crashes |
+| `check.fits.approved.round` | 40% | Only fleet sizes that fit the trucks seen at inspections, the approved version: the same, rounded |
+| `check.fits.approved.range` | 38.1 to 42.7% | Only fleet sizes that fit the trucks seen at inspections, the approved version: 95% range |
+| `check.fits.approved.companies` | 33,813 | Only fleet sizes that fit the trucks seen at inspections, the approved version: companies on the list |
+| `check.fits.approved.any` | 28.9% | Only fleet sizes that fit the trucks seen at inspections, the approved version: companies on the list with a later crash |
+| `check.fits.approved.none_round` | 71% | Only fleet sizes that fit the trucks seen at inspections, the approved version: companies on the list with none, rounded |
+| `check.fits.approved.rate` | 2.35 | Only fleet sizes that fit the trucks seen at inspections, the approved version: later crash records per 100 trucks on the list |
+| `check.fits.approved.lead` | 0.8 | Only fleet sizes that fit the trucks seen at inspections, the approved version: lead over the government's score, in points |
+| `check.fits.approved.lead_range` | -0.4 to 2.3 | Only fleet sizes that fit the trucks seen at inspections, the approved version: 95% range of the lead |
 | `check.fits.simple.share` | 51.8% | Only fleet sizes that fit the trucks seen at inspections, the simple rule: share of later crashes |
 | `check.fits.simple.round` | 52% | Only fleet sizes that fit the trucks seen at inspections, the simple rule: the same, rounded |
 | `check.fits.simple.range` | 49.1 to 53.5% | Only fleet sizes that fit the trucks seen at inspections, the simple rule: 95% range |
@@ -1085,15 +1085,15 @@ The ways the result could be wrong.
 | `check.corrected.current.any` | 26.2% | Fleet sizes corrected from the trucks seen, the government's score: companies on the list with a later crash |
 | `check.corrected.current.none_round` | 74% | Fleet sizes corrected from the trucks seen, the government's score: companies on the list with none, rounded |
 | `check.corrected.current.rate` | 2.28 | Fleet sizes corrected from the trucks seen, the government's score: later crash records per 100 trucks on the list |
-| `check.corrected.approved.share` | 41.2% | Fleet sizes corrected from the trucks seen, the approved new version: share of later crashes |
-| `check.corrected.approved.round` | 41% | Fleet sizes corrected from the trucks seen, the approved new version: the same, rounded |
-| `check.corrected.approved.range` | 39.1 to 43.2% | Fleet sizes corrected from the trucks seen, the approved new version: 95% range |
-| `check.corrected.approved.companies` | 42,567 | Fleet sizes corrected from the trucks seen, the approved new version: companies on the list |
-| `check.corrected.approved.any` | 26.1% | Fleet sizes corrected from the trucks seen, the approved new version: companies on the list with a later crash |
-| `check.corrected.approved.none_round` | 74% | Fleet sizes corrected from the trucks seen, the approved new version: companies on the list with none, rounded |
-| `check.corrected.approved.rate` | 2.33 | Fleet sizes corrected from the trucks seen, the approved new version: later crash records per 100 trucks on the list |
-| `check.corrected.approved.lead` | 0.8 | Fleet sizes corrected from the trucks seen, the approved new version: lead over the government's score, in points |
-| `check.corrected.approved.lead_range` | -0.4 to 2.2 | Fleet sizes corrected from the trucks seen, the approved new version: 95% range of the lead |
+| `check.corrected.approved.share` | 41.2% | Fleet sizes corrected from the trucks seen, the approved version: share of later crashes |
+| `check.corrected.approved.round` | 41% | Fleet sizes corrected from the trucks seen, the approved version: the same, rounded |
+| `check.corrected.approved.range` | 39.1 to 43.2% | Fleet sizes corrected from the trucks seen, the approved version: 95% range |
+| `check.corrected.approved.companies` | 42,567 | Fleet sizes corrected from the trucks seen, the approved version: companies on the list |
+| `check.corrected.approved.any` | 26.1% | Fleet sizes corrected from the trucks seen, the approved version: companies on the list with a later crash |
+| `check.corrected.approved.none_round` | 74% | Fleet sizes corrected from the trucks seen, the approved version: companies on the list with none, rounded |
+| `check.corrected.approved.rate` | 2.33 | Fleet sizes corrected from the trucks seen, the approved version: later crash records per 100 trucks on the list |
+| `check.corrected.approved.lead` | 0.8 | Fleet sizes corrected from the trucks seen, the approved version: lead over the government's score, in points |
+| `check.corrected.approved.lead_range` | -0.4 to 2.2 | Fleet sizes corrected from the trucks seen, the approved version: 95% range of the lead |
 | `check.corrected.simple.share` | 52.8% | Fleet sizes corrected from the trucks seen, the simple rule: share of later crashes |
 | `check.corrected.simple.round` | 53% | Fleet sizes corrected from the trucks seen, the simple rule: the same, rounded |
 | `check.corrected.simple.range` | 50.6 to 54.3% | Fleet sizes corrected from the trucks seen, the simple rule: 95% range |
@@ -1134,15 +1134,15 @@ The ways the result could be wrong.
 | `check.filed_and_fits.current.any` | 21.7% | Filed before the date, and fits the trucks seen, the government's score: companies on the list with a later crash |
 | `check.filed_and_fits.current.none_round` | 78% | Filed before the date, and fits the trucks seen, the government's score: companies on the list with none, rounded |
 | `check.filed_and_fits.current.rate` | 2.22 | Filed before the date, and fits the trucks seen, the government's score: later crash records per 100 trucks on the list |
-| `check.filed_and_fits.approved.share` | 36.6% | Filed before the date, and fits the trucks seen, the approved new version: share of later crashes |
-| `check.filed_and_fits.approved.round` | 37% | Filed before the date, and fits the trucks seen, the approved new version: the same, rounded |
-| `check.filed_and_fits.approved.range` | 32.8 to 40.9% | Filed before the date, and fits the trucks seen, the approved new version: 95% range |
-| `check.filed_and_fits.approved.companies` | 14,839 | Filed before the date, and fits the trucks seen, the approved new version: companies on the list |
-| `check.filed_and_fits.approved.any` | 21.7% | Filed before the date, and fits the trucks seen, the approved new version: companies on the list with a later crash |
-| `check.filed_and_fits.approved.none_round` | 78% | Filed before the date, and fits the trucks seen, the approved new version: companies on the list with none, rounded |
-| `check.filed_and_fits.approved.rate` | 2.21 | Filed before the date, and fits the trucks seen, the approved new version: later crash records per 100 trucks on the list |
-| `check.filed_and_fits.approved.lead` | -0.2 | Filed before the date, and fits the trucks seen, the approved new version: lead over the government's score, in points |
-| `check.filed_and_fits.approved.lead_range` | -1.2 to 0.6 | Filed before the date, and fits the trucks seen, the approved new version: 95% range of the lead |
+| `check.filed_and_fits.approved.share` | 36.6% | Filed before the date, and fits the trucks seen, the approved version: share of later crashes |
+| `check.filed_and_fits.approved.round` | 37% | Filed before the date, and fits the trucks seen, the approved version: the same, rounded |
+| `check.filed_and_fits.approved.range` | 32.8 to 40.9% | Filed before the date, and fits the trucks seen, the approved version: 95% range |
+| `check.filed_and_fits.approved.companies` | 14,839 | Filed before the date, and fits the trucks seen, the approved version: companies on the list |
+| `check.filed_and_fits.approved.any` | 21.7% | Filed before the date, and fits the trucks seen, the approved version: companies on the list with a later crash |
+| `check.filed_and_fits.approved.none_round` | 78% | Filed before the date, and fits the trucks seen, the approved version: companies on the list with none, rounded |
+| `check.filed_and_fits.approved.rate` | 2.21 | Filed before the date, and fits the trucks seen, the approved version: later crash records per 100 trucks on the list |
+| `check.filed_and_fits.approved.lead` | -0.2 | Filed before the date, and fits the trucks seen, the approved version: lead over the government's score, in points |
+| `check.filed_and_fits.approved.lead_range` | -1.2 to 0.6 | Filed before the date, and fits the trucks seen, the approved version: 95% range of the lead |
 | `check.filed_and_fits.simple.share` | 46.8% | Filed before the date, and fits the trucks seen, the simple rule: share of later crashes |
 | `check.filed_and_fits.simple.round` | 47% | Filed before the date, and fits the trucks seen, the simple rule: the same, rounded |
 | `check.filed_and_fits.simple.range` | 42.8 to 50.6% | Filed before the date, and fits the trucks seen, the simple rule: 95% range |
@@ -1183,15 +1183,15 @@ The ways the result could be wrong.
 | `check.put_back.current.any` | 26.4% | Closed and missing companies put back, the government's score: companies on the list with a later crash |
 | `check.put_back.current.none_round` | 74% | Closed and missing companies put back, the government's score: companies on the list with none, rounded |
 | `check.put_back.current.rate` | 2.27 | Closed and missing companies put back, the government's score: later crash records per 100 trucks on the list |
-| `check.put_back.approved.share` | 41.3% | Closed and missing companies put back, the approved new version: share of later crashes |
-| `check.put_back.approved.round` | 41% | Closed and missing companies put back, the approved new version: the same, rounded |
-| `check.put_back.approved.range` | 38.3 to 43.3% | Closed and missing companies put back, the approved new version: 95% range |
-| `check.put_back.approved.companies` | 43,021 | Closed and missing companies put back, the approved new version: companies on the list |
-| `check.put_back.approved.any` | 26.3% | Closed and missing companies put back, the approved new version: companies on the list with a later crash |
-| `check.put_back.approved.none_round` | 74% | Closed and missing companies put back, the approved new version: companies on the list with none, rounded |
-| `check.put_back.approved.rate` | 2.31 | Closed and missing companies put back, the approved new version: later crash records per 100 trucks on the list |
-| `check.put_back.approved.lead` | 0.7 | Closed and missing companies put back, the approved new version: lead over the government's score, in points |
-| `check.put_back.approved.lead_range` | -1.5 to 2.0 | Closed and missing companies put back, the approved new version: 95% range of the lead |
+| `check.put_back.approved.share` | 41.3% | Closed and missing companies put back, the approved version: share of later crashes |
+| `check.put_back.approved.round` | 41% | Closed and missing companies put back, the approved version: the same, rounded |
+| `check.put_back.approved.range` | 38.3 to 43.3% | Closed and missing companies put back, the approved version: 95% range |
+| `check.put_back.approved.companies` | 43,021 | Closed and missing companies put back, the approved version: companies on the list |
+| `check.put_back.approved.any` | 26.3% | Closed and missing companies put back, the approved version: companies on the list with a later crash |
+| `check.put_back.approved.none_round` | 74% | Closed and missing companies put back, the approved version: companies on the list with none, rounded |
+| `check.put_back.approved.rate` | 2.31 | Closed and missing companies put back, the approved version: later crash records per 100 trucks on the list |
+| `check.put_back.approved.lead` | 0.7 | Closed and missing companies put back, the approved version: lead over the government's score, in points |
+| `check.put_back.approved.lead_range` | -1.5 to 2.0 | Closed and missing companies put back, the approved version: 95% range of the lead |
 | `check.put_back.simple.share` | 52.9% | Closed and missing companies put back, the simple rule: share of later crashes |
 | `check.put_back.simple.round` | 53% | Closed and missing companies put back, the simple rule: the same, rounded |
 | `check.put_back.simple.range` | 50.8 to 54.4% | Closed and missing companies put back, the simple rule: 95% range |
@@ -1220,8 +1220,8 @@ The ways the result could be wrong.
 | `check.put_back.trees.lead` | 16.1 | Closed and missing companies put back, boosted trees: lead over the government's score, in points |
 | `check.put_back.trees.lead_range` | 14.5 to 17.4 | Closed and missing companies put back, boosted trees: 95% range of the lead |
 | `check.big_entries.current.share` | 41.0% | The three entries over 60,000 trucks put back, the government's score: share of later crashes |
-| `check.big_entries.approved.share` | 41.5% | The three entries over 60,000 trucks put back, the approved new version: share of later crashes |
-| `check.big_entries.approved.lead` | 0.5 | The three entries over 60,000 trucks put back, the approved new version: lead over the government's score, in points |
+| `check.big_entries.approved.share` | 41.5% | The three entries over 60,000 trucks put back, the approved version: share of later crashes |
+| `check.big_entries.approved.lead` | 0.5 | The three entries over 60,000 trucks put back, the approved version: lead over the government's score, in points |
 | `check.big_entries.approved.lead_range` | -1.2 to 2.0 | 95% range of the lead |
 | `check.big_entries.simple.share` | 52.4% | The three entries over 60,000 trucks put back, the simple rule: share of later crashes |
 | `check.big_entries.simple.lead` | 11.4 | The three entries over 60,000 trucks put back, the simple rule: lead over the government's score, in points |
@@ -1245,15 +1245,15 @@ The ways the result could be wrong.
 | `check.preventable.current.any` | 25.8% | Crashes ruled not preventable taken out, the government's score: companies on the list with a later crash |
 | `check.preventable.current.none_round` | 74% | Crashes ruled not preventable taken out, the government's score: companies on the list with none, rounded |
 | `check.preventable.current.rate` | 2.07 | Crashes ruled not preventable taken out, the government's score: later crash records per 100 trucks on the list |
-| `check.preventable.approved.share` | 40.4% | Crashes ruled not preventable taken out, the approved new version: share of later crashes |
-| `check.preventable.approved.round` | 40% | Crashes ruled not preventable taken out, the approved new version: the same, rounded |
-| `check.preventable.approved.range` | 38.1 to 42.2% | Crashes ruled not preventable taken out, the approved new version: 95% range |
-| `check.preventable.approved.companies` | 42,559 | Crashes ruled not preventable taken out, the approved new version: companies on the list |
-| `check.preventable.approved.any` | 25.7% | Crashes ruled not preventable taken out, the approved new version: companies on the list with a later crash |
-| `check.preventable.approved.none_round` | 74% | Crashes ruled not preventable taken out, the approved new version: companies on the list with none, rounded |
-| `check.preventable.approved.rate` | 2.08 | Crashes ruled not preventable taken out, the approved new version: later crash records per 100 trucks on the list |
-| `check.preventable.approved.lead` | 0.3 | Crashes ruled not preventable taken out, the approved new version: lead over the government's score, in points |
-| `check.preventable.approved.lead_range` | -1.3 to 1.5 | Crashes ruled not preventable taken out, the approved new version: 95% range of the lead |
+| `check.preventable.approved.share` | 40.4% | Crashes ruled not preventable taken out, the approved version: share of later crashes |
+| `check.preventable.approved.round` | 40% | Crashes ruled not preventable taken out, the approved version: the same, rounded |
+| `check.preventable.approved.range` | 38.1 to 42.2% | Crashes ruled not preventable taken out, the approved version: 95% range |
+| `check.preventable.approved.companies` | 42,559 | Crashes ruled not preventable taken out, the approved version: companies on the list |
+| `check.preventable.approved.any` | 25.7% | Crashes ruled not preventable taken out, the approved version: companies on the list with a later crash |
+| `check.preventable.approved.none_round` | 74% | Crashes ruled not preventable taken out, the approved version: companies on the list with none, rounded |
+| `check.preventable.approved.rate` | 2.08 | Crashes ruled not preventable taken out, the approved version: later crash records per 100 trucks on the list |
+| `check.preventable.approved.lead` | 0.3 | Crashes ruled not preventable taken out, the approved version: lead over the government's score, in points |
+| `check.preventable.approved.lead_range` | -1.3 to 1.5 | Crashes ruled not preventable taken out, the approved version: 95% range of the lead |
 | `check.preventable.simple.share` | 50.0% | Crashes ruled not preventable taken out, the simple rule: share of later crashes |
 | `check.preventable.simple.round` | 50% | Crashes ruled not preventable taken out, the simple rule: the same, rounded |
 | `check.preventable.simple.range` | 47.9 to 51.5% | Crashes ruled not preventable taken out, the simple rule: 95% range |
@@ -1294,15 +1294,15 @@ The ways the result could be wrong.
 | `check.hurt.current.any` | 13.8% | Only crashes with an injury or a death, the government's score: companies on the list with a later crash |
 | `check.hurt.current.none_round` | 86% | Only crashes with an injury or a death, the government's score: companies on the list with none, rounded |
 | `check.hurt.current.rate` | 0.84 | Only crashes with an injury or a death, the government's score: later crash records per 100 trucks on the list |
-| `check.hurt.approved.share` | 41.1% | Only crashes with an injury or a death, the approved new version: share of later crashes |
-| `check.hurt.approved.round` | 41% | Only crashes with an injury or a death, the approved new version: the same, rounded |
-| `check.hurt.approved.range` | 38.5 to 43.3% | Only crashes with an injury or a death, the approved new version: 95% range |
-| `check.hurt.approved.companies` | 42,559 | Only crashes with an injury or a death, the approved new version: companies on the list |
-| `check.hurt.approved.any` | 13.8% | Only crashes with an injury or a death, the approved new version: companies on the list with a later crash |
-| `check.hurt.approved.none_round` | 86% | Only crashes with an injury or a death, the approved new version: companies on the list with none, rounded |
-| `check.hurt.approved.rate` | 0.86 | Only crashes with an injury or a death, the approved new version: later crash records per 100 trucks on the list |
-| `check.hurt.approved.lead` | 0.7 | Only crashes with an injury or a death, the approved new version: lead over the government's score, in points |
-| `check.hurt.approved.lead_range` | -1.1 to 2.4 | Only crashes with an injury or a death, the approved new version: 95% range of the lead |
+| `check.hurt.approved.share` | 41.1% | Only crashes with an injury or a death, the approved version: share of later crashes |
+| `check.hurt.approved.round` | 41% | Only crashes with an injury or a death, the approved version: the same, rounded |
+| `check.hurt.approved.range` | 38.5 to 43.3% | Only crashes with an injury or a death, the approved version: 95% range |
+| `check.hurt.approved.companies` | 42,559 | Only crashes with an injury or a death, the approved version: companies on the list |
+| `check.hurt.approved.any` | 13.8% | Only crashes with an injury or a death, the approved version: companies on the list with a later crash |
+| `check.hurt.approved.none_round` | 86% | Only crashes with an injury or a death, the approved version: companies on the list with none, rounded |
+| `check.hurt.approved.rate` | 0.86 | Only crashes with an injury or a death, the approved version: later crash records per 100 trucks on the list |
+| `check.hurt.approved.lead` | 0.7 | Only crashes with an injury or a death, the approved version: lead over the government's score, in points |
+| `check.hurt.approved.lead_range` | -1.1 to 2.4 | Only crashes with an injury or a death, the approved version: 95% range of the lead |
 | `check.hurt.simple.share` | 52.0% | Only crashes with an injury or a death, the simple rule: share of later crashes |
 | `check.hurt.simple.round` | 52% | Only crashes with an injury or a death, the simple rule: the same, rounded |
 | `check.hurt.simple.range` | 49.9 to 53.7% | Only crashes with an injury or a death, the simple rule: 95% range |
@@ -1343,15 +1343,15 @@ The ways the result could be wrong.
 | `check.same_state.current.any` | 26.2% | The same trucks in each state too, the government's score: companies on the list with a later crash |
 | `check.same_state.current.none_round` | 74% | The same trucks in each state too, the government's score: companies on the list with none, rounded |
 | `check.same_state.current.rate` | 2.27 | The same trucks in each state too, the government's score: later crash records per 100 trucks on the list |
-| `check.same_state.approved.share` | 40.2% | The same trucks in each state too, the approved new version: share of later crashes |
-| `check.same_state.approved.round` | 40% | The same trucks in each state too, the approved new version: the same, rounded |
-| `check.same_state.approved.range` | 38.3 to 42.2% | The same trucks in each state too, the approved new version: 95% range |
-| `check.same_state.approved.companies` | 42,546 | The same trucks in each state too, the approved new version: companies on the list |
-| `check.same_state.approved.any` | 26.2% | The same trucks in each state too, the approved new version: companies on the list with a later crash |
-| `check.same_state.approved.none_round` | 74% | The same trucks in each state too, the approved new version: companies on the list with none, rounded |
-| `check.same_state.approved.rate` | 2.26 | The same trucks in each state too, the approved new version: later crash records per 100 trucks on the list |
-| `check.same_state.approved.lead` | -0.2 | The same trucks in each state too, the approved new version: lead over the government's score, in points |
-| `check.same_state.approved.lead_range` | -1.0 to 0.6 | The same trucks in each state too, the approved new version: 95% range of the lead |
+| `check.same_state.approved.share` | 40.2% | The same trucks in each state too, the approved version: share of later crashes |
+| `check.same_state.approved.round` | 40% | The same trucks in each state too, the approved version: the same, rounded |
+| `check.same_state.approved.range` | 38.3 to 42.2% | The same trucks in each state too, the approved version: 95% range |
+| `check.same_state.approved.companies` | 42,546 | The same trucks in each state too, the approved version: companies on the list |
+| `check.same_state.approved.any` | 26.2% | The same trucks in each state too, the approved version: companies on the list with a later crash |
+| `check.same_state.approved.none_round` | 74% | The same trucks in each state too, the approved version: companies on the list with none, rounded |
+| `check.same_state.approved.rate` | 2.26 | The same trucks in each state too, the approved version: later crash records per 100 trucks on the list |
+| `check.same_state.approved.lead` | -0.2 | The same trucks in each state too, the approved version: lead over the government's score, in points |
+| `check.same_state.approved.lead_range` | -1.0 to 0.6 | The same trucks in each state too, the approved version: 95% range of the lead |
 | `check.same_state.simple.share` | 47.8% | The same trucks in each state too, the simple rule: share of later crashes |
 | `check.same_state.simple.round` | 48% | The same trucks in each state too, the simple rule: the same, rounded |
 | `check.same_state.simple.range` | 46.1 to 49.4% | The same trucks in each state too, the simple rule: 95% range |
@@ -1392,15 +1392,15 @@ The ways the result could be wrong.
 | `check.no_activity.current.any` | 26.2% | Models that can't see how often a company is inspected, the government's score: companies on the list with a later crash |
 | `check.no_activity.current.none_round` | 74% | Models that can't see how often a company is inspected, the government's score: companies on the list with none, rounded |
 | `check.no_activity.current.rate` | 2.27 | Models that can't see how often a company is inspected, the government's score: later crash records per 100 trucks on the list |
-| `check.no_activity.approved.share` | 40.9% | Models that can't see how often a company is inspected, the approved new version: share of later crashes |
-| `check.no_activity.approved.round` | 41% | Models that can't see how often a company is inspected, the approved new version: the same, rounded |
-| `check.no_activity.approved.range` | 38.3 to 42.9% | Models that can't see how often a company is inspected, the approved new version: 95% range |
-| `check.no_activity.approved.companies` | 42,559 | Models that can't see how often a company is inspected, the approved new version: companies on the list |
-| `check.no_activity.approved.any` | 26.1% | Models that can't see how often a company is inspected, the approved new version: companies on the list with a later crash |
-| `check.no_activity.approved.none_round` | 74% | Models that can't see how often a company is inspected, the approved new version: companies on the list with none, rounded |
-| `check.no_activity.approved.rate` | 2.30 | Models that can't see how often a company is inspected, the approved new version: later crash records per 100 trucks on the list |
-| `check.no_activity.approved.lead` | 0.5 | Models that can't see how often a company is inspected, the approved new version: lead over the government's score, in points |
-| `check.no_activity.approved.lead_range` | -1.5 to 1.9 | Models that can't see how often a company is inspected, the approved new version: 95% range of the lead |
+| `check.no_activity.approved.share` | 40.9% | Models that can't see how often a company is inspected, the approved version: share of later crashes |
+| `check.no_activity.approved.round` | 41% | Models that can't see how often a company is inspected, the approved version: the same, rounded |
+| `check.no_activity.approved.range` | 38.3 to 42.9% | Models that can't see how often a company is inspected, the approved version: 95% range |
+| `check.no_activity.approved.companies` | 42,559 | Models that can't see how often a company is inspected, the approved version: companies on the list |
+| `check.no_activity.approved.any` | 26.1% | Models that can't see how often a company is inspected, the approved version: companies on the list with a later crash |
+| `check.no_activity.approved.none_round` | 74% | Models that can't see how often a company is inspected, the approved version: companies on the list with none, rounded |
+| `check.no_activity.approved.rate` | 2.30 | Models that can't see how often a company is inspected, the approved version: later crash records per 100 trucks on the list |
+| `check.no_activity.approved.lead` | 0.5 | Models that can't see how often a company is inspected, the approved version: lead over the government's score, in points |
+| `check.no_activity.approved.lead_range` | -1.5 to 1.9 | Models that can't see how often a company is inspected, the approved version: 95% range of the lead |
 | `check.no_activity.simple.share` | 52.6% | Models that can't see how often a company is inspected, the simple rule: share of later crashes |
 | `check.no_activity.simple.round` | 53% | Models that can't see how often a company is inspected, the simple rule: the same, rounded |
 | `check.no_activity.simple.range` | 50.4 to 54.2% | Models that can't see how often a company is inspected, the simple rule: 95% range |
@@ -1441,15 +1441,15 @@ The ways the result could be wrong.
 | `check.no_rulings.current.any` | 26.4% | Nobody knows which crashes were ruled not preventable, the government's score: companies on the list with a later crash |
 | `check.no_rulings.current.none_round` | 74% | Nobody knows which crashes were ruled not preventable, the government's score: companies on the list with none, rounded |
 | `check.no_rulings.current.rate` | 2.33 | Nobody knows which crashes were ruled not preventable, the government's score: later crash records per 100 trucks on the list |
-| `check.no_rulings.approved.share` | 40.6% | Nobody knows which crashes were ruled not preventable, the approved new version: share of later crashes |
-| `check.no_rulings.approved.round` | 41% | Nobody knows which crashes were ruled not preventable, the approved new version: the same, rounded |
-| `check.no_rulings.approved.range` | 38.3 to 42.7% | Nobody knows which crashes were ruled not preventable, the approved new version: 95% range |
-| `check.no_rulings.approved.companies` | 42,703 | Nobody knows which crashes were ruled not preventable, the approved new version: companies on the list |
-| `check.no_rulings.approved.any` | 26.3% | Nobody knows which crashes were ruled not preventable, the approved new version: companies on the list with a later crash |
-| `check.no_rulings.approved.none_round` | 74% | Nobody knows which crashes were ruled not preventable, the approved new version: companies on the list with none, rounded |
-| `check.no_rulings.approved.rate` | 2.34 | Nobody knows which crashes were ruled not preventable, the approved new version: later crash records per 100 trucks on the list |
-| `check.no_rulings.approved.lead` | 0.2 | Nobody knows which crashes were ruled not preventable, the approved new version: lead over the government's score, in points |
-| `check.no_rulings.approved.lead_range` | -1.5 to 1.7 | Nobody knows which crashes were ruled not preventable, the approved new version: 95% range of the lead |
+| `check.no_rulings.approved.share` | 40.6% | Nobody knows which crashes were ruled not preventable, the approved version: share of later crashes |
+| `check.no_rulings.approved.round` | 41% | Nobody knows which crashes were ruled not preventable, the approved version: the same, rounded |
+| `check.no_rulings.approved.range` | 38.3 to 42.7% | Nobody knows which crashes were ruled not preventable, the approved version: 95% range |
+| `check.no_rulings.approved.companies` | 42,703 | Nobody knows which crashes were ruled not preventable, the approved version: companies on the list |
+| `check.no_rulings.approved.any` | 26.3% | Nobody knows which crashes were ruled not preventable, the approved version: companies on the list with a later crash |
+| `check.no_rulings.approved.none_round` | 74% | Nobody knows which crashes were ruled not preventable, the approved version: companies on the list with none, rounded |
+| `check.no_rulings.approved.rate` | 2.34 | Nobody knows which crashes were ruled not preventable, the approved version: later crash records per 100 trucks on the list |
+| `check.no_rulings.approved.lead` | 0.2 | Nobody knows which crashes were ruled not preventable, the approved version: lead over the government's score, in points |
+| `check.no_rulings.approved.lead_range` | -1.5 to 1.7 | Nobody knows which crashes were ruled not preventable, the approved version: 95% range of the lead |
 | `check.no_rulings.simple.share` | 52.3% | Nobody knows which crashes were ruled not preventable, the simple rule: share of later crashes |
 | `check.no_rulings.simple.round` | 52% | Nobody knows which crashes were ruled not preventable, the simple rule: the same, rounded |
 | `check.no_rulings.simple.range` | 50.0 to 53.9% | Nobody knows which crashes were ruled not preventable, the simple rule: 95% range |
@@ -1490,15 +1490,15 @@ The ways the result could be wrong.
 | `check.with_miles.current.any` | 27.6% | Only companies with usable mileage, picked as in the main test, the government's score: companies on the list with a later crash |
 | `check.with_miles.current.none_round` | 72% | Only companies with usable mileage, picked as in the main test, the government's score: companies on the list with none, rounded |
 | `check.with_miles.current.rate` | 2.28 | Only companies with usable mileage, picked as in the main test, the government's score: later crash records per 100 trucks on the list |
-| `check.with_miles.approved.share` | 40.5% | Only companies with usable mileage, picked as in the main test, the approved new version: share of later crashes |
-| `check.with_miles.approved.round` | 41% | Only companies with usable mileage, picked as in the main test, the approved new version: the same, rounded |
-| `check.with_miles.approved.range` | 38.2 to 42.4% | Only companies with usable mileage, picked as in the main test, the approved new version: 95% range |
-| `check.with_miles.approved.companies` | 35,389 | Only companies with usable mileage, picked as in the main test, the approved new version: companies on the list |
-| `check.with_miles.approved.any` | 27.5% | Only companies with usable mileage, picked as in the main test, the approved new version: companies on the list with a later crash |
-| `check.with_miles.approved.none_round` | 72% | Only companies with usable mileage, picked as in the main test, the approved new version: companies on the list with none, rounded |
-| `check.with_miles.approved.rate` | 2.32 | Only companies with usable mileage, picked as in the main test, the approved new version: later crash records per 100 trucks on the list |
-| `check.with_miles.approved.lead` | 0.7 | Only companies with usable mileage, picked as in the main test, the approved new version: lead over the government's score, in points |
-| `check.with_miles.approved.lead_range` | -0.7 to 1.8 | Only companies with usable mileage, picked as in the main test, the approved new version: 95% range of the lead |
+| `check.with_miles.approved.share` | 40.5% | Only companies with usable mileage, picked as in the main test, the approved version: share of later crashes |
+| `check.with_miles.approved.round` | 41% | Only companies with usable mileage, picked as in the main test, the approved version: the same, rounded |
+| `check.with_miles.approved.range` | 38.2 to 42.4% | Only companies with usable mileage, picked as in the main test, the approved version: 95% range |
+| `check.with_miles.approved.companies` | 35,389 | Only companies with usable mileage, picked as in the main test, the approved version: companies on the list |
+| `check.with_miles.approved.any` | 27.5% | Only companies with usable mileage, picked as in the main test, the approved version: companies on the list with a later crash |
+| `check.with_miles.approved.none_round` | 72% | Only companies with usable mileage, picked as in the main test, the approved version: companies on the list with none, rounded |
+| `check.with_miles.approved.rate` | 2.32 | Only companies with usable mileage, picked as in the main test, the approved version: later crash records per 100 trucks on the list |
+| `check.with_miles.approved.lead` | 0.7 | Only companies with usable mileage, picked as in the main test, the approved version: lead over the government's score, in points |
+| `check.with_miles.approved.lead_range` | -0.7 to 1.8 | Only companies with usable mileage, picked as in the main test, the approved version: 95% range of the lead |
 | `check.with_miles.simple.share` | 52.1% | Only companies with usable mileage, picked as in the main test, the simple rule: share of later crashes |
 | `check.with_miles.simple.round` | 52% | Only companies with usable mileage, picked as in the main test, the simple rule: the same, rounded |
 | `check.with_miles.simple.range` | 49.9 to 54.0% | Only companies with usable mileage, picked as in the main test, the simple rule: 95% range |
@@ -1539,15 +1539,15 @@ The ways the result could be wrong.
 | `check.same_mileage.current.any` | 27.6% | The same trucks among fleets that drive about the same miles per truck, the government's score: companies on the list with a later crash |
 | `check.same_mileage.current.none_round` | 72% | The same trucks among fleets that drive about the same miles per truck, the government's score: companies on the list with none, rounded |
 | `check.same_mileage.current.rate` | 2.28 | The same trucks among fleets that drive about the same miles per truck, the government's score: later crash records per 100 trucks on the list |
-| `check.same_mileage.approved.share` | 40.0% | The same trucks among fleets that drive about the same miles per truck, the approved new version: share of later crashes |
-| `check.same_mileage.approved.round` | 40% | The same trucks among fleets that drive about the same miles per truck, the approved new version: the same, rounded |
-| `check.same_mileage.approved.range` | 37.8 to 41.9% | The same trucks among fleets that drive about the same miles per truck, the approved new version: 95% range |
-| `check.same_mileage.approved.companies` | 35,387 | The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list |
-| `check.same_mileage.approved.any` | 27.6% | The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list with a later crash |
-| `check.same_mileage.approved.none_round` | 72% | The same trucks among fleets that drive about the same miles per truck, the approved new version: companies on the list with none, rounded |
-| `check.same_mileage.approved.rate` | 2.29 | The same trucks among fleets that drive about the same miles per truck, the approved new version: later crash records per 100 trucks on the list |
-| `check.same_mileage.approved.lead` | 0.1 | The same trucks among fleets that drive about the same miles per truck, the approved new version: lead over the government's score, in points |
-| `check.same_mileage.approved.lead_range` | -0.4 to 0.4 | The same trucks among fleets that drive about the same miles per truck, the approved new version: 95% range of the lead |
+| `check.same_mileage.approved.share` | 40.0% | The same trucks among fleets that drive about the same miles per truck, the approved version: share of later crashes |
+| `check.same_mileage.approved.round` | 40% | The same trucks among fleets that drive about the same miles per truck, the approved version: the same, rounded |
+| `check.same_mileage.approved.range` | 37.8 to 41.9% | The same trucks among fleets that drive about the same miles per truck, the approved version: 95% range |
+| `check.same_mileage.approved.companies` | 35,387 | The same trucks among fleets that drive about the same miles per truck, the approved version: companies on the list |
+| `check.same_mileage.approved.any` | 27.6% | The same trucks among fleets that drive about the same miles per truck, the approved version: companies on the list with a later crash |
+| `check.same_mileage.approved.none_round` | 72% | The same trucks among fleets that drive about the same miles per truck, the approved version: companies on the list with none, rounded |
+| `check.same_mileage.approved.rate` | 2.29 | The same trucks among fleets that drive about the same miles per truck, the approved version: later crash records per 100 trucks on the list |
+| `check.same_mileage.approved.lead` | 0.1 | The same trucks among fleets that drive about the same miles per truck, the approved version: lead over the government's score, in points |
+| `check.same_mileage.approved.lead_range` | -0.4 to 0.4 | The same trucks among fleets that drive about the same miles per truck, the approved version: 95% range of the lead |
 | `check.same_mileage.simple.share` | 44.3% | The same trucks among fleets that drive about the same miles per truck, the simple rule: share of later crashes |
 | `check.same_mileage.simple.round` | 44% | The same trucks among fleets that drive about the same miles per truck, the simple rule: the same, rounded |
 | `check.same_mileage.simple.range` | 42.0 to 46.2% | The same trucks among fleets that drive about the same miles per truck, the simple rule: 95% range |
@@ -1588,15 +1588,15 @@ The ways the result could be wrong.
 | `check.same_mileage_filed.current.any` | 20.9% | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: companies on the list with a later crash |
 | `check.same_mileage_filed.current.none_round` | 79% | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: companies on the list with none, rounded |
 | `check.same_mileage_filed.current.rate` | 2.25 | The same, with only fleet sizes and mileage filed before the forecast date, the government's score: later crash records per 100 trucks on the list |
-| `check.same_mileage_filed.approved.share` | 37.5% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: share of later crashes |
-| `check.same_mileage_filed.approved.round` | 38% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: the same, rounded |
-| `check.same_mileage_filed.approved.range` | 33.6 to 42.5% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: 95% range |
-| `check.same_mileage_filed.approved.companies` | 14,839 | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: companies on the list |
-| `check.same_mileage_filed.approved.any` | 21.0% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: companies on the list with a later crash |
-| `check.same_mileage_filed.approved.none_round` | 79% | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: companies on the list with none, rounded |
-| `check.same_mileage_filed.approved.rate` | 2.24 | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: later crash records per 100 trucks on the list |
-| `check.same_mileage_filed.approved.lead` | -0.2 | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: lead over the government's score, in points |
-| `check.same_mileage_filed.approved.lead_range` | -0.6 to 0.3 | The same, with only fleet sizes and mileage filed before the forecast date, the approved new version: 95% range of the lead |
+| `check.same_mileage_filed.approved.share` | 37.5% | The same, with only fleet sizes and mileage filed before the forecast date, the approved version: share of later crashes |
+| `check.same_mileage_filed.approved.round` | 38% | The same, with only fleet sizes and mileage filed before the forecast date, the approved version: the same, rounded |
+| `check.same_mileage_filed.approved.range` | 33.6 to 42.5% | The same, with only fleet sizes and mileage filed before the forecast date, the approved version: 95% range |
+| `check.same_mileage_filed.approved.companies` | 14,839 | The same, with only fleet sizes and mileage filed before the forecast date, the approved version: companies on the list |
+| `check.same_mileage_filed.approved.any` | 21.0% | The same, with only fleet sizes and mileage filed before the forecast date, the approved version: companies on the list with a later crash |
+| `check.same_mileage_filed.approved.none_round` | 79% | The same, with only fleet sizes and mileage filed before the forecast date, the approved version: companies on the list with none, rounded |
+| `check.same_mileage_filed.approved.rate` | 2.24 | The same, with only fleet sizes and mileage filed before the forecast date, the approved version: later crash records per 100 trucks on the list |
+| `check.same_mileage_filed.approved.lead` | -0.2 | The same, with only fleet sizes and mileage filed before the forecast date, the approved version: lead over the government's score, in points |
+| `check.same_mileage_filed.approved.lead_range` | -0.6 to 0.3 | The same, with only fleet sizes and mileage filed before the forecast date, the approved version: 95% range of the lead |
 | `check.same_mileage_filed.simple.share` | 42.7% | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: share of later crashes |
 | `check.same_mileage_filed.simple.round` | 43% | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: the same, rounded |
 | `check.same_mileage_filed.simple.range` | 38.2 to 47.3% | The same, with only fleet sizes and mileage filed before the forecast date, the simple rule: 95% range |
@@ -1637,15 +1637,15 @@ The ways the result could be wrong.
 | `check.miles.current.any` | 27.6% | The same miles, with each list put in order of crashes per mile, the government's score: companies on the list with a later crash |
 | `check.miles.current.none_round` | 72% | The same miles, with each list put in order of crashes per mile, the government's score: companies on the list with none, rounded |
 | `check.miles.current.rate` | 0.479 | The same miles, with each list put in order of crashes per mile, the government's score: later crash records per million miles on the list |
-| `check.miles.approved.share` | 40.0% | The same miles, with each list put in order of crashes per mile, the approved new version: share of later crashes |
-| `check.miles.approved.round` | 40% | The same miles, with each list put in order of crashes per mile, the approved new version: the same, rounded |
-| `check.miles.approved.range` | 37.9 to 42.0% | The same miles, with each list put in order of crashes per mile, the approved new version: 95% range |
-| `check.miles.approved.companies` | 35,218 | The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list |
-| `check.miles.approved.any` | 27.6% | The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list with a later crash |
-| `check.miles.approved.none_round` | 72% | The same miles, with each list put in order of crashes per mile, the approved new version: companies on the list with none, rounded |
-| `check.miles.approved.rate` | 0.481 | The same miles, with each list put in order of crashes per mile, the approved new version: later crash records per million miles on the list |
-| `check.miles.approved.lead` | 0.2 | The same miles, with each list put in order of crashes per mile, the approved new version: lead over the government's score, in points |
-| `check.miles.approved.lead_range` | -0.3 to 0.6 | The same miles, with each list put in order of crashes per mile, the approved new version: 95% range of the lead |
+| `check.miles.approved.share` | 40.0% | The same miles, with each list put in order of crashes per mile, the approved version: share of later crashes |
+| `check.miles.approved.round` | 40% | The same miles, with each list put in order of crashes per mile, the approved version: the same, rounded |
+| `check.miles.approved.range` | 37.9 to 42.0% | The same miles, with each list put in order of crashes per mile, the approved version: 95% range |
+| `check.miles.approved.companies` | 35,218 | The same miles, with each list put in order of crashes per mile, the approved version: companies on the list |
+| `check.miles.approved.any` | 27.6% | The same miles, with each list put in order of crashes per mile, the approved version: companies on the list with a later crash |
+| `check.miles.approved.none_round` | 72% | The same miles, with each list put in order of crashes per mile, the approved version: companies on the list with none, rounded |
+| `check.miles.approved.rate` | 0.481 | The same miles, with each list put in order of crashes per mile, the approved version: later crash records per million miles on the list |
+| `check.miles.approved.lead` | 0.2 | The same miles, with each list put in order of crashes per mile, the approved version: lead over the government's score, in points |
+| `check.miles.approved.lead_range` | -0.3 to 0.6 | The same miles, with each list put in order of crashes per mile, the approved version: 95% range of the lead |
 | `check.miles.simple.share` | 52.7% | The same miles, with each list put in order of crashes per mile, the simple rule: share of later crashes |
 | `check.miles.simple.round` | 53% | The same miles, with each list put in order of crashes per mile, the simple rule: the same, rounded |
 | `check.miles.simple.range` | 50.3 to 54.7% | The same miles, with each list put in order of crashes per mile, the simple rule: 95% range |
@@ -1686,15 +1686,15 @@ The ways the result could be wrong.
 | `check.miles_same_order.current.any` | 27.6% | The same miles, with each list in the main test's order, the government's score: companies on the list with a later crash |
 | `check.miles_same_order.current.none_round` | 72% | The same miles, with each list in the main test's order, the government's score: companies on the list with none, rounded |
 | `check.miles_same_order.current.rate` | 0.479 | The same miles, with each list in the main test's order, the government's score: later crash records per million miles on the list |
-| `check.miles_same_order.approved.share` | 40.0% | The same miles, with each list in the main test's order, the approved new version: share of later crashes |
-| `check.miles_same_order.approved.round` | 40% | The same miles, with each list in the main test's order, the approved new version: the same, rounded |
-| `check.miles_same_order.approved.range` | 37.9 to 42.0% | The same miles, with each list in the main test's order, the approved new version: 95% range |
-| `check.miles_same_order.approved.companies` | 35,218 | The same miles, with each list in the main test's order, the approved new version: companies on the list |
-| `check.miles_same_order.approved.any` | 27.6% | The same miles, with each list in the main test's order, the approved new version: companies on the list with a later crash |
-| `check.miles_same_order.approved.none_round` | 72% | The same miles, with each list in the main test's order, the approved new version: companies on the list with none, rounded |
-| `check.miles_same_order.approved.rate` | 0.481 | The same miles, with each list in the main test's order, the approved new version: later crash records per million miles on the list |
-| `check.miles_same_order.approved.lead` | 0.2 | The same miles, with each list in the main test's order, the approved new version: lead over the government's score, in points |
-| `check.miles_same_order.approved.lead_range` | -0.3 to 0.6 | The same miles, with each list in the main test's order, the approved new version: 95% range of the lead |
+| `check.miles_same_order.approved.share` | 40.0% | The same miles, with each list in the main test's order, the approved version: share of later crashes |
+| `check.miles_same_order.approved.round` | 40% | The same miles, with each list in the main test's order, the approved version: the same, rounded |
+| `check.miles_same_order.approved.range` | 37.9 to 42.0% | The same miles, with each list in the main test's order, the approved version: 95% range |
+| `check.miles_same_order.approved.companies` | 35,218 | The same miles, with each list in the main test's order, the approved version: companies on the list |
+| `check.miles_same_order.approved.any` | 27.6% | The same miles, with each list in the main test's order, the approved version: companies on the list with a later crash |
+| `check.miles_same_order.approved.none_round` | 72% | The same miles, with each list in the main test's order, the approved version: companies on the list with none, rounded |
+| `check.miles_same_order.approved.rate` | 0.481 | The same miles, with each list in the main test's order, the approved version: later crash records per million miles on the list |
+| `check.miles_same_order.approved.lead` | 0.2 | The same miles, with each list in the main test's order, the approved version: lead over the government's score, in points |
+| `check.miles_same_order.approved.lead_range` | -0.3 to 0.6 | The same miles, with each list in the main test's order, the approved version: 95% range of the lead |
 | `check.miles_same_order.simple.share` | 39.5% | The same miles, with each list in the main test's order, the simple rule: share of later crashes |
 | `check.miles_same_order.simple.round` | 40% | The same miles, with each list in the main test's order, the simple rule: the same, rounded |
 | `check.miles_same_order.simple.range` | 37.4 to 41.7% | The same miles, with each list in the main test's order, the simple rule: 95% range |
@@ -1735,15 +1735,15 @@ The ways the result could be wrong.
 | `check.part1.current.any` | 12.4% | Crashes from December 2025 to February 2026, the government's score: companies on the list with a later crash |
 | `check.part1.current.none_round` | 88% | Crashes from December 2025 to February 2026, the government's score: companies on the list with none, rounded |
 | `check.part1.current.rate` | 0.74 | Crashes from December 2025 to February 2026, the government's score: later crash records per 100 trucks on the list |
-| `check.part1.approved.share` | 41.9% | Crashes from December 2025 to February 2026, the approved new version: share of later crashes |
-| `check.part1.approved.round` | 42% | Crashes from December 2025 to February 2026, the approved new version: the same, rounded |
-| `check.part1.approved.range` | 39.3 to 43.9% | Crashes from December 2025 to February 2026, the approved new version: 95% range |
-| `check.part1.approved.companies` | 42,559 | Crashes from December 2025 to February 2026, the approved new version: companies on the list |
-| `check.part1.approved.any` | 12.3% | Crashes from December 2025 to February 2026, the approved new version: companies on the list with a later crash |
-| `check.part1.approved.none_round` | 88% | Crashes from December 2025 to February 2026, the approved new version: companies on the list with none, rounded |
-| `check.part1.approved.rate` | 0.75 | Crashes from December 2025 to February 2026, the approved new version: later crash records per 100 trucks on the list |
-| `check.part1.approved.lead` | 0.2 | Crashes from December 2025 to February 2026, the approved new version: lead over the government's score, in points |
-| `check.part1.approved.lead_range` | -1.7 to 1.7 | Crashes from December 2025 to February 2026, the approved new version: 95% range of the lead |
+| `check.part1.approved.share` | 41.9% | Crashes from December 2025 to February 2026, the approved version: share of later crashes |
+| `check.part1.approved.round` | 42% | Crashes from December 2025 to February 2026, the approved version: the same, rounded |
+| `check.part1.approved.range` | 39.3 to 43.9% | Crashes from December 2025 to February 2026, the approved version: 95% range |
+| `check.part1.approved.companies` | 42,559 | Crashes from December 2025 to February 2026, the approved version: companies on the list |
+| `check.part1.approved.any` | 12.3% | Crashes from December 2025 to February 2026, the approved version: companies on the list with a later crash |
+| `check.part1.approved.none_round` | 88% | Crashes from December 2025 to February 2026, the approved version: companies on the list with none, rounded |
+| `check.part1.approved.rate` | 0.75 | Crashes from December 2025 to February 2026, the approved version: later crash records per 100 trucks on the list |
+| `check.part1.approved.lead` | 0.2 | Crashes from December 2025 to February 2026, the approved version: lead over the government's score, in points |
+| `check.part1.approved.lead_range` | -1.7 to 1.7 | Crashes from December 2025 to February 2026, the approved version: 95% range of the lead |
 | `check.part1.simple.share` | 54.3% | Crashes from December 2025 to February 2026, the simple rule: share of later crashes |
 | `check.part1.simple.round` | 54% | Crashes from December 2025 to February 2026, the simple rule: the same, rounded |
 | `check.part1.simple.range` | 52.1 to 56.0% | Crashes from December 2025 to February 2026, the simple rule: 95% range |
@@ -1785,15 +1785,15 @@ The ways the result could be wrong.
 | `check.part2.current.any` | 12.0% | Crashes from March 2026 to May 2026, the government's score: companies on the list with a later crash |
 | `check.part2.current.none_round` | 88% | Crashes from March 2026 to May 2026, the government's score: companies on the list with none, rounded |
 | `check.part2.current.rate` | 0.69 | Crashes from March 2026 to May 2026, the government's score: later crash records per 100 trucks on the list |
-| `check.part2.approved.share` | 41.4% | Crashes from March 2026 to May 2026, the approved new version: share of later crashes |
-| `check.part2.approved.round` | 41% | Crashes from March 2026 to May 2026, the approved new version: the same, rounded |
-| `check.part2.approved.range` | 38.8 to 43.6% | Crashes from March 2026 to May 2026, the approved new version: 95% range |
-| `check.part2.approved.companies` | 42,559 | Crashes from March 2026 to May 2026, the approved new version: companies on the list |
-| `check.part2.approved.any` | 12.0% | Crashes from March 2026 to May 2026, the approved new version: companies on the list with a later crash |
-| `check.part2.approved.none_round` | 88% | Crashes from March 2026 to May 2026, the approved new version: companies on the list with none, rounded |
-| `check.part2.approved.rate` | 0.70 | Crashes from March 2026 to May 2026, the approved new version: later crash records per 100 trucks on the list |
-| `check.part2.approved.lead` | 0.6 | Crashes from March 2026 to May 2026, the approved new version: lead over the government's score, in points |
-| `check.part2.approved.lead_range` | -1.3 to 2.2 | Crashes from March 2026 to May 2026, the approved new version: 95% range of the lead |
+| `check.part2.approved.share` | 41.4% | Crashes from March 2026 to May 2026, the approved version: share of later crashes |
+| `check.part2.approved.round` | 41% | Crashes from March 2026 to May 2026, the approved version: the same, rounded |
+| `check.part2.approved.range` | 38.8 to 43.6% | Crashes from March 2026 to May 2026, the approved version: 95% range |
+| `check.part2.approved.companies` | 42,559 | Crashes from March 2026 to May 2026, the approved version: companies on the list |
+| `check.part2.approved.any` | 12.0% | Crashes from March 2026 to May 2026, the approved version: companies on the list with a later crash |
+| `check.part2.approved.none_round` | 88% | Crashes from March 2026 to May 2026, the approved version: companies on the list with none, rounded |
+| `check.part2.approved.rate` | 0.70 | Crashes from March 2026 to May 2026, the approved version: later crash records per 100 trucks on the list |
+| `check.part2.approved.lead` | 0.6 | Crashes from March 2026 to May 2026, the approved version: lead over the government's score, in points |
+| `check.part2.approved.lead_range` | -1.3 to 2.2 | Crashes from March 2026 to May 2026, the approved version: 95% range of the lead |
 | `check.part2.simple.share` | 52.9% | Crashes from March 2026 to May 2026, the simple rule: share of later crashes |
 | `check.part2.simple.round` | 53% | Crashes from March 2026 to May 2026, the simple rule: the same, rounded |
 | `check.part2.simple.range` | 50.7 to 54.6% | Crashes from March 2026 to May 2026, the simple rule: 95% range |
@@ -1835,15 +1835,15 @@ The ways the result could be wrong.
 | `check.part3.current.any` | 13.9% | Crashes from June 2026 to September 2026, the government's score: companies on the list with a later crash |
 | `check.part3.current.none_round` | 86% | Crashes from June 2026 to September 2026, the government's score: companies on the list with none, rounded |
 | `check.part3.current.rate` | 0.84 | Crashes from June 2026 to September 2026, the government's score: later crash records per 100 trucks on the list |
-| `check.part3.approved.share` | 39.6% | Crashes from June 2026 to September 2026, the approved new version: share of later crashes |
-| `check.part3.approved.round` | 40% | Crashes from June 2026 to September 2026, the approved new version: the same, rounded |
-| `check.part3.approved.range` | 37.0 to 41.7% | Crashes from June 2026 to September 2026, the approved new version: 95% range |
-| `check.part3.approved.companies` | 42,559 | Crashes from June 2026 to September 2026, the approved new version: companies on the list |
-| `check.part3.approved.any` | 13.9% | Crashes from June 2026 to September 2026, the approved new version: companies on the list with a later crash |
-| `check.part3.approved.none_round` | 86% | Crashes from June 2026 to September 2026, the approved new version: companies on the list with none, rounded |
-| `check.part3.approved.rate` | 0.86 | Crashes from June 2026 to September 2026, the approved new version: later crash records per 100 trucks on the list |
-| `check.part3.approved.lead` | 0.6 | Crashes from June 2026 to September 2026, the approved new version: lead over the government's score, in points |
-| `check.part3.approved.lead_range` | -1.4 to 2.2 | Crashes from June 2026 to September 2026, the approved new version: 95% range of the lead |
+| `check.part3.approved.share` | 39.6% | Crashes from June 2026 to September 2026, the approved version: share of later crashes |
+| `check.part3.approved.round` | 40% | Crashes from June 2026 to September 2026, the approved version: the same, rounded |
+| `check.part3.approved.range` | 37.0 to 41.7% | Crashes from June 2026 to September 2026, the approved version: 95% range |
+| `check.part3.approved.companies` | 42,559 | Crashes from June 2026 to September 2026, the approved version: companies on the list |
+| `check.part3.approved.any` | 13.9% | Crashes from June 2026 to September 2026, the approved version: companies on the list with a later crash |
+| `check.part3.approved.none_round` | 86% | Crashes from June 2026 to September 2026, the approved version: companies on the list with none, rounded |
+| `check.part3.approved.rate` | 0.86 | Crashes from June 2026 to September 2026, the approved version: later crash records per 100 trucks on the list |
+| `check.part3.approved.lead` | 0.6 | Crashes from June 2026 to September 2026, the approved version: lead over the government's score, in points |
+| `check.part3.approved.lead_range` | -1.4 to 2.2 | Crashes from June 2026 to September 2026, the approved version: 95% range of the lead |
 | `check.part3.simple.share` | 51.1% | Crashes from June 2026 to September 2026, the simple rule: share of later crashes |
 | `check.part3.simple.round` | 51% | Crashes from June 2026 to September 2026, the simple rule: the same, rounded |
 | `check.part3.simple.range` | 48.9 to 52.6% | Crashes from June 2026 to September 2026, the simple rule: 95% range |
@@ -1978,7 +1978,7 @@ Companies picked that had no crash afterward.
 | `wrong.current.s20` | 43% | The same among companies with 20 to 99 trucks |
 | `wrong.current.s100` | 16% | The same among companies with 100 to 999 trucks |
 | `wrong.current.s1000` | 4% | The same among companies with 1,000 or more trucks |
-| `wrong.approved.all` | 74% | Companies picked by the approved new version with no crash afterward |
+| `wrong.approved.all` | 74% | Companies picked by the approved version with no crash afterward |
 | `wrong.approved.one_picks` | 18% | Picks that are one-truck companies |
 | `wrong.approved.one_wrong` | 22% | Picks with no crash that are one-truck companies |
 | `wrong.approved.one` | 93% | The same among companies with 1 truck |
@@ -2039,10 +2039,10 @@ The same contest with miles in place of trucks.
 | `miles.current.range` | 0.463 to 0.498 | 95% range |
 | `miles.current.per_truck` | 47,614 | The main test's list, the government's score: miles per truck a year |
 | `miles.current.more` | 0% | The main test's list, the government's score: more miles per truck than the government's list |
-| `miles.approved.rate` | 0.477 | The main test's list, the approved new version: later crash records per million miles |
+| `miles.approved.rate` | 0.477 | The main test's list, the approved version: later crash records per million miles |
 | `miles.approved.range` | 0.461 to 0.495 | 95% range |
-| `miles.approved.per_truck` | 48,229 | The main test's list, the approved new version: miles per truck a year |
-| `miles.approved.more` | 1% | The main test's list, the approved new version: more miles per truck than the government's list |
+| `miles.approved.per_truck` | 48,229 | The main test's list, the approved version: miles per truck a year |
+| `miles.approved.more` | 1% | The main test's list, the approved version: more miles per truck than the government's list |
 | `miles.simple.rate` | 0.454 | The main test's list, the simple rule: later crash records per million miles |
 | `miles.simple.range` | 0.440 to 0.470 | 95% range |
 | `miles.simple.per_truck` | 63,860 | The main test's list, the simple rule: miles per truck a year |
@@ -2055,6 +2055,22 @@ The same contest with miles in place of trucks.
 | `miles.trees.range` | 0.425 to 0.450 | 95% range |
 | `miles.trees.per_truck` | 70,944 | The main test's list, boosted trees: miles per truck a year |
 | `miles.trees.more` | 49% | The main test's list, boosted trees: more miles per truck than the government's list |
+| `miles.from_year` | 2023 | Usable mileage: the earliest year it can be reported for |
+| `miles.least` | 1,000 | Usable mileage: fewest miles per truck |
+| `miles.most` | 200,000 | Usable mileage: most miles per truck |
+| `miles.no_limits.companies` | 248,965 | No limits on miles per truck: companies |
+| `miles.no_limits.current.rate` | 0.362 | No limits on miles per truck, the government's score: later crash records per million miles |
+| `miles.no_limits.approved.rate` | 0.408 | No limits on miles per truck, the approved version: later crash records per million miles |
+| `miles.no_limits.approved.against` | -0.005 to 0.121 | No limits on miles per truck, the approved version: 95% range of the difference from the government's score |
+| `miles.no_limits.simple.rate` | 0.395 | No limits on miles per truck, the simple rule: later crash records per million miles |
+| `miles.no_limits.simple.against` | -0.037 to 0.115 | No limits on miles per truck, the simple rule: 95% range of the difference from the government's score |
+| `miles.no_limits.glm.rate` | 0.381 | No limits on miles per truck, the GLM: later crash records per million miles |
+| `miles.no_limits.glm.against` | -0.048 to 0.099 | No limits on miles per truck, the GLM: 95% range of the difference from the government's score |
+| `miles.no_limits.trees.rate` | 0.363 | No limits on miles per truck, boosted trees: later crash records per million miles |
+| `miles.no_limits.trees.against` | -0.066 to 0.081 | No limits on miles per truck, boosted trees: 95% range of the difference from the government's score |
+| `miles.million.companies` | 944 | Companies that report more than a million miles per truck |
+| `miles.million.part` | 24% | Their part of all the miles reported |
+| `miles.million.speed` | 114 | Miles an hour, all year, that a million miles takes |
 | `miles.part_of_lead` | 54% | How much of the trees' lead goes away among fleets that drive about the same, same companies |
 
 ## planner

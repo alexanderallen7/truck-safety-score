@@ -13,7 +13,7 @@ from tss.results import Registry, millions, number, percent, points, whole
 from tss.stage import ROOT
 
 SLUG = {"1 to 4": "s1", "5 to 19": "s5", "20 to 99": "s20", "100 to 999": "s100", "1,000 or more": "s1000", "1 truck": "one", "2 to 4": "s2"}
-WHO = {"current": "the government's score", "approved": "the approved new version", "simple": "the simple rule", "glm": "the GLM", "trees": "boosted trees"}
+WHO = {"current": "the government's score", "approved": "the approved version", "simple": "the simple rule", "glm": "the GLM", "trees": "boosted trees"}
 # Invented fleets for the pricing page. Anything not listed is at the level every factor is measured from.
 EXAMPLES = {
     "Fleet A": {"Trucks": "20 to 99", "Years since registering": "20 or more", "Past crashes, against the average": "under 0.6", "Inspections per truck": "0.25 to 0.5"},
@@ -105,6 +105,20 @@ def contests(r):
         r.add(f"miles.{m}.per_truck", v["miles_per_truck"], whole(v["miles_per_truck"]), f"{who}: miles per truck a year")
         r.add(f"miles.{m}.more", v["miles_per_truck"] / drive["methods"]["current"]["miles_per_truck"] - 1,
               percent(v["miles_per_truck"] / drive["methods"]["current"]["miles_per_truck"] - 1, 0), f"{who}: more miles per truck than the government's list")
+    limits, free, million = drive["limits"], drive["no_limits"], drive["over_a_million"]
+    r.add("miles.from_year", limits["from_year"], str(limits["from_year"]), "Usable mileage: the earliest year it can be reported for")
+    r.add("miles.least", limits["least"], whole(limits["least"]), "Usable mileage: fewest miles per truck")
+    r.add("miles.most", limits["most"], whole(limits["most"]), "Usable mileage: most miles per truck")
+    r.add("miles.no_limits.companies", free["companies"], whole(free["companies"]), "No limits on miles per truck: companies")
+    for m, v in free["methods"].items():
+        who = f"No limits on miles per truck, {WHO[m]}"
+        r.add(f"miles.no_limits.{m}.rate", v["per_mile"] * 1e6, number(v["per_mile"] * 1e6, 3), f"{who}: later crash records per million miles")
+        if m != "current":
+            r.add(f"miles.no_limits.{m}.against", [x * 1e6 for x in v["against_current"]], " to ".join(number(x * 1e6, 3) for x in v["against_current"]),
+                  f"{who}: 95% range of the difference from the government's score")
+    r.add("miles.million.companies", million["companies"], whole(million["companies"]), "Companies that report more than a million miles per truck")
+    r.add("miles.million.part", million["part_of_miles"], percent(million["part_of_miles"], 0), "Their part of all the miles reported")
+    r.add("miles.million.speed", million["miles_an_hour"], whole(million["miles_an_hour"]), "Miles an hour, all year, that a million miles takes")
     added = c["put_back"]["added"]
     for k, what in (("companies", "companies put back"), ("inspections", "inspections put back"), ("in_test", "put back and in the test"),
                     ("in_the_public_company_file", "put back that have closed"), ("crashes", "later crash records at those in the test")):

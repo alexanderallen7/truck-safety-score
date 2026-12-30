@@ -82,7 +82,7 @@ each fleet-size band as the current score flags.**
 - *Flagged* means at or over the government's cutoff in any of the seven categories.
 - *Picking:* inside a band, each method ranks companies by expected crashes per truck and goes down its list until
   it has the trucks the current score flagged. The last company on a list counts in part, so the totals are equal.
-- *The approved new version* ranks companies by how far their worst category is over its cutoff, which gives back its
+- *The approved version* ranks companies by how far their worst category is over its cutoff, which gives back its
   own flagged companies first. Its own flagged list, at its own size, is reported too.
 - *Second measure:* the same contest with miles in place of trucks, for companies with a usable mileage report.
   Crashes per 100 trucks and per million miles are shown for every method.
@@ -109,7 +109,7 @@ the commit and the fingerprint of the method settings.
 
 1. **Current score.** Version 3.21, rebuilt in SQL from the government's document. Violation codes count only from
    the monthly run they were added in. Results of investigations aren't public for past dates, so they're left out.
-2. **Approved new version.** From the November 2024 Federal Register notice and its supporting document.
+2. **Approved version.** From the November 2024 Federal Register notice and its supporting document.
 3. **Simple rule.** Past crashes per truck, pulled toward the average: (past crashes + k x average rate) / (trucks +
    k).
 4. **GLM.** Poisson or negative binomial with log trucks as the offset. This is the form insurers file.
@@ -194,3 +194,5 @@ the GLM as a table of relativities on invented fleets, with no premiums, because
 | 25 | December 29, 2026 | After every result | The home page keeps the per-truck headline, with the mileage finding right under it. Inspectors visit companies, and trucks were the measure fixed before any result. This was decided after seeing both |
 | 26 | December 29, 2026 | After every result | The build uses less memory and time: one snapshot is shared by the steps that need the same one, and the categories share their resamples. Every total came out the same |
 | 27 | December 29, 2026 | After every result, before anything was public | The counts in entry 22 were also in older commits. I took them out of the history, which gave those commits new ids. `docs/freeze.json` names the same commit by its new id, and its time and fingerprint are the ones written at the freeze |
+| 28 | December 30, 2026 | After every result, and after the site was public | The method page now says what counts as usable mileage: reported for 2023 or later, and 1,000 to 200,000 miles per truck. Those limits were already in the code. It also shows the rates with no limits on miles per truck, which come out about equal (0.363 for the trees' picks and 0.362 for the government's). 944 companies that report more than a million miles per truck are why. No earlier number changed |
+| 29 | December 30, 2026 | After every result, and after the site was public | The score that's approved and not in use yet had a few different names. It's "the approved version" everywhere now, including in sections 5 and 7 of this plan. Nothing else in those sections changed |

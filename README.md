@@ -17,7 +17,7 @@ Forecasts made December 1, 2025, and crashes counted through September 30, 2026.
 | Method | Share of later crashes (95% range) | Lead, points (95% range) | Crash records per 100 trucks |
 |---|---|---|---|
 | Government's score | 40.4% (38.4 to 42.3%) |  | 2.27 |
-| Approved new version | 40.9% (38.3 to 42.9%) | 0.5 (-1.5 to 1.9) | 2.30 |
+| Approved version | 40.9% (38.3 to 42.9%) | 0.5 (-1.5 to 1.9) | 2.30 |
 | Simple rule | 52.6% (50.4 to 54.2%) | 12.2 (10.5 to 13.6) | 2.96 |
 | GLM | 55.1% (52.9 to 56.5%) | 14.7 (12.9 to 15.9) | 3.10 |
 | Boosted trees | 56.6% (54.5 to 58.0%) | 16.2 (14.5 to 17.5) | 3.18 |
