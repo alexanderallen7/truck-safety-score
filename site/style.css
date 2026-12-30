@@ -42,3 +42,9 @@ summary{cursor:pointer;padding:.4rem 0}
 footer{border-top:1px solid var(--rule);margin:4rem 0 0;padding:1.2rem 0 3rem;color:var(--soft);font-size:.95rem}
 @media (max-width:40rem){.bars li{grid-template-columns:1fr;padding:.45rem 0}.track small{display:none}.sign b{width:100%}}
 @media (forced-colors:active){.bar{forced-color-adjust:none}}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.8rem 1.4rem}
+.pick{display:grid;gap:.2rem;align-content:end}
+.pick label{font-weight:600;font-size:.95rem}
+select{font:inherit;color:var(--ink);background:var(--paper);border:1.5px solid var(--ink);border-radius:4px;padding:.45rem .5rem;width:100%;min-height:2.75rem}
+.answer{font-size:1.15rem}.answer b{font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
+.rel{min-width:26rem}.rel th:first-child{width:15rem;color:var(--ink);font-weight:700}

@@ -9,11 +9,13 @@ import sys
 
 import jinja2
 
-from tss import results
+from tss import pictures, register, results
 from tss.stage import ROOT
 
 SITE = ROOT / "site"
 OUT = ROOT / "_site"
+URL = "https://alexanderallen7.github.io/truck-safety-score/"
+PAPERS = {"README.md": ROOT / "README.md", "model_card.md": ROOT / "docs" / "model_card.md"}
 PAGES = {"index": "The finding", "today": "How the score does today", "planner": "Inspection planner", "pricing": "Pricing example", "method": "Method and limits"}
 METHODS = {"current": "Government's score", "approved": "Approved new version", "simple": "Simple rule", "glm": "GLM", "trees": "Boosted trees"}
 
@@ -39,11 +41,25 @@ class Numbers:
         return self.row(key)["value"]
 
 
+def factors(rows):
+    """The rating factors and their levels, as the pricing page lists them."""
+    out, i = [], 1
+    while f"price.f{i}.name" in rows:
+        levels, j = [], 1
+        while f"price.f{i}.l{j}.level" in rows:
+            k = f"price.f{i}.l{j}"
+            levels.append({"key": k, "level": rows[f"{k}.level"]["text"], "value": rows[f"{k}.relativity"]["value"], "base": rows[f"{k}.range"]["text"] == ""})
+            j += 1
+        out.append({"id": f"f{i}", "name": rows[f"price.f{i}.name"]["text"], "levels": levels})
+        i += 1
+    return out
+
+
 def build(rows, out=OUT, stand_in=False):
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(SITE / "pages"), undefined=jinja2.StrictUndefined, autoescape=True,
                              trim_blocks=True, lstrip_blocks=True)
     n = Numbers(rows, stand_in)
-    env.globals.update(n=n, methods=METHODS, pages=PAGES, stand_in=stand_in, css=jinja2.utils.markupsafe.Markup((SITE / "style.css").read_text("utf-8")))
+    env.globals.update(n=n, methods=METHODS, pages=PAGES, stand_in=stand_in, url=URL, factors=factors(rows), examples=register.EXAMPLES, css=jinja2.utils.markupsafe.Markup((SITE / "style.css").read_text("utf-8")))
     if out.exists():
         shutil.rmtree(out)
     out.mkdir()
@@ -59,6 +75,15 @@ def build(rows, out=OUT, stand_in=False):
         made.append(page)
         if not stand_in and (unknown := results.unknown_numbers(html, rows, html=True)):
             wrong[page] = unknown
+    if not stand_in:
+        pictures.share(n, out / "share.png")
+        text = jinja2.Environment(loader=jinja2.FileSystemLoader(SITE / "docs"), undefined=jinja2.StrictUndefined, trim_blocks=True, keep_trailing_newline=True)
+        for name, path in PAPERS.items():
+            page = text.get_template(name).render(n=n, methods=METHODS, url=URL)
+            path.write_text(page, encoding="utf-8", newline="\n")
+            if unknown := results.unknown_numbers(page, rows):
+                wrong[name] = unknown
+        (ROOT / "docs" / "finding.svg").write_text(pictures.chart(n, METHODS), encoding="utf-8", newline="\n")
     if wrong:
         raise SystemExit(f"numbers on a page that aren't in RESULTS.md: {wrong}")
     return made, sorted(n.missing)

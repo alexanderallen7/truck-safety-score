@@ -1,0 +1,292 @@
+[
+ {
+  "method": "simple rule",
+  "tried": "two years of crashes, k = 20",
+  "share": 0.46710493751035614,
+  "gain": null,
+  "low": null,
+  "high": null,
+  "kept": true,
+  "seconds": 1.5
+ },
+ {
+  "method": "simple rule",
+  "tried": "k = 5",
+  "share": 0.46709942128633153,
+  "gain": -5.516224024615379e-06,
+  "low": -0.0004152991329350791,
+  "high": 0.00046677041305503693,
+  "kept": false,
+  "seconds": 5.8
+ },
+ {
+  "method": "simple rule",
+  "tried": "k = 10",
+  "share": 0.4670738883824625,
+  "gain": -3.1049127893645334e-05,
+  "low": -0.00039418094621932327,
+  "high": 0.0004140126892792235,
+  "kept": false,
+  "seconds": 5.4
+ },
+ {
+  "method": "simple rule",
+  "tried": "k = 40",
+  "share": 0.4672110089906792,
+  "gain": 0.00010607148032304448,
+  "low": -0.000658839273142367,
+  "high": 0.00088807244729232,
+  "kept": false,
+  "seconds": 5.3
+ },
+ {
+  "method": "simple rule",
+  "tried": "k = 80",
+  "share": 0.46721318373924997,
+  "gain": 0.00010824622889382685,
+  "low": -0.0009760998541354731,
+  "high": 0.0011135338881369985,
+  "kept": false,
+  "seconds": 5.7
+ },
+ {
+  "method": "simple rule",
+  "tried": "one year of crashes",
+  "share": 0.4581652997723363,
+  "gain": -0.008939637738019868,
+  "low": -0.011467869067958977,
+  "high": -0.005370552151589207,
+  "kept": false,
+  "seconds": 5.3
+ },
+ {
+  "method": "simple rule",
+  "tried": "five years of crashes",
+  "share": 0.466950710836518,
+  "gain": -0.0001542266738381315,
+  "low": -0.003288658493855219,
+  "high": 0.003488193154564087,
+  "kept": false,
+  "seconds": 5.3
+ },
+ {
+  "method": "simple rule",
+  "tried": "five years, with a crash counting half as much each year back",
+  "share": 0.47441653970391534,
+  "gain": 0.007311602193559197,
+  "low": 0.004896870195669987,
+  "high": 0.009133043717228232,
+  "kept": true,
+  "seconds": 5.2
+ },
+ {
+  "method": "GLM",
+  "tried": "Poisson, fourteen banded factors",
+  "share": 0.4905760341407675,
+  "gain": null,
+  "low": null,
+  "high": null,
+  "kept": true,
+  "seconds": 12.9
+ },
+ {
+  "method": "GLM",
+  "tried": "negative binomial, spread 0.5",
+  "share": 0.49056079791879686,
+  "gain": -1.523622197063812e-05,
+  "low": -0.002233508669476991,
+  "high": 0.0019172391522628352,
+  "kept": false,
+  "seconds": 23.7
+ },
+ {
+  "method": "GLM",
+  "tried": "negative binomial, spread 1.0",
+  "share": 0.4899511943523345,
+  "gain": -0.0006248397884330292,
+  "low": -0.002920313239468117,
+  "high": 0.0017099957956938068,
+  "kept": false,
+  "seconds": 19.6
+ },
+ {
+  "method": "GLM",
+  "tried": "past crashes pulled in with k = 5",
+  "share": 0.48807374396609904,
+  "gain": -0.0025022901746684645,
+  "low": -0.0041421262498771635,
+  "high": 0.0002987639868951285,
+  "kept": false,
+  "seconds": 17.4
+ },
+ {
+  "method": "GLM",
+  "tried": "past crashes pulled in with k = 50",
+  "share": 0.4911861128465558,
+  "gain": 0.0006100787057882751,
+  "low": -0.0010999233133607066,
+  "high": 0.002885247658370369,
+  "kept": false,
+  "seconds": 18.8
+ },
+ {
+  "method": "GLM",
+  "tried": "five years of past crashes",
+  "share": 0.4896186837709593,
+  "gain": -0.0009573503698082075,
+  "low": -0.003683484407561284,
+  "high": 0.001249322829856636,
+  "kept": false,
+  "seconds": 21.1
+ },
+ {
+  "method": "trees",
+  "tried": "the settings from the rough test",
+  "share": 0.5022536532493732,
+  "gain": null,
+  "low": null,
+  "high": null,
+  "kept": true,
+  "seconds": 10.2
+ },
+ {
+  "method": "trees",
+  "tried": "add crashes three to five years back",
+  "share": 0.5042131642277577,
+  "gain": 0.0019595109783845377,
+  "low": -0.00028969093379465906,
+  "high": 0.003735072821774761,
+  "kept": false,
+  "seconds": 13.3
+ },
+ {
+  "method": "trees",
+  "tried": "add crashes with recent ones counted more",
+  "share": 0.5036856363050489,
+  "gain": 0.0014319830556757118,
+  "low": -0.00035279919956834047,
+  "high": 0.002991062517733582,
+  "kept": false,
+  "seconds": 12.7
+ },
+ {
+  "method": "trees",
+  "tried": "add the number of different trucks seen at inspections",
+  "share": 0.5040711477152635,
+  "gain": 0.0018174944658903014,
+  "low": 0.00027172557685838653,
+  "high": 0.003516036593662224,
+  "kept": true,
+  "seconds": 13.3
+ },
+ {
+  "method": "trees",
+  "tried": "add how inspections changed lately",
+  "share": 0.5051879579269315,
+  "gain": 0.0011168102116679846,
+  "low": -0.00042651557003981627,
+  "high": 0.0025746405859086757,
+  "kept": false,
+  "seconds": 13.0
+ },
+ {
+  "method": "trees",
+  "tried": "add inspections done after a crash",
+  "share": 0.503528663301529,
+  "gain": -0.0005424844137345008,
+  "low": -0.0017194286179682868,
+  "high": 0.0010559469972886578,
+  "kept": false,
+  "seconds": 12.9
+ },
+ {
+  "method": "trees",
+  "tried": "add reported miles per truck",
+  "share": 0.5072937415280403,
+  "gain": 0.003222593812776786,
+  "low": 0.0014712715047585979,
+  "high": 0.0050678926554877735,
+  "kept": true,
+  "seconds": 13.9
+ },
+ {
+  "method": "trees",
+  "tried": "smaller steps, more of them",
+  "share": 0.5065209800915014,
+  "gain": -0.0007727614365389268,
+  "low": -0.001576460889383738,
+  "high": 0.0010148412954470284,
+  "kept": false,
+  "seconds": 21.8
+ },
+ {
+  "method": "trees",
+  "tried": "15 leaves",
+  "share": 0.5059066464741591,
+  "gain": -0.0013870950538812377,
+  "low": -0.002764503629326344,
+  "high": 0.00011571658303732576,
+  "kept": false,
+  "seconds": 11.9
+ },
+ {
+  "method": "trees",
+  "tried": "63 leaves",
+  "share": 0.506222074873198,
+  "gain": -0.0010716666548422626,
+  "low": -0.002233241118249596,
+  "high": 0.0006253184482383407,
+  "kept": false,
+  "seconds": 15.9
+ },
+ {
+  "method": "trees",
+  "tried": "at least 1,000 companies in a leaf",
+  "share": 0.5064638517756753,
+  "gain": -0.0008298897523649762,
+  "low": -0.002170676276292667,
+  "high": 0.0006217778159389633,
+  "kept": false,
+  "seconds": 13.4
+ },
+ {
+  "method": "trees",
+  "tried": "at least 100 companies in a leaf",
+  "share": 0.5068685139608823,
+  "gain": -0.00042522756715801524,
+  "low": -0.0014043137421911559,
+  "high": 0.0010683876370824366,
+  "kept": false,
+  "seconds": 13.1
+ },
+ {
+  "method": "trees",
+  "tried": "120 rounds",
+  "share": 0.5062870570766005,
+  "gain": -0.0010066844514398099,
+  "low": -0.002068739560701882,
+  "high": 0.0002600674315355555,
+  "kept": false,
+  "seconds": 11.2
+ },
+ {
+  "method": "trees",
+  "tried": "350 rounds",
+  "share": 0.5070558214276254,
+  "gain": -0.0002379201004149012,
+  "low": -0.0014012170463712282,
+  "high": 0.0006775610211553845,
+  "kept": false,
+  "seconds": 17.0
+ },
+ {
+  "method": "trees",
+  "tried": "a penalty on large steps",
+  "share": 0.5074497013800169,
+  "gain": 0.00015595985197658369,
+  "low": -0.0012700139058107324,
+  "high": 0.0015042520170698817,
+  "kept": false,
+  "seconds": 13.6
+ }
+]

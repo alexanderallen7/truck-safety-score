@@ -6,6 +6,7 @@ import csv
 import json
 
 from tss import planner, score
+from tss.models import BASE
 from tss.fair_test import DATES, SIZES, TOTALS
 from tss.october import FREEZE
 from tss.results import Registry, millions, number, percent, points, whole
@@ -13,6 +14,12 @@ from tss.stage import INPUTS, ROOT
 
 SLUG = {"1 to 4": "s1", "5 to 19": "s5", "20 to 99": "s20", "100 to 999": "s100", "1,000 or more": "s1000", "1 truck": "one", "2 to 4": "s2"}
 WHO = {"current": "the government's score", "approved": "the approved new version", "simple": "the simple rule", "glm": "the GLM", "trees": "boosted trees"}
+# Invented fleets for the pricing page. Anything not listed is at the level every factor is measured from.
+EXAMPLES = {
+    "Fleet A": {"Trucks": "20 to 99", "Years since registering": "20 or more", "Past crashes, against the average": "under 0.6", "Inspections per truck": "0.25 to 0.5"},
+    "Fleet B": {"Trucks": "20 to 99", "Years since registering": "under 2", "Past crashes, against the average": "1.8 to 2.5", "Inspections per truck": "2 to 4",
+                "Unsafe driving violations per truck": "0.3 to 0.8"},
+}
 MONTHS = "January February March April May June July August September October November December".split()
 
 
@@ -202,7 +209,15 @@ def pricing(r):
     r.add("price.factors", len(p["factors"]), whole(len(p["factors"])), "Factors in the GLM")
     r.add("price.companies", p["companies"], whole(p["companies"]), "Companies the GLM learned from")
     r.add("price.crashes", p["crashes"], whole(p["crashes"]), "Crash records it learned from")
+    for name, fleet in EXAMPLES.items():
+        rate = p["base_rate"]
+        for f in p["factors"]:
+            rate *= {x["level"]: x["relativity"] for x in f["levels"]}[{**BASE, **fleet}[f["factor"]]]
+        slug = name.split()[1]
+        r.add(f"price.example.{slug}", rate * 100, number(rate * 100), f"{name}, an invented fleet: expected crash records per 100 trucks a year")
+        r.add(f"price.example.{slug}_times", rate / p["average_rate"], number(rate / p["average_rate"], 1), "The same against the average company")
     for i, f in enumerate(p["factors"], 1):
+        r.add(f"price.f{i}.name", f["factor"], f["factor"], "The factor's name")
         for j, x in enumerate(f["levels"], 1):
             k = f"price.f{i}.l{j}"
             r.add(f"{k}.relativity", x["relativity"], number(x["relativity"]), f"{f['factor']}, {x['level']}")

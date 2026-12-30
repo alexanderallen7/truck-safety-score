@@ -1,0 +1,7 @@
+{% macro contest_table(n, rows) %}
+<div class="scroll" tabindex="0" role="region" aria-label="By fleet size"><table>
+<thead><tr><th>Fleet size</th><th>Government's score</th><th>Approved version</th><th>Simple rule</th><th>GLM</th><th>Boosted trees</th><th>Trees' lead, points</th></tr></thead><tbody>
+{% for k, name in rows %}
+<tr><td>{{ name }}</td>{% for m in ["current", "approved", "simple", "glm", "trees"] %}<td>{{ n(k ~ "." ~ m ~ ".share") }}</td>{% endfor %}<td>{{ n(k ~ ".trees.lead") }} ({{ n(k ~ ".trees.lead_range") }})</td></tr>
+{% endfor %}</tbody></table></div>
+{% endmacro %}

@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block description %}The same crash records as a table of rating factors, the way insurers set prices, with a made-up fleet you can change.{% endblock %}
+{% block main %}
+<h1>The same records, as the kind of table an insurer uses to set a price</h1>
+<p>Insurers often have to show a regulator how a price was built, so they use models that turn into a table. This is the GLM from the main test in that form. A fleet starts at {{ n("price.base") }} crash records per 100 trucks a year, and each factor multiplies it.</p>
+<p><b>This is an illustration.</b> The fleets are invented, and there are no dollar amounts, because these records have crashes and no claims.</p>
+
+<section class="form" id="try" hidden aria-labelledby="try-h">
+<h2 id="try-h">Change a made-up fleet</h2>
+<div class="pick">
+<label for="preset">Start from</label><select id="preset"><option value="">Every factor at 1.00</option>{% for name in examples %}<option>{{ name }}</option>{% endfor %}</select>
+</div>
+<div class="picks">
+{% for f in factors %}
+<div class="pick"><label for="{{ f.id }}">{{ f.name }}</label><select id="{{ f.id }}" data-name="{{ f.name }}">{% for x in f.levels %}<option value="{{ '%.9g' % x.value }}"{% if x.base %} selected data-base{% endif %}>{{ x.level }}</option>{% endfor %}</select></div>
+{% endfor %}
+</div>
+<p class="answer" role="status" aria-live="polite"><b id="rate"></b> expected crash records per 100 trucks a year. That's <b id="times"></b> times the average company.</p>
+</section>
+
+<h2>Two invented fleets</h2>
+<p>Both run 20 to 99 trucks. Fleet A registered over 20 years ago and has few past crashes, and its trucks are inspected less than most. Fleet B registered in the past two years and has more crashes, more inspections and more unsafe driving violations. The table expects {{ n("price.example.A") }} crash records per 100 trucks a year for Fleet A and {{ n("price.example.B") }} for Fleet B, against {{ n("price.average") }} for the average company.</p>
+
+<h2>The whole table</h2>
+<p>1.00 is the level each factor is measured from. A factor of 1.20 means 20% more expected crash records with everything else the same. It doesn't mean the factor causes them.</p>
+{% for f in factors %}
+<div class="scroll" tabindex="0" role="region" aria-label="{{ f.name }}"><table class="rel">
+<thead><tr><th>{{ f.name }}</th><th>Factor</th><th>95% range</th><th>Share of trucks</th></tr></thead><tbody>
+{% for x in f.levels %}<tr><td>{{ x.level }}</td><td>{{ n(x.key ~ ".relativity") }}</td><td>{{ n(x.key ~ ".range") }}</td><td>{{ n(x.key ~ ".trucks") }}</td></tr>
+{% endfor %}</tbody></table></div>
+{% endfor %}
+<p class="note">Fit on {{ n("price.companies") }} companies and {{ n("price.crashes") }} crash records from December 2024 to November 2025. The ranges are widened because crash counts vary {{ n("price.spread") }} times as much as the model assumes. A crash record doesn't say who was at fault.</p>
+{% endblock %}
+{% block script %}
+<script>
+(() => {
+  const base = {{ '%.9g' % n.value("price.base") }}, average = {{ '%.9g' % n.value("price.average") }};
+  const examples = {{ examples | tojson }};
+  const box = document.getElementById("try"), picks = [...box.querySelectorAll("select[data-name]")], preset = document.getElementById("preset");
+  const show = () => {
+    const rate = picks.reduce((r, s) => r * Number(s.value), base);
+    document.getElementById("rate").textContent = rate.toFixed(2);
+    document.getElementById("times").textContent = (rate / average).toFixed(1);
+  };
+  picks.forEach(s => s.addEventListener("change", () => { preset.selectedIndex = 0; show(); }));
+  preset.addEventListener("change", () => {
+    const fleet = examples[preset.value] || {};
+    for (const s of picks) {
+      const want = fleet[s.dataset.name];
+      s.selectedIndex = [...s.options].findIndex(o => want ? o.text === want : "base" in o.dataset);
+    }
+    show();
+  });
+  box.hidden = false;
+  show();
+})();
+</script>
+{% endblock %}
